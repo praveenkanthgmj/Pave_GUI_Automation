@@ -1,0 +1,183 @@
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.restdispatcher.http.receiver.httpsource
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_RESTDispatcher_HTTP_Receiver_HttpSource
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.createproductrecord.insertproduct.jdbcsink
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_CreateProductRecord_InsertProduct_JDBCSink
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.createbuyrecord.insertbuyrecord.jdbcsink
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_CreateBuyRecord_InsertBuyRecord_JDBCSink
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.getvendorpaytypexref.getvendorpaytypexref.jdbcsource
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_GetVendorPaytypeXREF_GetVendorPaytypeXREF_JDBCSource
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.wsdldownloader.http.receiver.httpsource
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_WSDLDownloader_HTTP_Receiver_HttpSource
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.wsdldownloader.send.http.response.httpsink
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_WSDLDownloader_Send_HTTP_Response_HttpSink
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.paymenttechreplacecreditcardsrcasf.ftp.get.sftpsource
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_PaymentTechReplaceCreditCardSrcASF_FTP_Get_SFTPSource
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.paymenttechreplacecreditcardsrcasf.ftp.get.sftpsink
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_PaymentTechReplaceCreditCardSrcASF_FTP_Get_SFTPSink
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.publishtomq.websphere.mq.put.ibmmqsource
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_PublishToMQ_WebSphere_MQ_Put_IBMMQSource
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.publishtomq.websphere.mq.put.ibmmqsink
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_PublishToMQ_WebSphere_MQ_Put_IBMMQSink
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.fraudftpworkingfiles.group.sftpsource
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_FraudFTPWorkingFiles_Group_SFTPSource
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.fraudftpworkingfiles.group.sftpsink
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_FraudFTPWorkingFiles_Group_SFTPSink
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.fraudftpworkingfiles.rapidpay.transfers.sftp.put.sftpsource
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_FraudFTPWorkingFiles_RapidPay_Transfers_SFTP_Put_SFTPSource
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psy.testing.data.updated.v1.fraudftpworkingfiles.rapidpay.transfers.sftp.put.sftpsink
+  namespace: confluent
+spec:
+  name: PSY_Testing_Data_Updated_V1_FraudFTPWorkingFiles_RapidPay_Transfers_SFTP_Put_SFTPSink
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+

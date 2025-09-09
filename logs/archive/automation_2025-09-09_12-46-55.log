@@ -1,0 +1,27 @@
+2025-09-09 12:22:49.104 [main] INFO  RunCucumberTest - Cleared original log file for the new run.
+2025-09-09 12:43:45.327 [main] INFO  RunCucumberTest - 🟢 System keep-awake thread started.
+2025-09-09 12:43:45.751 [main] INFO  Hooks - ========================================================================
+2025-09-09 12:43:45.751 [main] INFO  Hooks - ███████╗████████╗ █████╗ ██████╗ ████████╗
+2025-09-09 12:43:45.751 [main] INFO  Hooks - ██╔════╝╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝
+2025-09-09 12:43:45.751 [main] INFO  Hooks - ███████╗   ██║   ███████║██████╔╝   ██║   
+2025-09-09 12:43:45.751 [main] INFO  Hooks - ╚════██║   ██║   ██╔══██║██╔══██╗   ██║   
+2025-09-09 12:43:45.751 [main] INFO  Hooks - ███████║   ██║   ██║  ██║██║  ██║   ██║   
+2025-09-09 12:43:45.751 [main] INFO  Hooks - ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   
+2025-09-09 12:43:45.752 [main] INFO  Hooks - ========================================================================
+2025-09-09 12:43:46.874 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+2025-09-09 12:43:46.941 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as /Users/praveenkanthj/.cache/selenium/chromedriver/mac64/139.0.7258.154/chromedriver
+2025-09-09 12:43:48.791 [main] INFO  ConfigReader - ✅ Loaded config.properties successfully
+2025-09-09 12:43:48.792 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 12:43:50.673 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - ======================================= N O   E R R O R S   F O U N D =============================================
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - All good to go! No errors were found in the log file. 👍
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - ========================================================================
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - ███████╗███╗   ██╗██████╗ 
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - ██╔════╝████╗  ██║██╔══██╗
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - █████╗  ██╔██╗ ██║██║  ██║
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - ██╔══╝  ██║╚██╗██║██║  ██║
+2025-09-09 12:46:55.826 [main] INFO  RunCucumberTest - ███████╗██║ ╚████║██████╔╝
+2025-09-09 12:46:55.827 [main] INFO  RunCucumberTest - ╚══════╝╚═╝  ╚═══╝╚═════╝ 
+2025-09-09 12:46:55.827 [main] INFO  RunCucumberTest - ========================================================================

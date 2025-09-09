@@ -1,0 +1,599 @@
+{
+    "name": "type0",
+    "type": "record",
+    "fields": [
+        {
+            "name": "ExceptionRequest",
+            "type": [
+                "null",
+                {
+                    "name": "ExceptionRequest",
+                    "type": "record",
+                    "fields": [
+                        {
+                            "name": "Header",
+                            "type": [
+                                "null",
+                                {
+                                    "name": "Header",
+                                    "type": "record",
+                                    "fields": [
+                                        {
+                                            "name": "ApplicationID",
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ],
+                                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd:ApplicationID",
+                                            "default": null
+                                        },
+                                        {
+                                            "name": "ComponentName",
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ],
+                                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd:ComponentName",
+                                            "default": null
+                                        },
+                                        {
+                                            "name": "Hostname",
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ],
+                                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd:Hostname",
+                                            "default": null
+                                        },
+                                        {
+                                            "name": "Timestamp_value",
+                                            "type": [
+                                                "null",
+                                                {
+                                                    "type": "long",
+                                                    "logicalType": "timestamp-millis"
+                                                }
+                                            ],
+                                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd:Timestamp",
+                                            "default": null
+                                        },
+                                        {
+                                            "name": "TransactionDomain",
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ],
+                                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd:TransactionDomain",
+                                            "default": null
+                                        },
+                                        {
+                                            "name": "TransactionType",
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ],
+                                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd:TransactionType",
+                                            "default": null
+                                        },
+                                        {
+                                            "name": "TransactionID",
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ],
+                                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd:TransactionID",
+                                            "default": null
+                                        }
+                                    ]
+                                }
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd:Header",
+                            "default": null
+                        },
+                        {
+                            "name": "ExceptionCode",
+                            "type": "string",
+                            "source": "element ExceptionCode"
+                        },
+                        {
+                            "name": "Message",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element Message",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionData",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element TransactionData",
+                            "default": null
+                        },
+                        {
+                            "name": "DumpAnalysis",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element DumpAnalysis",
+                            "default": null
+                        },
+                        {
+                            "name": "DataEncoding",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element DataEncoding",
+                            "default": null
+                        },
+                        {
+                            "name": "CorrelationID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element CorrelationID",
+                            "default": null
+                        },
+                        {
+                            "name": "Custom",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element Custom",
+                            "default": null
+                        },
+                        {
+                            "name": "Timeout",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element Timeout",
+                            "default": null
+                        },
+                        {
+                            "name": "ReplyDestination",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element ReplyDestination",
+                            "default": null
+                        },
+                        {
+                            "name": "NotificationChannel",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element NotificationChannel",
+                            "default": null
+                        },
+                        {
+                            "name": "RenderID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element RenderID",
+                            "default": null
+                        }
+                    ]
+                }
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Exception/CustomerExceptionRequest.xsd:ExceptionRequest"
+        },
+        {
+            "name": "DealerResponseHeader",
+            "type": [
+                "null",
+                {
+                    "name": "DealerResponseHeader",
+                    "type": "record",
+                    "fields": [
+                        {
+                            "name": "ApplicationID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseHeader.xsd:ApplicationID",
+                            "default": null
+                        },
+                        {
+                            "name": "ComponentName",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseHeader.xsd:ComponentName",
+                            "default": null
+                        },
+                        {
+                            "name": "Hostname",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseHeader.xsd:Hostname",
+                            "default": null
+                        },
+                        {
+                            "name": "Timestamp_value",
+                            "type": [
+                                "null",
+                                {
+                                    "type": "long",
+                                    "logicalType": "timestamp-millis"
+                                }
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseHeader.xsd:Timestamp",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionDomain",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseHeader.xsd:TransactionDomain",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionType",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseHeader.xsd:TransactionType",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseHeader.xsd:TransactionID",
+                            "default": null
+                        }
+                    ]
+                }
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseHeader.xsd:DealerResponseHeader"
+        },
+        {
+            "name": "DealerResponseFooter",
+            "type": [
+                "null",
+                {
+                    "name": "DealerResponseFooter",
+                    "type": "record",
+                    "fields": [
+                        {
+                            "name": "ApplicationID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseFooter.xsd:ApplicationID",
+                            "default": null
+                        },
+                        {
+                            "name": "ComponentName",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseFooter.xsd:ComponentName",
+                            "default": null
+                        },
+                        {
+                            "name": "Hostname",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseFooter.xsd:Hostname",
+                            "default": null
+                        },
+                        {
+                            "name": "Timestamp_value",
+                            "type": [
+                                "null",
+                                {
+                                    "type": "long",
+                                    "logicalType": "timestamp-millis"
+                                }
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseFooter.xsd:Timestamp",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionDomain",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseFooter.xsd:TransactionDomain",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionType",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseFooter.xsd:TransactionType",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseFooter.xsd:TransactionID",
+                            "default": null
+                        }
+                    ]
+                }
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseFooter.xsd:DealerResponseFooter"
+        },
+        {
+            "name": "DealerHeader",
+            "type": [
+                "null",
+                {
+                    "name": "DealerHeader",
+                    "type": "record",
+                    "fields": [
+                        {
+                            "name": "ApplicationID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:ApplicationID",
+                            "default": null
+                        },
+                        {
+                            "name": "ComponentName",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:ComponentName",
+                            "default": null
+                        },
+                        {
+                            "name": "Hostname",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:Hostname",
+                            "default": null
+                        },
+                        {
+                            "name": "Timestamp_value",
+                            "type": [
+                                "null",
+                                {
+                                    "type": "long",
+                                    "logicalType": "timestamp-millis"
+                                }
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:Timestamp",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionDomain",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:TransactionDomain",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionType",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:TransactionType",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:TransactionID",
+                            "default": null
+                        }
+                    ]
+                }
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:DealerHeader"
+        },
+        {
+            "name": "Footer",
+            "type": [
+                "null",
+                {
+                    "name": "Footer",
+                    "type": "record",
+                    "fields": [
+                        {
+                            "name": "ApplicationID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestFooter.xsd:ApplicationID",
+                            "default": null
+                        },
+                        {
+                            "name": "ComponentName",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestFooter.xsd:ComponentName",
+                            "default": null
+                        },
+                        {
+                            "name": "Hostname",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestFooter.xsd:Hostname",
+                            "default": null
+                        },
+                        {
+                            "name": "Timestamp_value",
+                            "type": [
+                                "null",
+                                {
+                                    "type": "long",
+                                    "logicalType": "timestamp-millis"
+                                }
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestFooter.xsd:Timestamp",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionDomain",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestFooter.xsd:TransactionDomain",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionType",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestFooter.xsd:TransactionType",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestFooter.xsd:TransactionID",
+                            "default": null
+                        }
+                    ]
+                }
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestFooter.xsd:Footer"
+        },
+        {
+            "name": "Dealer",
+            "type": [
+                "null",
+                {
+                    "name": "Dealer",
+                    "type": "record",
+                    "fields": [
+                        {
+                            "name": "ApplicationID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestFooter.xsd:ApplicationID",
+                            "default": null
+                        },
+                        {
+                            "name": "ComponentName",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestFooter.xsd:ComponentName",
+                            "default": null
+                        },
+                        {
+                            "name": "Hostname",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestFooter.xsd:Hostname",
+                            "default": null
+                        },
+                        {
+                            "name": "Timestamp_value",
+                            "type": [
+                                "null",
+                                {
+                                    "type": "long",
+                                    "logicalType": "timestamp-millis"
+                                }
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestFooter.xsd:Timestamp",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionDomain",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestFooter.xsd:TransactionDomain",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionType",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestFooter.xsd:TransactionType",
+                            "default": null
+                        },
+                        {
+                            "name": "TransactionID",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestFooter.xsd:TransactionID",
+                            "default": null
+                        }
+                    ]
+                }
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestFooter.xsd:Dealer"
+        },
+        {
+            "name": "Header",
+            "type": [
+                "null",
+                "Header"
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd:Header"
+        }
+    ],
+    "source": "document",
+    "namespace": "<<PLEASE SPECIFY NAMESPACE>>"
+}

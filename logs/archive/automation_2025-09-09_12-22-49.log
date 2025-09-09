@@ -1,0 +1,218 @@
+2025-09-09 12:03:10.591 [main] INFO  RunCucumberTest - Cleared original log file for the new run.
+2025-09-09 12:21:04.048 [main] INFO  RunCucumberTest - 🟢 System keep-awake thread started.
+2025-09-09 12:21:04.476 [main] INFO  Hooks - ========================================================================
+2025-09-09 12:21:04.476 [main] INFO  Hooks - ███████╗████████╗ █████╗ ██████╗ ████████╗
+2025-09-09 12:21:04.476 [main] INFO  Hooks - ██╔════╝╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝
+2025-09-09 12:21:04.476 [main] INFO  Hooks - ███████╗   ██║   ███████║██████╔╝   ██║   
+2025-09-09 12:21:04.477 [main] INFO  Hooks - ╚════██║   ██║   ██╔══██║██╔══██╗   ██║   
+2025-09-09 12:21:04.477 [main] INFO  Hooks - ███████║   ██║   ██║  ██║██║  ██║   ██║   
+2025-09-09 12:21:04.477 [main] INFO  Hooks - ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   
+2025-09-09 12:21:04.477 [main] INFO  Hooks - ========================================================================
+2025-09-09 12:21:05.020 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+2025-09-09 12:21:05.078 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as /Users/praveenkanthj/.cache/selenium/chromedriver/mac64/139.0.7258.154/chromedriver
+2025-09-09 12:21:07.093 [main] INFO  ConfigReader - ✅ Loaded config.properties successfully
+2025-09-09 12:21:07.094 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 12:21:08.691 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 12:21:44.518 [main] INFO  HomePage - ✅ Sign-in successful: Navigated to expected URL.
+2025-09-09 12:21:44.518 [main] INFO  HomePage - Action: Verifying page title...
+2025-09-09 12:21:44.571 [main] INFO  HomePage - Result: ✅ Page title verified successfully.
+2025-09-09 12:21:46.230 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 12:21:58.600 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 12:21:58.611 [main] INFO  ConnectorConfigPage -  ██████╗  ██████╗ ███╗   ██╗███╗   ██╗███████╗ ██████╗ ████████╗ ██████╗  ██████╗ 
+2025-09-09 12:21:58.611 [main] INFO  ConnectorConfigPage - ██╔════╝ ██╔═══██╗████╗  ██║████╗  ██║██╔════╝██╔════╝    ██╔══╝██╔═══██╗██╔═══██╗
+2025-09-09 12:21:58.611 [main] INFO  ConnectorConfigPage - ██║      ██║   ██║██╔██╗ ██║██╔██╗ ██║█████╗  ██║         ██║   ██║   ██║██████╔╝
+2025-09-09 12:21:58.611 [main] INFO  ConnectorConfigPage - ██║      ██║   ██║██║╚██╗██║██║╚██╗██║██╔══╝  ██║         ██║   ██║   ██║██╔══██╗
+2025-09-09 12:21:58.611 [main] INFO  ConnectorConfigPage - ╚██████  ╚██████╔╝██║ ╚████║██║ ╚████║███████╗╚██████╔    ██║   ╚██████╔╝██║  ██╗
+2025-09-09 12:21:58.611 [main] INFO  ConnectorConfigPage -  ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝╚══════╝ ╚═════╝    ╚═╝    ╚═════╝ ╚═╝  ╚═╝
+2025-09-09 12:21:58.612 [main] INFO  ConnectorConfigPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:21:58.612 [main] INFO  ConnectorConfigPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 12:21:58.634 [main] INFO  ConnectorConfigPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:21:58.806 [main] INFO  ConnectorConfigPage - ✅ Success Icon Clicked.
+2025-09-09 12:22:00.623 [main] INFO  ConnectorConfigPage - ⏳ Waiting for Connector Content table to load...
+2025-09-09 12:22:02.130 [main] INFO  ConnectorConfigPage - 👉 Setting page records to 100...
+2025-09-09 12:22:02.204 [main] INFO  ConnectorConfigPage - ⏳ Waiting for all checkboxes to be available after page reload...
+2025-09-09 12:22:02.231 [main] INFO  ConnectorConfigPage - 👉 Selecting the 'select all' checkbox for Connector files.
+2025-09-09 12:22:02.274 [main] INFO  ConnectorConfigPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 12:22:02.345 [main] INFO  ConnectorConfigPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 12:22:03.826 [main] INFO  ConnectorConfigPage - ✅ Download request success message appeared: Download request accepted. Processing started.
+2025-09-09 12:22:03.826 [main] INFO  ConnectorConfigPage - ⏳ Waiting for request success message to disappear...
+2025-09-09 12:22:08.499 [main] INFO  ConnectorConfigPage - ✅ Download request success message disappeared.
+2025-09-09 12:22:08.513 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 12:22:08.948 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 12:22:08.948 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 12:22:08.948 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 12:22:10.174 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_Connector_Files.zip'
+2025-09-09 12:22:10.175 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_Connector_Files.zip'
+2025-09-09 12:22:10.249 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_Connector_Files.zip'
+2025-09-09 12:22:10.334 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_Connector_Files.zip'.
+2025-09-09 12:22:11.555 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 12:22:11.684 [main] INFO  ConnectorConfigPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:22:11.684 [main] INFO  ConnectorConfigPage - ⏳ Waiting for Connector Success Icon to be clickable...
+2025-09-09 12:22:12.859 [main] INFO  ConnectorConfigPage - 👉 Clicking Success Icon for Connector 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:22:12.981 [main] INFO  ConnectorConfigPage - ✅ Connector Success Icon Clicked.
+2025-09-09 12:22:14.836 [main] INFO  ConnectorConfigPage - ⏳ Waiting for Connector Content table to load...
+2025-09-09 12:22:14.847 [main] INFO  ConnectorConfigPage - ✅ Connector Content table is present.
+2025-09-09 12:22:15.016 [main] INFO  ConnectorConfigPage - 👉 Selecting Connector file checkbox...
+2025-09-09 12:22:15.111 [main] INFO  ConnectorConfigPage - ✅ Connector file checkbox selected.
+2025-09-09 12:22:16.688 [main] INFO  ConnectorConfigPage - 👉 Expected Total Queues & Topics :22
+2025-09-09 12:22:16.689 [main] INFO  ConnectorConfigPage - 👉 Actual Total Queues & Topics :22
+2025-09-09 12:22:16.689 [main] INFO  ConnectorConfigPage - ✅ Actual and Expected value equal
+2025-09-09 12:22:16.973 [main] INFO  ConnectorConfigPage - 👉 Clicking View button...
+2025-09-09 12:22:19.073 [main] INFO  ConnectorConfigPage - ❌ Missing file in actual result: .DS_Store
+2025-09-09 12:22:19.073 [main] INFO  ConnectorConfigPage - ***************************************************************
+2025-09-09 12:22:19.075 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'CFK Kafka Topics Resource'
+2025-09-09 12:22:19.076 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: CFK Kafka Topics Resource
+2025-09-09 12:22:19.364 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: CFK Kafka Topics Resource
+2025-09-09 12:22:19.451 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: CFK Kafka Topics Resource
+2025-09-09 12:22:20.952 [main] INFO  ConnectorConfigPage - 👉Clicked kafka CFK Kafka Topics Resource...
+2025-09-09 12:22:20.952 [main] INFO  ConnectorConfigPage - ✅ Matched: cfk.yaml
+2025-09-09 12:22:20.952 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:20.954 [main] INFO  ConnectorConfigPage - 👉 Viewing Kafka Content: 'Shell Script'
+2025-09-09 12:22:20.954 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Shell Script
+2025-09-09 12:22:20.980 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Shell Script
+2025-09-09 12:22:21.030 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Shell Script
+2025-09-09 12:22:22.533 [main] INFO  ConnectorConfigPage - 👉 Shell Script  topic create count...
+2025-09-09 12:22:22.548 [main] INFO  ConnectorConfigPage - 👉 Connector Shell script topic create count :14
+2025-09-09 12:22:22.549 [main] INFO  ConnectorConfigPage - ✅ Matched: topic_creation_script.sh
+2025-09-09 12:22:22.549 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:22.551 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:22.551 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:22.573 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:22.652 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:22.653 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: RESTDispatcher_HTTP Receiver_HttpSource
+2025-09-09 12:22:22.711 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: RESTDispatcher_HTTP Receiver_HttpSource
+2025-09-09 12:22:24.212 [main] INFO  ConnectorConfigPage - ✅ Matched: RESTDispatcher_HTTP Receiver_HttpSource.json
+2025-09-09 12:22:24.212 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:24.214 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:24.214 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:24.235 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:24.277 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:24.277 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: CreateBuyRecord_InsertBuyRecord_JdbcSink
+2025-09-09 12:22:24.288 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: CreateBuyRecord_InsertBuyRecord_JdbcSink
+2025-09-09 12:22:25.793 [main] INFO  ConnectorConfigPage - ✅ Matched: CreateBuyRecord_InsertBuyRecord_JdbcSink.json
+2025-09-09 12:22:25.794 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:25.797 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:25.797 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:25.818 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:25.858 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:25.859 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSource
+2025-09-09 12:22:25.868 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSource
+2025-09-09 12:22:27.370 [main] INFO  ConnectorConfigPage - ✅ Matched: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSource.json
+2025-09-09 12:22:27.370 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:27.373 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:27.373 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:27.393 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:27.434 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:27.434 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSink
+2025-09-09 12:22:27.446 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSink
+2025-09-09 12:22:28.948 [main] INFO  ConnectorConfigPage - ✅ Matched: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSink.json
+2025-09-09 12:22:28.948 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:28.951 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:28.951 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:28.971 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:29.014 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:29.014 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: GetVendorPaytypeXREF_GetVendorPaytypeXREF_JdbcSource
+2025-09-09 12:22:29.025 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: GetVendorPaytypeXREF_GetVendorPaytypeXREF_JdbcSource
+2025-09-09 12:22:30.529 [main] INFO  ConnectorConfigPage - ✅ Matched: GetVendorPaytypeXREF_GetVendorPaytypeXREF_JdbcSource.json
+2025-09-09 12:22:30.529 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:30.531 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:30.532 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:30.552 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:30.596 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:30.596 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: FraudFTPWorkingFiles_Group_SFTPSource
+2025-09-09 12:22:30.606 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: FraudFTPWorkingFiles_Group_SFTPSource
+2025-09-09 12:22:32.107 [main] INFO  ConnectorConfigPage - ✅ Matched: FraudFTPWorkingFiles_Group_SFTPSource.json
+2025-09-09 12:22:32.107 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:32.110 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:32.110 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:32.131 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:32.173 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:32.173 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: WSDLDownloader_HTTP Receiver_HttpSource
+2025-09-09 12:22:32.184 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: WSDLDownloader_HTTP Receiver_HttpSource
+2025-09-09 12:22:33.686 [main] INFO  ConnectorConfigPage - ✅ Matched: WSDLDownloader_HTTP Receiver_HttpSource.json
+2025-09-09 12:22:33.686 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:33.688 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:33.688 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:33.709 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:33.750 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:33.750 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: FraudFTPWorkingFiles_Group_SFTPSink
+2025-09-09 12:22:33.761 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: FraudFTPWorkingFiles_Group_SFTPSink
+2025-09-09 12:22:35.263 [main] INFO  ConnectorConfigPage - ✅ Matched: FraudFTPWorkingFiles_Group_SFTPSink.json
+2025-09-09 12:22:35.263 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:35.265 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:35.265 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:35.285 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:35.329 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:35.329 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: CreateProductRecord_InsertProduct_JdbcSink
+2025-09-09 12:22:35.340 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: CreateProductRecord_InsertProduct_JdbcSink
+2025-09-09 12:22:36.845 [main] INFO  ConnectorConfigPage - ✅ Matched: CreateProductRecord_InsertProduct_JdbcSink.json
+2025-09-09 12:22:36.845 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:36.846 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:36.846 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:36.865 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:36.908 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:36.908 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSource
+2025-09-09 12:22:36.918 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSource
+2025-09-09 12:22:38.420 [main] INFO  ConnectorConfigPage - ✅ Matched: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSource.json
+2025-09-09 12:22:38.420 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:38.423 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:38.423 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:38.456 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:38.496 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:38.496 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSink
+2025-09-09 12:22:38.506 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSink
+2025-09-09 12:22:40.011 [main] INFO  ConnectorConfigPage - ✅ Matched: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSink.json
+2025-09-09 12:22:40.011 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:40.013 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:40.013 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:40.032 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:40.075 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:40.075 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PsyIndustries_JmsUpdater_JDBC Query_JdbcSink
+2025-09-09 12:22:40.085 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PsyIndustries_JmsUpdater_JDBC Query_JdbcSink
+2025-09-09 12:22:41.591 [main] INFO  ConnectorConfigPage - ✅ Matched: PsyIndustries_JmsUpdater_JDBC Query_JdbcSink.json
+2025-09-09 12:22:41.591 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:41.593 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:41.593 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:41.614 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:41.657 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:41.657 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PublishToMQ_WebSphere MQ Put_IBMMQSink
+2025-09-09 12:22:41.668 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PublishToMQ_WebSphere MQ Put_IBMMQSink
+2025-09-09 12:22:43.168 [main] INFO  ConnectorConfigPage - ✅ Matched: PublishToMQ_WebSphere MQ Put_IBMMQSink.json
+2025-09-09 12:22:43.168 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:43.170 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:43.170 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:43.191 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:43.233 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:43.233 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: WSDLDownloader_Send HTTP Response_HttpSink
+2025-09-09 12:22:43.244 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: WSDLDownloader_Send HTTP Response_HttpSink
+2025-09-09 12:22:44.749 [main] INFO  ConnectorConfigPage - ✅ Matched: WSDLDownloader_Send HTTP Response_HttpSink.json
+2025-09-09 12:22:44.750 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:44.751 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:22:44.751 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:22:44.781 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:22:44.821 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:22:44.821 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PublishToMQ_WebSphere MQ Put_IBMMQSource
+2025-09-09 12:22:44.831 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PublishToMQ_WebSphere MQ Put_IBMMQSource
+2025-09-09 12:22:46.337 [main] INFO  ConnectorConfigPage - ✅ Matched: PublishToMQ_WebSphere MQ Put_IBMMQSource.json
+2025-09-09 12:22:46.337 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:46.341 [main] INFO  ConnectorConfigPage - 👉 Verifying Connection Configuration count...
+2025-09-09 12:22:46.341 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Connection Configurations
+2025-09-09 12:22:46.365 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Connection Configurations
+2025-09-09 12:22:46.436 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Connection Configurations
+2025-09-09 12:22:46.481 [main] INFO  ConnectorConfigPage - 👉 Connection Configuration count :20
+2025-09-09 12:22:46.482 [main] INFO  ConnectorConfigPage - ✅ Actual and Expected Kafka topic resource count are equal
+2025-09-09 12:22:47.030 [main] INFO  ConnectorConfigPage - ✅ Matched: Connections_Configurations.yaml
+2025-09-09 12:22:47.030 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:22:47.031 [main] INFO  ConnectorConfigPage - 👉 Closing Connector Content window
+2025-09-09 12:22:49.102 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 12:22:49.102 [main] INFO  RunCucumberTest - ======================================= N O   E R R O R S   F O U N D =============================================
+2025-09-09 12:22:49.102 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 12:22:49.102 [main] INFO  RunCucumberTest - All good to go! No errors were found in the log file. 👍
+2025-09-09 12:22:49.102 [main] INFO  RunCucumberTest - ========================================================================
+2025-09-09 12:22:49.103 [main] INFO  RunCucumberTest - ███████╗███╗   ██╗██████╗ 
+2025-09-09 12:22:49.103 [main] INFO  RunCucumberTest - ██╔════╝████╗  ██║██╔══██╗
+2025-09-09 12:22:49.103 [main] INFO  RunCucumberTest - █████╗  ██╔██╗ ██║██║  ██║
+2025-09-09 12:22:49.103 [main] INFO  RunCucumberTest - ██╔══╝  ██║╚██╗██║██║  ██║
+2025-09-09 12:22:49.103 [main] INFO  RunCucumberTest - ███████╗██║ ╚████║██████╔╝
+2025-09-09 12:22:49.103 [main] INFO  RunCucumberTest - ╚══════╝╚═╝  ╚═══╝╚═════╝ 
+2025-09-09 12:22:49.103 [main] INFO  RunCucumberTest - ========================================================================

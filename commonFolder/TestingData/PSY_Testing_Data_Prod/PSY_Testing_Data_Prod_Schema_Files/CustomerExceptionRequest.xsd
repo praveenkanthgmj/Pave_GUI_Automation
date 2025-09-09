@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xsd:schema xmlns="http://www.tibco.com/Customer/CommonLE/namespace/Public/Exception/CustomerExceptionRequest.xsd"
+	 xmlns:Common="http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd"
+	 xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+	 targetNamespace="http://www.tibco.com/Customer/CommonLE/namespace/Public/Exception/CustomerExceptionRequest.xsd"
+	 elementFormDefault="unqualified"
+	 attributeFormDefault="unqualified">
+	<xsd:import namespace="http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestHeader.xsd" schemaLocation="../Common/CustomerRequestHeader.xsd"/>
+	<xsd:import namespace="http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestFooter.xsd" schemaLocation="../Common/DealerRequestFooter.xsd"/>
+	<xsd:import namespace="http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerRequestFooter.xsd" schemaLocation="../Common/CustomerRequestFooter.xsd"/>
+	<xsd:import namespace="http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd" schemaLocation="../Common/DealerRequestHeader.xsd"/>
+	<xsd:import namespace="http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseFooter.xsd" schemaLocation="../Common/CustomerResponseFooter.xsd"/>
+	<xsd:import namespace="http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/CustomerResponseHeader.xsd" schemaLocation="../Common/CustomerResponseHeader.xsd"/>
+	<xsd:element name="ExceptionRequest">
+		<xsd:complexType>
+			<xsd:sequence>
+				<xsd:element ref="Common:Header" minOccurs="0"/>
+				<xsd:element name="ExceptionCode" type="xsd:string"/>
+				<xsd:element name="Message" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="TransactionData" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="DumpAnalysis" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="DataEncoding" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="CorrelationID" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="Custom" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="Timeout" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="ReplyDestination" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="NotificationChannel" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="RenderID" type="xsd:string" minOccurs="0"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+</xsd:schema>

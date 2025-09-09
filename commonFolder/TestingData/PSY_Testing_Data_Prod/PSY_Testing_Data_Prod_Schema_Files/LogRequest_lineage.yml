@@ -1,0 +1,4 @@
+../Common/RequestFooter.xsd: {}
+../Common/RequestHeader.xsd: {}
+../Common/ResponseFooter.xsd: {}
+../Common/ResponseHeader.xsd: {}

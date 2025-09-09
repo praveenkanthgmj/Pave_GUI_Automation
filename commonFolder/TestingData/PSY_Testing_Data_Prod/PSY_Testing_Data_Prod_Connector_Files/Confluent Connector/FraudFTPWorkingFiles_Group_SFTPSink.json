@@ -1,0 +1,25 @@
+{
+    "name": "FraudFTPWorkingFiles_Group_SFTPSink",
+    "config": {
+        "confluent.license": "",
+        "confluent.topic.bootstrap.servers": "<<PLEASE SPECIFY BOOTSTRAP SERVER DETAILS>>",
+        "confluent.topic.replication.factor": "1",
+        "connector.class": "io.confluent.connect.sftp.SftpSinkConnector",
+        "errors.deadletterqueue.topic.name": "dlq",
+        "errors.deadletterqueue.topic.replication.factor": "1",
+        "errors.tolerance": "all",
+        "flush.size": "3",
+        "format.class": "io.confluent.connect.sftp.sink.format.json.JsonFormat",
+        "partitioner.class": "io.confluent.connect.storage.partitioner.DefaultPartitioner",
+        "schema.compatibility": "NONE",
+        "schema.generator.class": "io.confluent.connect.storage.hive.schema.DefaultSchemaGenerator",
+        "sftp.host": "eu-central-1.sftpcloud.io",
+        "sftp.password": "av3LDDp0ghsF6TiVg8LPzpcsI0nzK4GG",
+        "sftp.port": "22",
+        "sftp.username": "4014e742375644eb8f9bd70f2904c209",
+        "sftp.working.dir": "/Demo_project/",
+        "storage.class": "io.confluent.connect.sftp.sink.storage.SftpSinkStorage",
+        "tasks.max": "1",
+        "topics": "PSY_Testing_Data_Updated_V1_FraudFTPWorkingFiles_Group_SFTPSink"
+    }
+}

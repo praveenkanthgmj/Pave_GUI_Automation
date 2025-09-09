@@ -1,0 +1,493 @@
+2025-09-09 11:44:46.940 [main] INFO  RunCucumberTest - Cleared original log file for the new run.
+2025-09-09 11:56:22.038 [main] INFO  RunCucumberTest - 🟢 System keep-awake thread started.
+2025-09-09 11:56:22.441 [main] INFO  Hooks - ========================================================================
+2025-09-09 11:56:22.441 [main] INFO  Hooks - ███████╗████████╗ █████╗ ██████╗ ████████╗
+2025-09-09 11:56:22.441 [main] INFO  Hooks - ██╔════╝╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝
+2025-09-09 11:56:22.441 [main] INFO  Hooks - ███████╗   ██║   ███████║██████╔╝   ██║   
+2025-09-09 11:56:22.441 [main] INFO  Hooks - ╚════██║   ██║   ██╔══██║██╔══██╗   ██║   
+2025-09-09 11:56:22.442 [main] INFO  Hooks - ███████║   ██║   ██║  ██║██║  ██║   ██║   
+2025-09-09 11:56:22.442 [main] INFO  Hooks - ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   
+2025-09-09 11:56:22.442 [main] INFO  Hooks - ========================================================================
+2025-09-09 11:56:23.008 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+2025-09-09 11:56:23.054 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as /Users/praveenkanthj/.cache/selenium/chromedriver/mac64/139.0.7258.154/chromedriver
+2025-09-09 11:56:24.733 [main] INFO  ConfigReader - ✅ Loaded config.properties successfully
+2025-09-09 11:56:24.733 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 11:56:26.285 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 11:57:16.124 [main] INFO  HomePage - ✅ Sign-in successful: Navigated to expected URL.
+2025-09-09 11:57:16.125 [main] INFO  HomePage - Action: Verifying page title...
+2025-09-09 11:57:16.172 [main] INFO  HomePage - Result: ✅ Page title verified successfully.
+2025-09-09 11:57:17.829 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 11:57:29.739 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 11:57:29.749 [main] INFO  MapperPage - ███╗   ███╗  █████╗  ██████╗  ██████╗  ███████╗ ██████╗ 
+2025-09-09 11:57:29.749 [main] INFO  MapperPage - ████╗ ████║ ██╔══██╗ ██╔══██╗ ██╔══██╗ ██╔════╝ ██╔══██╗
+2025-09-09 11:57:29.749 [main] INFO  MapperPage - ██╔████╔██║ ███████║ ██████╔╝ ██████╔╝ █████╗   ██████╔╝
+2025-09-09 11:57:29.749 [main] INFO  MapperPage - ██║╚██╔╝██║ ██╔══██║ ██╔══╝   ██╔══╝   ██╔══╝   ██╔══██╗
+2025-09-09 11:57:29.749 [main] INFO  MapperPage - ██║ ╚═╝ ██║ ██║  ██║ ██║      ██║      ███████╗ ██║  ██╗
+2025-09-09 11:57:29.749 [main] INFO  MapperPage - ╚═╝     ╚═╝ ╚═╝  ╚═╝ ╚═╝      ╚═╝      ╚══════╝ ╚═╝  ╚═╝
+2025-09-09 11:57:29.750 [main] INFO  MapperPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 11:57:29.750 [main] INFO  MapperPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 11:57:29.774 [main] INFO  MapperPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 11:57:29.952 [main] INFO  MapperPage - ✅ Success Icon Clicked.
+2025-09-09 11:57:31.777 [main] INFO  MapperPage - ⏳ Waiting for Mapper Documents Content table to load...
+2025-09-09 11:57:33.283 [main] INFO  MapperPage - 👉 Setting page records to 100...
+2025-09-09 11:57:33.358 [main] INFO  MapperPage - ⏳ Waiting for all checkboxes to be available after page reload...
+2025-09-09 11:57:33.387 [main] INFO  MapperPage - 👉 Selecting the 'select all' checkbox for Mapper files.
+2025-09-09 11:57:33.433 [main] INFO  MapperPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 11:57:33.511 [main] INFO  MapperPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 11:57:35.163 [main] INFO  MapperPage - ✅ Download request success message appeared: Download request accepted. Processing started.
+2025-09-09 11:57:35.164 [main] INFO  MapperPage - ⏳ Waiting for request success message to disappear...
+2025-09-09 11:57:39.421 [main] INFO  MapperPage - ✅ Download request success message disappeared.
+2025-09-09 11:57:39.440 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 11:57:40.339 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 11:57:40.339 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 11:57:40.340 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 11:57:41.549 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_Mapper_Files.zip'
+2025-09-09 11:57:41.550 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_Mapper_Files.zip'
+2025-09-09 11:57:41.615 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_Mapper_Files.zip'
+2025-09-09 11:57:41.690 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_Mapper_Files.zip'.
+2025-09-09 11:57:42.907 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 11:57:43.023 [main] INFO  MapperPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 11:57:43.023 [main] INFO  MapperPage - ⏳ Waiting for Mapper Success Icon to be clickable...
+2025-09-09 11:57:44.200 [main] INFO  MapperPage - 👉 Clicking Success Icon for Mapper 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 11:57:44.312 [main] INFO  MapperPage - ✅ Mapper Success Icon Clicked.
+2025-09-09 11:57:46.165 [main] INFO  MapperPage - ⏳ Waiting for Mapper Content table to load...
+2025-09-09 11:57:46.180 [main] INFO  MapperPage - ✅ Mapper Content table is present.
+2025-09-09 11:57:46.201 [main] INFO  MapperPage - 👉 Checkbox is not selected before so selecting...
+2025-09-09 11:57:46.248 [main] INFO  MapperPage - 👉 Clicking View button...
+2025-09-09 11:57:48.348 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Processes'
+2025-09-09 11:57:48.348 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Processes
+2025-09-09 11:57:48.380 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Processes
+2025-09-09 11:57:48.431 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Processes
+2025-09-09 11:57:49.935 [main] INFO  MapperPage - 👉Clicked Processes...
+2025-09-09 11:57:49.936 [main] INFO  MapperPage - Matched: Processes.csv
+2025-09-09 11:57:49.936 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 11:57:49.968 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Field Mappings'
+2025-09-09 11:57:49.968 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Field Mappings
+2025-09-09 11:57:49.998 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Field Mappings
+2025-09-09 11:57:50.044 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Field Mappings
+2025-09-09 11:57:51.545 [main] INFO  MapperPage - 👉Clicked Field Mappings...
+2025-09-09 11:57:51.546 [main] INFO  MapperPage - Matched: Field Mappings.csv
+2025-09-09 11:57:51.546 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 11:57:51.548 [main] INFO  MapperPage - ⏭️ Skipping non-CSV file: .DS_Store
+2025-09-09 11:57:51.558 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Transitions'
+2025-09-09 11:57:51.558 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Transition
+2025-09-09 11:58:01.588 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Transitions
+2025-09-09 11:58:01.620 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Transitions
+2025-09-09 11:58:01.668 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Transitions
+2025-09-09 11:58:03.169 [main] INFO  MapperPage - 👉Clicked Transitions...
+2025-09-09 11:58:03.170 [main] INFO  MapperPage - Matched: Transitions.csv
+2025-09-09 11:58:03.170 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 11:58:04.703 [main] INFO  MapperPage - Matched: Activities.csv
+2025-09-09 11:58:04.703 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 11:58:04.705 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Use Cases'
+2025-09-09 11:58:04.706 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Use Cases
+2025-09-09 11:58:04.738 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Use Cases
+2025-09-09 11:58:04.786 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Use Cases
+2025-09-09 11:58:06.289 [main] INFO  MapperPage - 👉Clicked Use Cases...
+2025-09-09 11:58:06.290 [main] INFO  MapperPage - Matched: Use Cases.csv
+2025-09-09 11:58:06.290 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 11:58:06.298 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Mapping References'
+2025-09-09 11:58:06.299 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Mapping References
+2025-09-09 11:58:06.330 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Mapping References
+2025-09-09 11:58:06.374 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Mapping References
+2025-09-09 11:58:07.878 [main] INFO  MapperPage - 👉Clicked Mapping References...
+2025-09-09 11:58:07.879 [main] INFO  MapperPage - Matched: Mapping References.csv
+2025-09-09 11:58:07.879 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 11:58:07.880 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Use Cases'
+2025-09-09 11:58:07.880 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Use Cases
+2025-09-09 11:58:07.908 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Use Cases
+2025-09-09 11:58:07.955 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Use Cases
+2025-09-09 11:58:09.461 [main] INFO  MapperPage - 👉Clicked Use Cases...
+2025-09-09 11:58:09.470 [main] INFO  MapperPage - Attempting to set page size to 100...
+2025-09-09 11:58:11.549 [main] INFO  MapperPage - ✅ Successfully set page size to 100.
+2025-09-09 11:58:11.550 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Use Cases'
+2025-09-09 11:58:11.550 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Use Cases
+2025-09-09 11:58:11.577 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Use Cases
+2025-09-09 11:58:11.611 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Use Cases
+2025-09-09 11:58:13.117 [main] INFO  MapperPage - 👉Clicked Use Cases...
+2025-09-09 11:58:13.119 [main] INFO  MapperPage - Found 26 Use case Marmaid Diagrams to process.
+2025-09-09 11:58:13.120 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreatePremiumProductCustomizationUpgradeRequestsKafka
+2025-09-09 11:58:13.264 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumProductCustomizationUpgradeRequestsKafka'.
+2025-09-09 11:58:14.380 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:15.393 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumProductCustomizationUpgradeRequestsKafka.svg (5555 bytes)
+2025-09-09 11:58:15.394 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumProductCustomizationUpgradeRequestsKafka.svg] with downloaded file [CreatePremiumProductCustomizationUpgradeRequestsKafka.svg].
+2025-09-09 11:58:15.396 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:15.467 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:16.469 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreateProductRecord
+2025-09-09 11:58:16.538 [main] INFO  MapperPage -  -> Clicked link for 'CreateProductRecord'.
+2025-09-09 11:58:17.621 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:18.626 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreateProductRecord.svg (8002 bytes)
+2025-09-09 11:58:18.626 [main] INFO  MapperPage -  -> Comparing expected file [CreateProductRecord.svg] with downloaded file [CreateProductRecord.svg].
+2025-09-09 11:58:18.628 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:18.697 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:19.702 [main] INFO  MapperPage - Processing Use case marmaid diagram:: addMultipleSOCtoCustomerStub
+2025-09-09 11:58:19.773 [main] INFO  MapperPage -  -> Clicked link for 'addMultipleSOCtoCustomerStub'.
+2025-09-09 11:58:20.901 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:21.910 [main] INFO  MapperPage -  -> ✅ Downloaded file found: addMultipleSOCtoCustomerStub.svg (5554 bytes)
+2025-09-09 11:58:21.910 [main] INFO  MapperPage -  -> Comparing expected file [addMultipleSOCtoCustomerStub.svg] with downloaded file [addMultipleSOCtoCustomerStub.svg].
+2025-09-09 11:58:21.912 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:21.977 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:22.982 [main] INFO  MapperPage - Processing Use case marmaid diagram:: RESTDispatcher
+2025-09-09 11:58:23.114 [main] INFO  MapperPage -  -> Clicked link for 'RESTDispatcher'.
+2025-09-09 11:58:24.186 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:25.194 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RESTDispatcher.svg (5500 bytes)
+2025-09-09 11:58:25.195 [main] INFO  MapperPage -  -> Comparing expected file [RESTDispatcher.svg] with downloaded file [RESTDispatcher.svg].
+2025-09-09 11:58:25.197 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:25.260 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:26.263 [main] INFO  MapperPage - Processing Use case marmaid diagram:: Generic Secure HTTP and SOAP Adapter
+2025-09-09 11:58:26.412 [main] INFO  MapperPage -  -> Clicked link for 'Generic Secure HTTP and SOAP Adapter'.
+2025-09-09 11:58:27.485 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:28.492 [main] INFO  MapperPage -  -> ✅ Downloaded file found: Generic Secure HTTP and SOAP Adapter.svg (5711 bytes)
+2025-09-09 11:58:28.493 [main] INFO  MapperPage -  -> Comparing expected file [Generic Secure HTTP and SOAP Adapter.svg] with downloaded file [Generic Secure HTTP and SOAP Adapter.svg].
+2025-09-09 11:58:28.494 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:28.555 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:29.557 [main] INFO  MapperPage - Processing Use case marmaid diagram:: AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq
+2025-09-09 11:58:29.627 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq'.
+2025-09-09 11:58:30.684 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:31.691 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg (5607 bytes)
+2025-09-09 11:58:31.692 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg] with downloaded file [AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg].
+2025-09-09 11:58:31.694 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:31.759 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:32.761 [main] INFO  MapperPage - Processing Use case marmaid diagram:: WebSelfCareTopLevelErrors
+2025-09-09 11:58:32.904 [main] INFO  MapperPage -  -> Clicked link for 'WebSelfCareTopLevelErrors'.
+2025-09-09 11:58:33.972 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:34.978 [main] INFO  MapperPage -  -> ✅ Downloaded file found: WebSelfCareTopLevelErrors.svg (7071 bytes)
+2025-09-09 11:58:34.979 [main] INFO  MapperPage -  -> Comparing expected file [WebSelfCareTopLevelErrors.svg] with downloaded file [WebSelfCareTopLevelErrors.svg].
+2025-09-09 11:58:34.980 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:35.038 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:36.039 [main] INFO  MapperPage - Processing Use case marmaid diagram:: PaymentTechReplaceCreditCardSrcASF
+2025-09-09 11:58:36.184 [main] INFO  MapperPage -  -> Clicked link for 'PaymentTechReplaceCreditCardSrcASF'.
+2025-09-09 11:58:37.416 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:38.423 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PaymentTechReplaceCreditCardSrcASF.svg (7504 bytes)
+2025-09-09 11:58:38.423 [main] INFO  MapperPage -  -> Comparing expected file [PaymentTechReplaceCreditCardSrcASF.svg] with downloaded file [PaymentTechReplaceCreditCardSrcASF.svg].
+2025-09-09 11:58:38.425 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:38.488 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:39.493 [main] INFO  MapperPage - Processing Use case marmaid diagram:: AuthorizePremiumProductCustomizationUpgradeRequestsKafka
+2025-09-09 11:58:39.627 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumProductCustomizationUpgradeRequestsKafka'.
+2025-09-09 11:58:40.762 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:41.769 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg (5553 bytes)
+2025-09-09 11:58:41.770 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg] with downloaded file [AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg].
+2025-09-09 11:58:41.772 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:41.834 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:42.837 [main] INFO  MapperPage - Processing Use case marmaid diagram:: ActivateDeviceSoap
+2025-09-09 11:58:42.930 [main] INFO  MapperPage -  -> Clicked link for 'ActivateDeviceSoap'.
+2025-09-09 11:58:43.999 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:45.007 [main] INFO  MapperPage -  -> ✅ Downloaded file found: ActivateDeviceSoap.svg (5434 bytes)
+2025-09-09 11:58:45.007 [main] INFO  MapperPage -  -> Comparing expected file [ActivateDeviceSoap.svg] with downloaded file [ActivateDeviceSoap.svg].
+2025-09-09 11:58:45.009 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:45.072 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:46.075 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq
+2025-09-09 11:58:46.119 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq'.
+2025-09-09 11:58:47.198 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:48.206 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg (5593 bytes)
+2025-09-09 11:58:48.207 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg] with downloaded file [CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg].
+2025-09-09 11:58:48.208 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:48.280 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:49.284 [main] INFO  MapperPage - Processing Use case marmaid diagram:: ReceivePlanStatusChangeEventDecodePin
+2025-09-09 11:58:49.477 [main] INFO  MapperPage -  -> Clicked link for 'ReceivePlanStatusChangeEventDecodePin'.
+2025-09-09 11:58:50.652 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:51.660 [main] INFO  MapperPage -  -> ✅ Downloaded file found: ReceivePlanStatusChangeEventDecodePin.svg (14556 bytes)
+2025-09-09 11:58:51.661 [main] INFO  MapperPage -  -> Comparing expected file [ReceivePlanStatusChangeEventDecodePin.svg] with downloaded file [ReceivePlanStatusChangeEventDecodePin.svg].
+2025-09-09 11:58:51.664 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:51.723 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:52.727 [main] INFO  MapperPage - Processing Use case marmaid diagram:: FraudFTPWorkingFiles
+2025-09-09 11:58:52.797 [main] INFO  MapperPage -  -> Clicked link for 'FraudFTPWorkingFiles'.
+2025-09-09 11:58:53.878 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:54.886 [main] INFO  MapperPage -  -> ✅ Downloaded file found: FraudFTPWorkingFiles.svg (9055 bytes)
+2025-09-09 11:58:54.886 [main] INFO  MapperPage -  -> Comparing expected file [FraudFTPWorkingFiles.svg] with downloaded file [FraudFTPWorkingFiles.svg].
+2025-09-09 11:58:54.888 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:54.951 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:55.953 [main] INFO  MapperPage - Processing Use case marmaid diagram:: PerformDecodePinTest
+2025-09-09 11:58:56.139 [main] INFO  MapperPage -  -> Clicked link for 'PerformDecodePinTest'.
+2025-09-09 11:58:57.273 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:58:58.278 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PerformDecodePinTest.svg (6478 bytes)
+2025-09-09 11:58:58.278 [main] INFO  MapperPage -  -> Comparing expected file [PerformDecodePinTest.svg] with downloaded file [PerformDecodePinTest.svg].
+2025-09-09 11:58:58.280 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:58:58.339 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:58:59.345 [main] INFO  MapperPage - Processing Use case marmaid diagram:: PsyIndustries_JmsUpdater
+2025-09-09 11:58:59.451 [main] INFO  MapperPage -  -> Clicked link for 'PsyIndustries_JmsUpdater'.
+2025-09-09 11:59:00.639 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:01.645 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PsyIndustries_JmsUpdater.svg (5531 bytes)
+2025-09-09 11:59:01.646 [main] INFO  MapperPage -  -> Comparing expected file [PsyIndustries_JmsUpdater.svg] with downloaded file [PsyIndustries_JmsUpdater.svg].
+2025-09-09 11:59:01.647 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:01.711 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:02.714 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ
+2025-09-09 11:59:02.881 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ'.
+2025-09-09 11:59:04.019 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:05.023 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg (5528 bytes)
+2025-09-09 11:59:05.024 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg] with downloaded file [CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg].
+2025-09-09 11:59:05.025 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:05.084 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:06.088 [main] INFO  MapperPage - Processing Use case marmaid diagram:: SFTPPut
+2025-09-09 11:59:06.211 [main] INFO  MapperPage -  -> Clicked link for 'SFTPPut'.
+2025-09-09 11:59:07.411 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:08.416 [main] INFO  MapperPage -  -> ✅ Downloaded file found: SFTPPut.svg (5362 bytes)
+2025-09-09 11:59:08.417 [main] INFO  MapperPage -  -> Comparing expected file [SFTPPut.svg] with downloaded file [SFTPPut.svg].
+2025-09-09 11:59:08.417 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:08.479 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:09.479 [main] INFO  MapperPage - Processing Use case marmaid diagram:: RetrieveNAPData
+2025-09-09 11:59:09.554 [main] INFO  MapperPage -  -> Clicked link for 'RetrieveNAPData'.
+2025-09-09 11:59:10.691 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:11.696 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RetrieveNAPData.svg (5656 bytes)
+2025-09-09 11:59:11.696 [main] INFO  MapperPage -  -> Comparing expected file [RetrieveNAPData.svg] with downloaded file [RetrieveNAPData.svg].
+2025-09-09 11:59:11.697 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:11.760 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:12.762 [main] INFO  MapperPage - Processing Use case marmaid diagram:: WSDLDownloader
+2025-09-09 11:59:12.886 [main] INFO  MapperPage -  -> Clicked link for 'WSDLDownloader'.
+2025-09-09 11:59:13.952 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:14.960 [main] INFO  MapperPage -  -> ✅ Downloaded file found: WSDLDownloader.svg (5888 bytes)
+2025-09-09 11:59:14.960 [main] INFO  MapperPage -  -> Comparing expected file [WSDLDownloader.svg] with downloaded file [WSDLDownloader.svg].
+2025-09-09 11:59:14.962 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:15.022 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:16.025 [main] INFO  MapperPage - Processing Use case marmaid diagram:: AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ
+2025-09-09 11:59:16.119 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ'.
+2025-09-09 11:59:17.330 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:18.336 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg (5590 bytes)
+2025-09-09 11:59:18.336 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg] with downloaded file [AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg].
+2025-09-09 11:59:18.338 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:18.403 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:19.404 [main] INFO  MapperPage - Processing Use case marmaid diagram:: PublishToMQ
+2025-09-09 11:59:19.444 [main] INFO  MapperPage -  -> Clicked link for 'PublishToMQ'.
+2025-09-09 11:59:20.637 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:21.644 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PublishToMQ.svg (7705 bytes)
+2025-09-09 11:59:21.645 [main] INFO  MapperPage -  -> Comparing expected file [PublishToMQ.svg] with downloaded file [PublishToMQ.svg].
+2025-09-09 11:59:21.646 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:21.709 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:22.711 [main] INFO  MapperPage - Processing Use case marmaid diagram:: RenewPassStatusOrch
+2025-09-09 11:59:22.891 [main] INFO  MapperPage -  -> Clicked link for 'RenewPassStatusOrch'.
+2025-09-09 11:59:24.148 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:25.152 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RenewPassStatusOrch.svg (12137 bytes)
+2025-09-09 11:59:25.153 [main] INFO  MapperPage -  -> Comparing expected file [RenewPassStatusOrch.svg] with downloaded file [RenewPassStatusOrch.svg].
+2025-09-09 11:59:25.154 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:25.212 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:26.216 [main] INFO  MapperPage - Processing Use case marmaid diagram:: SFTPGet
+2025-09-09 11:59:26.272 [main] INFO  MapperPage -  -> Clicked link for 'SFTPGet'.
+2025-09-09 11:59:27.369 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:28.377 [main] INFO  MapperPage -  -> ✅ Downloaded file found: SFTPGet.svg (5362 bytes)
+2025-09-09 11:59:28.377 [main] INFO  MapperPage -  -> Comparing expected file [SFTPGet.svg] with downloaded file [SFTPGet.svg].
+2025-09-09 11:59:28.379 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:28.443 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:29.445 [main] INFO  MapperPage - Processing Use case marmaid diagram:: GetVendorPaytypeXREF
+2025-09-09 11:59:29.551 [main] INFO  MapperPage -  -> Clicked link for 'GetVendorPaytypeXREF'.
+2025-09-09 11:59:30.748 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:31.751 [main] INFO  MapperPage -  -> ✅ Downloaded file found: GetVendorPaytypeXREF.svg (8015 bytes)
+2025-09-09 11:59:31.752 [main] INFO  MapperPage -  -> Comparing expected file [GetVendorPaytypeXREF.svg] with downloaded file [GetVendorPaytypeXREF.svg].
+2025-09-09 11:59:31.753 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:31.816 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:32.817 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreateBuyRecord
+2025-09-09 11:59:32.990 [main] INFO  MapperPage -  -> Clicked link for 'CreateBuyRecord'.
+2025-09-09 11:59:34.976 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:35.980 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreateBuyRecord.svg (5705 bytes)
+2025-09-09 11:59:35.981 [main] INFO  MapperPage -  -> Comparing expected file [CreateBuyRecord.svg] with downloaded file [CreateBuyRecord.svg].
+2025-09-09 11:59:35.983 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:36.042 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:37.045 [main] INFO  MapperPage - Processing Use case marmaid diagram:: InsertMemoImpl
+2025-09-09 11:59:37.192 [main] INFO  MapperPage -  -> Clicked link for 'InsertMemoImpl'.
+2025-09-09 11:59:38.628 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:39.635 [main] INFO  MapperPage -  -> ✅ Downloaded file found: InsertMemoImpl.svg (7407 bytes)
+2025-09-09 11:59:39.635 [main] INFO  MapperPage -  -> Comparing expected file [InsertMemoImpl.svg] with downloaded file [InsertMemoImpl.svg].
+2025-09-09 11:59:39.637 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:39.698 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:40.702 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Processes'
+2025-09-09 11:59:40.702 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Processes
+2025-09-09 11:59:40.733 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Processes
+2025-09-09 11:59:40.790 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Processes
+2025-09-09 11:59:42.294 [main] INFO  MapperPage - 👉Clicked Processes...
+2025-09-09 11:59:42.294 [main] INFO  MapperPage - Attempting to set page size to 100...
+2025-09-09 11:59:44.372 [main] INFO  MapperPage - ✅ Successfully set page size to 100.
+2025-09-09 11:59:44.375 [main] INFO  MapperPage - Found 26 process marmaid diagrams to process.
+2025-09-09 11:59:44.376 [main] INFO  MapperPage - Processing process marmaid diagram: CreatePremiumProductCustomizationUpgradeRequestsKafka
+2025-09-09 11:59:44.448 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumProductCustomizationUpgradeRequestsKafka'.
+2025-09-09 11:59:45.571 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:46.580 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumProductCustomizationUpgradeRequestsKafka.svg (8623 bytes)
+2025-09-09 11:59:46.581 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumProductCustomizationUpgradeRequestsKafka.svg] with downloaded file [CreatePremiumProductCustomizationUpgradeRequestsKafka.svg].
+2025-09-09 11:59:46.583 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:46.645 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:47.646 [main] INFO  MapperPage - Processing process marmaid diagram: CreateProductRecord
+2025-09-09 11:59:47.812 [main] INFO  MapperPage -  -> Clicked link for 'CreateProductRecord'.
+2025-09-09 11:59:49.067 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:50.075 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreateProductRecord.svg (24051 bytes)
+2025-09-09 11:59:50.075 [main] INFO  MapperPage -  -> Comparing expected file [CreateProductRecord.svg] with downloaded file [CreateProductRecord.svg].
+2025-09-09 11:59:50.078 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:50.138 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:51.142 [main] INFO  MapperPage - Processing process marmaid diagram: addMultipleSOCtoCustomerStub
+2025-09-09 11:59:51.295 [main] INFO  MapperPage -  -> Clicked link for 'addMultipleSOCtoCustomerStub'.
+2025-09-09 11:59:52.462 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:53.471 [main] INFO  MapperPage -  -> ✅ Downloaded file found: addMultipleSOCtoCustomerStub.svg (8149 bytes)
+2025-09-09 11:59:53.471 [main] INFO  MapperPage -  -> Comparing expected file [addMultipleSOCtoCustomerStub.svg] with downloaded file [addMultipleSOCtoCustomerStub.svg].
+2025-09-09 11:59:53.473 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:53.534 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:54.535 [main] INFO  MapperPage - Processing process marmaid diagram: RESTDispatcher
+2025-09-09 11:59:54.613 [main] INFO  MapperPage -  -> Clicked link for 'RESTDispatcher'.
+2025-09-09 11:59:55.745 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 11:59:56.750 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RESTDispatcher.svg (8211 bytes)
+2025-09-09 11:59:56.750 [main] INFO  MapperPage -  -> Comparing expected file [RESTDispatcher.svg] with downloaded file [RESTDispatcher.svg].
+2025-09-09 11:59:56.751 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 11:59:56.815 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 11:59:57.819 [main] INFO  MapperPage - Processing process marmaid diagram: Generic Secure HTTP and SOAP Adapter
+2025-09-09 11:59:57.969 [main] INFO  MapperPage -  -> Clicked link for 'Generic Secure HTTP and SOAP Adapter'.
+2025-09-09 11:59:59.073 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:00.076 [main] INFO  MapperPage -  -> ✅ Downloaded file found: Generic Secure HTTP and SOAP Adapter.svg (28522 bytes)
+2025-09-09 12:00:00.076 [main] INFO  MapperPage -  -> Comparing expected file [Generic Secure HTTP and SOAP Adapter.svg] with downloaded file [Generic Secure HTTP and SOAP Adapter.svg].
+2025-09-09 12:00:00.078 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:00.153 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:01.154 [main] INFO  MapperPage - Processing process marmaid diagram: AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq
+2025-09-09 12:00:01.286 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq'.
+2025-09-09 12:00:02.510 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:03.517 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg (8576 bytes)
+2025-09-09 12:00:03.518 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg] with downloaded file [AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg].
+2025-09-09 12:00:03.519 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:03.584 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:04.587 [main] INFO  MapperPage - Processing process marmaid diagram: WebSelfCareTopLevelErrors
+2025-09-09 12:00:04.733 [main] INFO  MapperPage -  -> Clicked link for 'WebSelfCareTopLevelErrors'.
+2025-09-09 12:00:05.881 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:06.888 [main] INFO  MapperPage -  -> ✅ Downloaded file found: WebSelfCareTopLevelErrors.svg (10433 bytes)
+2025-09-09 12:00:06.888 [main] INFO  MapperPage -  -> Comparing expected file [WebSelfCareTopLevelErrors.svg] with downloaded file [WebSelfCareTopLevelErrors.svg].
+2025-09-09 12:00:06.890 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:06.952 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:07.956 [main] INFO  MapperPage - Processing process marmaid diagram: PaymentTechReplaceCreditCardSrcASF
+2025-09-09 12:00:08.077 [main] INFO  MapperPage -  -> Clicked link for 'PaymentTechReplaceCreditCardSrcASF'.
+2025-09-09 12:00:09.242 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:10.245 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PaymentTechReplaceCreditCardSrcASF.svg (25624 bytes)
+2025-09-09 12:00:10.245 [main] INFO  MapperPage -  -> Comparing expected file [PaymentTechReplaceCreditCardSrcASF.svg] with downloaded file [PaymentTechReplaceCreditCardSrcASF.svg].
+2025-09-09 12:00:10.249 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:10.309 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:11.311 [main] INFO  MapperPage - Processing process marmaid diagram: AuthorizePremiumProductCustomizationUpgradeRequestsKafka
+2025-09-09 12:00:11.479 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumProductCustomizationUpgradeRequestsKafka'.
+2025-09-09 12:00:12.556 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:13.564 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg (8153 bytes)
+2025-09-09 12:00:13.564 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg] with downloaded file [AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg].
+2025-09-09 12:00:13.566 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:13.624 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:14.629 [main] INFO  MapperPage - Processing process marmaid diagram: ActivateDeviceSoap
+2025-09-09 12:00:14.804 [main] INFO  MapperPage -  -> Clicked link for 'ActivateDeviceSoap'.
+2025-09-09 12:00:15.927 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:16.932 [main] INFO  MapperPage -  -> ✅ Downloaded file found: ActivateDeviceSoap.svg (12691 bytes)
+2025-09-09 12:00:16.932 [main] INFO  MapperPage -  -> Comparing expected file [ActivateDeviceSoap.svg] with downloaded file [ActivateDeviceSoap.svg].
+2025-09-09 12:00:16.935 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:16.996 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:18.000 [main] INFO  MapperPage - Processing process marmaid diagram: CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq
+2025-09-09 12:00:18.080 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq'.
+2025-09-09 12:00:19.191 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:20.197 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg (8543 bytes)
+2025-09-09 12:00:20.198 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg] with downloaded file [CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg].
+2025-09-09 12:00:20.199 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:20.265 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:21.266 [main] INFO  MapperPage - Processing process marmaid diagram: ReceivePlanStatusChangeEventDecodePin
+2025-09-09 12:00:21.385 [main] INFO  MapperPage -  -> Clicked link for 'ReceivePlanStatusChangeEventDecodePin'.
+2025-09-09 12:00:22.543 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:23.550 [main] INFO  MapperPage -  -> ✅ Downloaded file found: ReceivePlanStatusChangeEventDecodePin.svg (27590 bytes)
+2025-09-09 12:00:23.550 [main] INFO  MapperPage -  -> Comparing expected file [ReceivePlanStatusChangeEventDecodePin.svg] with downloaded file [ReceivePlanStatusChangeEventDecodePin.svg].
+2025-09-09 12:00:23.552 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:23.613 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:24.615 [main] INFO  MapperPage - Processing process marmaid diagram: FraudFTPWorkingFiles
+2025-09-09 12:00:24.685 [main] INFO  MapperPage -  -> Clicked link for 'FraudFTPWorkingFiles'.
+2025-09-09 12:00:25.897 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:26.905 [main] INFO  MapperPage -  -> ✅ Downloaded file found: FraudFTPWorkingFiles.svg (23863 bytes)
+2025-09-09 12:00:26.905 [main] INFO  MapperPage -  -> Comparing expected file [FraudFTPWorkingFiles.svg] with downloaded file [FraudFTPWorkingFiles.svg].
+2025-09-09 12:00:26.907 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:26.971 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:27.974 [main] INFO  MapperPage - Processing process marmaid diagram: PerformDecodePinTest
+2025-09-09 12:00:28.159 [main] INFO  MapperPage -  -> Clicked link for 'PerformDecodePinTest'.
+2025-09-09 12:00:29.276 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:30.280 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PerformDecodePinTest.svg (22573 bytes)
+2025-09-09 12:00:30.281 [main] INFO  MapperPage -  -> Comparing expected file [PerformDecodePinTest.svg] with downloaded file [PerformDecodePinTest.svg].
+2025-09-09 12:00:30.283 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:30.342 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:31.346 [main] INFO  MapperPage - Processing process marmaid diagram: PsyIndustries_JmsUpdater
+2025-09-09 12:00:31.435 [main] INFO  MapperPage -  -> Clicked link for 'PsyIndustries_JmsUpdater'.
+2025-09-09 12:00:32.590 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:33.595 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PsyIndustries_JmsUpdater.svg (8426 bytes)
+2025-09-09 12:00:33.596 [main] INFO  MapperPage -  -> Comparing expected file [PsyIndustries_JmsUpdater.svg] with downloaded file [PsyIndustries_JmsUpdater.svg].
+2025-09-09 12:00:33.597 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:33.658 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:34.662 [main] INFO  MapperPage - Processing process marmaid diagram: CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ
+2025-09-09 12:00:34.761 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ'.
+2025-09-09 12:00:36.793 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:37.796 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg (8383 bytes)
+2025-09-09 12:00:37.797 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg] with downloaded file [CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg].
+2025-09-09 12:00:37.798 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:37.856 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:38.860 [main] INFO  MapperPage - Processing process marmaid diagram: SFTPPut
+2025-09-09 12:00:38.905 [main] INFO  MapperPage -  -> Clicked link for 'SFTPPut'.
+2025-09-09 12:00:40.392 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:41.399 [main] INFO  MapperPage -  -> ✅ Downloaded file found: SFTPPut.svg (9465 bytes)
+2025-09-09 12:00:41.399 [main] INFO  MapperPage -  -> Comparing expected file [SFTPPut.svg] with downloaded file [SFTPPut.svg].
+2025-09-09 12:00:41.400 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:41.462 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:42.463 [main] INFO  MapperPage - Processing process marmaid diagram: RetrieveNAPData
+2025-09-09 12:00:42.573 [main] INFO  MapperPage -  -> Clicked link for 'RetrieveNAPData'.
+2025-09-09 12:00:44.391 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:45.396 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RetrieveNAPData.svg (12475 bytes)
+2025-09-09 12:00:45.397 [main] INFO  MapperPage -  -> Comparing expected file [RetrieveNAPData.svg] with downloaded file [RetrieveNAPData.svg].
+2025-09-09 12:00:45.398 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:45.456 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:46.457 [main] INFO  MapperPage - Processing process marmaid diagram: WSDLDownloader
+2025-09-09 12:00:46.596 [main] INFO  MapperPage -  -> Clicked link for 'WSDLDownloader'.
+2025-09-09 12:00:49.717 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:50.720 [main] INFO  MapperPage -  -> ✅ Downloaded file found: WSDLDownloader.svg (13815 bytes)
+2025-09-09 12:00:50.720 [main] INFO  MapperPage -  -> Comparing expected file [WSDLDownloader.svg] with downloaded file [WSDLDownloader.svg].
+2025-09-09 12:00:50.722 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:50.795 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:51.799 [main] INFO  MapperPage - Processing process marmaid diagram: AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ
+2025-09-09 12:00:51.850 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ'.
+2025-09-09 12:00:52.947 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:53.955 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg (8542 bytes)
+2025-09-09 12:00:53.955 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg] with downloaded file [AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg].
+2025-09-09 12:00:53.957 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:54.019 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:55.022 [main] INFO  MapperPage - Processing process marmaid diagram: PublishToMQ
+2025-09-09 12:00:55.200 [main] INFO  MapperPage -  -> Clicked link for 'PublishToMQ'.
+2025-09-09 12:00:57.835 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:00:58.842 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PublishToMQ.svg (17466 bytes)
+2025-09-09 12:00:58.843 [main] INFO  MapperPage -  -> Comparing expected file [PublishToMQ.svg] with downloaded file [PublishToMQ.svg].
+2025-09-09 12:00:58.850 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:00:58.908 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:00:59.912 [main] INFO  MapperPage - Processing process marmaid diagram: RenewPassStatusOrch
+2025-09-09 12:01:00.045 [main] INFO  MapperPage -  -> Clicked link for 'RenewPassStatusOrch'.
+2025-09-09 12:02:17.702 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:02:18.709 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RenewPassStatusOrch.svg (17916 bytes)
+2025-09-09 12:02:18.709 [main] INFO  MapperPage -  -> Comparing expected file [RenewPassStatusOrch.svg] with downloaded file [RenewPassStatusOrch.svg].
+2025-09-09 12:02:18.711 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:02:18.770 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:02:19.773 [main] INFO  MapperPage - Processing process marmaid diagram: SFTPGet
+2025-09-09 12:02:19.841 [main] INFO  MapperPage -  -> Clicked link for 'SFTPGet'.
+2025-09-09 12:02:55.242 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:02:56.248 [main] INFO  MapperPage -  -> ✅ Downloaded file found: SFTPGet.svg (9465 bytes)
+2025-09-09 12:02:56.248 [main] INFO  MapperPage -  -> Comparing expected file [SFTPGet.svg] with downloaded file [SFTPGet.svg].
+2025-09-09 12:02:56.250 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:02:56.317 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:02:57.320 [main] INFO  MapperPage - Processing process marmaid diagram: GetVendorPaytypeXREF
+2025-09-09 12:02:57.400 [main] INFO  MapperPage -  -> Clicked link for 'GetVendorPaytypeXREF'.
+2025-09-09 12:02:58.586 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:02:59.590 [main] INFO  MapperPage -  -> ✅ Downloaded file found: GetVendorPaytypeXREF.svg (22858 bytes)
+2025-09-09 12:02:59.590 [main] INFO  MapperPage -  -> Comparing expected file [GetVendorPaytypeXREF.svg] with downloaded file [GetVendorPaytypeXREF.svg].
+2025-09-09 12:02:59.593 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:02:59.658 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:03:00.659 [main] INFO  MapperPage - Processing process marmaid diagram: CreateBuyRecord
+2025-09-09 12:03:00.773 [main] INFO  MapperPage -  -> Clicked link for 'CreateBuyRecord'.
+2025-09-09 12:03:02.150 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:03:03.158 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreateBuyRecord.svg (22007 bytes)
+2025-09-09 12:03:03.158 [main] INFO  MapperPage -  -> Comparing expected file [CreateBuyRecord.svg] with downloaded file [CreateBuyRecord.svg].
+2025-09-09 12:03:03.161 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:03:03.220 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:03:04.220 [main] INFO  MapperPage - Processing process marmaid diagram: InsertMemoImpl
+2025-09-09 12:03:04.279 [main] INFO  MapperPage -  -> Clicked link for 'InsertMemoImpl'.
+2025-09-09 12:03:06.295 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 12:03:07.302 [main] INFO  MapperPage -  -> ✅ Downloaded file found: InsertMemoImpl.svg (18259 bytes)
+2025-09-09 12:03:07.303 [main] INFO  MapperPage -  -> Comparing expected file [InsertMemoImpl.svg] with downloaded file [InsertMemoImpl.svg].
+2025-09-09 12:03:07.306 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 12:03:07.369 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 12:03:08.370 [main] INFO  MapperPage - 👉 Closing Mapper grid window
+2025-09-09 12:03:10.589 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 12:03:10.589 [main] INFO  RunCucumberTest - ======================================= N O   E R R O R S   F O U N D =============================================
+2025-09-09 12:03:10.589 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 12:03:10.589 [main] INFO  RunCucumberTest - All good to go! No errors were found in the log file. 👍
+2025-09-09 12:03:10.589 [main] INFO  RunCucumberTest - ========================================================================
+2025-09-09 12:03:10.589 [main] INFO  RunCucumberTest - ███████╗███╗   ██╗██████╗ 
+2025-09-09 12:03:10.589 [main] INFO  RunCucumberTest - ██╔════╝████╗  ██║██╔══██╗
+2025-09-09 12:03:10.590 [main] INFO  RunCucumberTest - █████╗  ██╔██╗ ██║██║  ██║
+2025-09-09 12:03:10.590 [main] INFO  RunCucumberTest - ██╔══╝  ██║╚██╗██║██║  ██║
+2025-09-09 12:03:10.590 [main] INFO  RunCucumberTest - ███████╗██║ ╚████║██████╔╝
+2025-09-09 12:03:10.590 [main] INFO  RunCucumberTest - ╚══════╝╚═╝  ╚═══╝╚═════╝ 
+2025-09-09 12:03:10.590 [main] INFO  RunCucumberTest - ========================================================================

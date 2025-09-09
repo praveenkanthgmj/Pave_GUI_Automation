@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<container xmlns:pfx5="http://www.apertio.com/webservice/TmoUsNapSoap/v1"
+           xmlns:pfx8="http://www.urbanoutfitters.com/od/orderdownload"
+           xmlns:pfx9="http://www.urbanoutfitters.com/wms/orderdownload"
+           xmlns:pfx12="http://esp.t-mobile.com/mo"
+           xmlns:pfx13="http://psyncopate.io/PSYindustries/CommonLE/namespace/Public/Exception/CustomerExceptionRequest.xsd"
+           xmlns:pfx16="http://esp.t-mobile.com/service"
+           xmlns:pfx17="http://psyncopate.io/CommonLE2/namespace/Public/Exception/ExceptionRequest.xsd"
+           xmlns:ns1="http://schemas.psyncopate.io/bw/plugins/http/5.0/httpExceptions"
+           xmlns:ns2="http://schemas.psyncopate.io/bw/pe/plugin/5.0/exceptions"
+           xmlns:ns4="http://psyncopate.io/pe/DeployedVarsType"
+           xmlns:ns="http://psyncopate.io/pe/GenerateErrorActivity/InputSchema"
+           xmlns:ns10="http://psyncopate.io/CommonLE2/namespace/Public/Common/RequestHeader.xsd"
+           xmlns:ns9="http://www.psyindustries.com/PSYIndustries//Product/AuctionPurchase/V1_0">
+
+  <Start>
+    <root>
+      <servicePartnerId>MKB</servicePartnerId>
+      <pfx5:PBRegisterRequest>
+        <pfx5:Email>example@domain.com</pfx5:Email>
+      </pfx5:PBRegisterRequest>
+      <pfx13:transaction>
+        <timestamp>2025-07-09T12:34:56.789</timestamp>
+        <source_database_name>SampleDB</source_database_name>
+      </pfx13:transaction>
+    </root>
+    <pfx8:OrderDownload>
+      <pfx8:Shipment ShipmentNo="SHIP12345">
+        <pfx8:ToAddress AddressType="COLLECTION_POINT"/>
+        <pfx8:ShipmentLines>
+          <pfx8:ShipmentLine>
+            <pfx8:Order OrderDate="2025-07-01T10:00:00" Createts="2025-06-30"/>
+          </pfx8:ShipmentLine>
+        </pfx8:ShipmentLines>
+      </pfx8:Shipment>
+      <pfx8:PublishFields>
+        <pfx8:field26>123456</pfx8:field26>
+        <pfx8:ExpeditiedCutoffTime>14:30:00</pfx8:ExpeditiedCutoffTime>
+      </pfx8:PublishFields>
+    </pfx8:OrderDownload>
+    <pfx16:ProductPurchase>
+      <pfx16:Header>
+        <pfx16:BookedLocation>LOC001</pfx16:BookedLocation>
+      </pfx16:Header>
+      <pfx16:Detail>
+        <pfx16:PurchaseType>
+          <ns9:Product>
+            <ns9:PIN>PIN999</ns9:PIN>
+          </ns9:Product>
+        </pfx16:PurchaseType>
+      </pfx16:Detail>
+    </pfx16:ProductPurchase>
+  </Start>
+
+  <GetCLEHeader>
+    <ns4:Header>
+      <ns4:Message>This is a test header message</ns4:Message>
+    </ns4:Header>
+  </GetCLEHeader>
+
+  <Sequence_DB_Sub>
+    <root>
+      <sequence_next_value>12345678</sequence_next_value>
+    </root>
+  </Sequence_DB_Sub>
+
+  <LocalVariables>
+    <root>
+      <Timestamp>2025-07-09T12:00:00</Timestamp>
+    </root>
+  </LocalVariables>
+
+</container>

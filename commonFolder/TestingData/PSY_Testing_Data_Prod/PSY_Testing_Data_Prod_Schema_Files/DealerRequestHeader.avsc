@@ -1,0 +1,73 @@
+{
+    "name": "DealerHeader",
+    "type": "record",
+    "fields": [
+        {
+            "name": "ApplicationID",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:ApplicationID",
+            "default": null
+        },
+        {
+            "name": "ComponentName",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:ComponentName",
+            "default": null
+        },
+        {
+            "name": "Hostname",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:Hostname",
+            "default": null
+        },
+        {
+            "name": "Timestamp_value",
+            "type": [
+                "null",
+                {
+                    "type": "long",
+                    "logicalType": "timestamp-millis"
+                }
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:Timestamp",
+            "default": null
+        },
+        {
+            "name": "TransactionDomain",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:TransactionDomain",
+            "default": null
+        },
+        {
+            "name": "TransactionType",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:TransactionType",
+            "default": null
+        },
+        {
+            "name": "TransactionID",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/Customer/CommonLE/namespace/Public/Common/DealerRequestHeader.xsd:TransactionID",
+            "default": null
+        }
+    ],
+    "namespace": "<<PLEASE SPECIFY NAMESPACE>>"
+}

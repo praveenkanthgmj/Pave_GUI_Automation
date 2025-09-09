@@ -1,0 +1,1381 @@
+2025-09-09 12:46:55.828 [main] INFO  RunCucumberTest - Cleared original log file for the new run.
+2025-09-09 12:47:01.848 [main] INFO  RunCucumberTest - 🟢 System keep-awake thread started.
+2025-09-09 12:47:02.258 [main] INFO  Hooks - ========================================================================
+2025-09-09 12:47:02.259 [main] INFO  Hooks - ███████╗████████╗ █████╗ ██████╗ ████████╗
+2025-09-09 12:47:02.259 [main] INFO  Hooks - ██╔════╝╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝
+2025-09-09 12:47:02.259 [main] INFO  Hooks - ███████╗   ██║   ███████║██████╔╝   ██║   
+2025-09-09 12:47:02.259 [main] INFO  Hooks - ╚════██║   ██║   ██╔══██║██╔══██╗   ██║   
+2025-09-09 12:47:02.260 [main] INFO  Hooks - ███████║   ██║   ██║  ██║██║  ██║   ██║   
+2025-09-09 12:47:02.260 [main] INFO  Hooks - ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   
+2025-09-09 12:47:02.260 [main] INFO  Hooks - ========================================================================
+2025-09-09 12:47:02.886 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+2025-09-09 12:47:02.922 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as /Users/praveenkanthj/.cache/selenium/chromedriver/mac64/139.0.7258.154/chromedriver
+2025-09-09 12:47:04.708 [main] INFO  ConfigReader - ✅ Loaded config.properties successfully
+2025-09-09 12:47:04.709 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 12:47:06.399 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 12:47:38.899 [main] INFO  HomePage - ✅ Sign-in successful: Navigated to expected URL.
+2025-09-09 12:47:38.899 [main] INFO  HomePage - Action: Verifying page title...
+2025-09-09 12:47:38.948 [main] INFO  HomePage - Result: ✅ Page title verified successfully.
+2025-09-09 12:47:40.614 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 12:47:52.851 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 12:47:52.870 [main] INFO  KafkaAccPage - ██╗  ██╗   █████╗    ███████╗  ██╗  ██╗   █████╗ 
+2025-09-09 12:47:52.870 [main] INFO  KafkaAccPage - ██║ ██╔╝  ██╔══██╗   ██╔════╝  ██║ ██╔╝  ██╔══██╗
+2025-09-09 12:47:52.870 [main] INFO  KafkaAccPage - █████╔╝   ███████║   █████╗    █████╔╝   ███████║
+2025-09-09 12:47:52.870 [main] INFO  KafkaAccPage - ██║ ╚██╗  ██║  ██║   ██║       ██║ ╚██╗  ██║  ██║
+2025-09-09 12:47:52.870 [main] INFO  KafkaAccPage - ██╝  ╚██╗ ╚═╝  ╚═╝   ╚═╝       ██╝  ╚██╗ ╚═╝  ╚═╝
+2025-09-09 12:47:52.871 [main] INFO  KafkaAccPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:47:52.871 [main] INFO  KafkaAccPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 12:47:52.892 [main] INFO  KafkaAccPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:47:53.055 [main] INFO  KafkaAccPage - ✅ Success Icon Clicked.
+2025-09-09 12:47:54.862 [main] INFO  KafkaAccPage - ⏳ Waiting for Kafka Content table to load...
+2025-09-09 12:47:56.986 [main] INFO  KafkaAccPage - 👉 Selected the Kafka file checkbox.
+2025-09-09 12:47:56.986 [main] INFO  KafkaAccPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 12:47:57.039 [main] INFO  KafkaAccPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 12:47:58.174 [main] INFO  KafkaAccPage - ✅ Confirmation message appeared.
+2025-09-09 12:47:58.174 [main] INFO  KafkaAccPage - ⏳ Waiting for confirmation message to disappear...
+2025-09-09 12:48:02.852 [main] INFO  KafkaAccPage - ✅ Confirmation message disappeared.
+2025-09-09 12:48:02.869 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 12:48:03.440 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 12:48:03.440 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 12:48:03.441 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 12:48:15.160 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 12:48:31.150 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_Kafka_Files.zip'
+2025-09-09 12:48:31.150 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_Kafka_Files.zip'
+2025-09-09 12:48:31.210 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_Kafka_Files.zip'
+2025-09-09 12:48:31.283 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_Kafka_Files.zip'.
+2025-09-09 12:48:32.261 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 12:48:32.393 [main] INFO  KafkaAccPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:48:32.393 [main] INFO  KafkaAccPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 12:48:33.507 [main] INFO  KafkaAccPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:48:33.601 [main] INFO  KafkaAccPage - ✅ Success Icon Clicked.
+2025-09-09 12:48:35.411 [main] INFO  KafkaAccPage - ⏳ Waiting for Kafka Content table to load...
+2025-09-09 12:48:37.104 [main] INFO  KafkaAccPage - 👉 Selecting Kafka file checkbox...
+2025-09-09 12:48:37.199 [main] INFO  KafkaAccPage - ✅ Kafka file checkbox selected.
+2025-09-09 12:48:38.740 [main] INFO  KafkaAccPage - 👉 Expected Total Queues & Topics :18
+2025-09-09 12:48:38.757 [main] INFO  KafkaAccPage - 👉 Actual Total Queues & Topics :18
+2025-09-09 12:48:38.757 [main] INFO  KafkaAccPage - ✅ Actual and Expected value equal
+2025-09-09 12:48:39.042 [main] INFO  KafkaAccPage - 👉 Clicking View button...
+2025-09-09 12:48:41.137 [main] INFO  KafkaAccPage - 📦 Found latest ZIP: dld269_JMS.zip
+2025-09-09 12:48:41.140 [main] INFO  KafkaAccPage - 📂 Using extracted folder: PSY_Testing_Data_Prod_Kafka_Files
+2025-09-09 12:48:41.143 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'CFK Kafka Topics Resource'
+2025-09-09 12:48:41.143 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: CFK Kafka Topics Resource
+2025-09-09 12:48:41.167 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: CFK Kafka Topics Resource
+2025-09-09 12:48:41.214 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: CFK Kafka Topics Resource
+2025-09-09 12:48:42.714 [main] INFO  KafkaAccPage - 👉Clicked kafka CFK Kafka Topics Resource...
+2025-09-09 12:48:42.715 [main] INFO  KafkaAccPage - ✅ Matched: cfk.yaml
+2025-09-09 12:48:42.715 [main] INFO  KafkaAccPage - -----------------------------------✅ MATCHED ✅-------------------------------------
+2025-09-09 12:48:42.717 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'Shell Script'
+2025-09-09 12:48:42.717 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: Shell Script
+2025-09-09 12:48:42.741 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: Shell Script
+2025-09-09 12:48:42.791 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: Shell Script
+2025-09-09 12:48:44.296 [main] INFO  KafkaAccPage - 👉 kafka Shell Script  topic create count...
+2025-09-09 12:48:44.312 [main] INFO  KafkaAccPage - 👉 Kafka Shell script topic create count :18
+2025-09-09 12:48:44.312 [main] INFO  KafkaAccPage - ✅ Actual and Expected Shell Script kafka topic create count are equal
+2025-09-09 12:48:44.312 [main] INFO  KafkaAccPage - ✅ Matched: topic_creation_script.sh
+2025-09-09 12:48:44.312 [main] INFO  KafkaAccPage - -----------------------------------✅ MATCHED ✅-------------------------------------
+2025-09-09 12:48:44.313 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'Flink Jobs'
+2025-09-09 12:48:44.314 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: Flink Jobs
+2025-09-09 12:48:44.335 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: Flink Jobs
+2025-09-09 12:48:44.385 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: Flink Jobs
+2025-09-09 12:48:45.888 [main] INFO  KafkaAccPage - ✅ Matched: Flink_Jobs.sql
+2025-09-09 12:48:45.888 [main] INFO  KafkaAccPage - -----------------------------------✅ MATCHED ✅-------------------------------------
+2025-09-09 12:48:45.889 [main] INFO  KafkaAccPage - 👉 Closing Kafka Topic Configuration window
+2025-09-09 12:48:47.470 [main] INFO  KafkaAccPage - 👉 Clicking View button...
+2025-09-09 12:48:49.557 [main] INFO  KafkaAccPage - 👉 Verifing Kafka topic resource count...
+2025-09-09 12:48:49.573 [main] INFO  KafkaAccPage - 👉 Kafka topic resource count :18
+2025-09-09 12:48:49.573 [main] INFO  KafkaAccPage - ✅ Actual and Expected Kafka topic resource count are equal
+2025-09-09 12:48:49.574 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'Shell Script'
+2025-09-09 12:48:49.574 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: Shell Script
+2025-09-09 12:48:49.593 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: Shell Script
+2025-09-09 12:48:49.650 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: Shell Script
+2025-09-09 12:48:51.153 [main] INFO  KafkaAccPage - 👉 kafka Shell Script  topic create count...
+2025-09-09 12:48:51.162 [main] INFO  KafkaAccPage - 👉 Kafka Shell script topic create count :18
+2025-09-09 12:48:51.162 [main] INFO  KafkaAccPage - ✅ Actual and Expected Shell Script kafka topic create count are equal
+2025-09-09 12:48:51.162 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'Flink Jobs'
+2025-09-09 12:48:51.163 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: Flink Jobs
+2025-09-09 12:48:51.183 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: Flink Jobs
+2025-09-09 12:48:51.230 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: Flink Jobs
+2025-09-09 12:48:52.736 [main] INFO  KafkaAccPage - 👉 Closing Kafka Topic Configuration window
+2025-09-09 12:48:54.432 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 12:49:06.476 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 12:49:06.488 [main] INFO  SchemaPage - ███████╗ ██████╗ ██╗   ██╗  ███████╗ ███╗    ██╗      ████╗ 
+2025-09-09 12:49:06.488 [main] INFO  SchemaPage - ██╔════╝██╔════╗ ██║   ██║ ██╔═════╝ ████╗  ████║   ██╔══ ██╗
+2025-09-09 12:49:06.488 [main] INFO  SchemaPage - ███████╗██║      ██║██║██║ ██╗████║  ██╗  ██║  ██║  ████████║
+2025-09-09 12:49:06.488 [main] INFO  SchemaPage - ╚════██║██║      ██║   ██║ ██╔══╝    ██║  ██╗  ██║  ██╔══ ██║
+2025-09-09 12:49:06.488 [main] INFO  SchemaPage - ███████║╚██████╔╝██    ██╔  ███████╗ ██║  ██║  ██║  ██║   ██║
+2025-09-09 12:49:06.488 [main] INFO  SchemaPage - ╚══════╝ ╚═════╝  ╚═════╝ ╚══════╝ ╚═╝  ╚═══╝ ╚═╝  ╚══╝   ╚═╝
+2025-09-09 12:49:06.489 [main] INFO  SchemaPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:49:06.489 [main] INFO  SchemaPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 12:49:06.510 [main] INFO  SchemaPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:49:06.617 [main] INFO  SchemaPage - ✅ Success Icon Clicked.
+2025-09-09 12:49:08.405 [main] INFO  SchemaPage - ⏳ Waiting for Schema Content table to load...
+2025-09-09 12:49:09.924 [main] INFO  SchemaPage - 👉 Setting page records to 100...
+2025-09-09 12:49:09.997 [main] INFO  SchemaPage - ⏳ Waiting for all checkboxes to be available after page reload...
+2025-09-09 12:49:10.024 [main] INFO  SchemaPage - 👉 Selecting the 'select all' checkbox for schema files.
+2025-09-09 12:49:10.075 [main] INFO  SchemaPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 12:49:10.151 [main] INFO  SchemaPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 12:49:11.305 [main] INFO  SchemaPage - ✅ Download request success message appeared: Download request accepted. Processing started.
+2025-09-09 12:49:11.305 [main] INFO  SchemaPage - ⏳ Waiting for request success message to disappear...
+2025-09-09 12:49:15.982 [main] INFO  SchemaPage - ✅ Download request success message disappeared.
+2025-09-09 12:49:15.998 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 12:49:16.477 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 12:49:16.478 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 12:49:16.478 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 12:49:18.099 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_Schema_Files.zip'
+2025-09-09 12:49:18.100 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_Schema_Files.zip'
+2025-09-09 12:49:18.176 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_Schema_Files.zip'
+2025-09-09 12:49:18.248 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_Schema_Files.zip'.
+2025-09-09 12:49:19.395 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 12:49:19.537 [main] INFO  SchemaPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:49:19.538 [main] INFO  SchemaPage - ⏳ Waiting for Schema Success Icon to be clickable...
+2025-09-09 12:49:20.709 [main] INFO  SchemaPage - 👉 Clicking Success Icon for Schema 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:49:20.790 [main] INFO  SchemaPage - ✅ Schema Success Icon Clicked.
+2025-09-09 12:49:22.624 [main] INFO  SchemaPage - ⏳ Waiting for Schema Content table to load...
+2025-09-09 12:49:22.631 [main] INFO  SchemaPage - ✅ Schema Content table is present.
+2025-09-09 12:49:22.675 [main] INFO  SchemaPage - ✅ Verification For: LogRequest.avsc
+2025-09-09 12:49:22.675 [main] INFO  SchemaPage - LogRequest.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:22.675 [main] INFO  SchemaPage - LogRequest.avsc Content Verification: 
+2025-09-09 12:49:22.676 [main] INFO  SchemaPage - 📂 Source File : LogRequest.avsc
+2025-09-09 12:49:22.676 [main] INFO  SchemaPage - 📂 Destination File : LogRequest.avsc
+2025-09-09 12:49:22.676 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:22.676 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:22.676 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:22.676 [main] INFO  SchemaPage - ✅ Verification For: SendSMS.avsc
+2025-09-09 12:49:22.676 [main] INFO  SchemaPage - SendSMS.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:22.677 [main] INFO  SchemaPage - SendSMS.avsc Content Verification: 
+2025-09-09 12:49:22.677 [main] INFO  SchemaPage - 📂 Source File : SendSMS.avsc
+2025-09-09 12:49:22.677 [main] INFO  SchemaPage - 📂 Destination File : SendSMS.avsc
+2025-09-09 12:49:22.677 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:22.677 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:22.677 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:22.677 [main] INFO  SchemaPage - ✅ Verification For: LogRequest_usage.csv
+2025-09-09 12:49:22.677 [main] INFO  SchemaPage - LogRequest_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:22.677 [main] INFO  SchemaPage - LogRequest_usage.csv Content Verification: 
+2025-09-09 12:49:22.678 [main] INFO  SchemaPage - 📂 Source File : LogRequest_usage.csv
+2025-09-09 12:49:22.678 [main] INFO  SchemaPage - 📂 Destination File : LogRequest_usage.csv
+2025-09-09 12:49:22.678 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:22.678 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:22.678 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:22.678 [main] INFO  SchemaPage - Missing file in actual result: .DS_Store
+2025-09-09 12:49:22.678 [main] INFO  SchemaPage - Select file to check content CustomerExceptionRequest
+2025-09-09 12:49:31.571 [main] INFO  SchemaPage - Checked Lineage tab
+2025-09-09 12:49:41.640 [main] INFO  SchemaPage - Lineage from the table and content are matching
+2025-09-09 12:49:41.691 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 12:49:41.703 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 12:49:45.772 [main] INFO  SchemaPage - ✅ Verification For: CustomerExceptionRequest.xsd
+2025-09-09 12:49:45.773 [main] INFO  SchemaPage - CustomerExceptionRequest.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:45.773 [main] INFO  SchemaPage - CustomerExceptionRequest.xsd Content Verification: 
+2025-09-09 12:49:45.773 [main] INFO  SchemaPage - 📂 Source File : CustomerExceptionRequest.xsd
+2025-09-09 12:49:45.773 [main] INFO  SchemaPage - 📂 Destination File : CustomerExceptionRequest.xsd
+2025-09-09 12:49:45.773 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:45.773 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:45.773 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:45.775 [main] INFO  SchemaPage - ✅ Verification For: common.avsc
+2025-09-09 12:49:45.775 [main] INFO  SchemaPage - common.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:45.775 [main] INFO  SchemaPage - common.avsc Content Verification: 
+2025-09-09 12:49:45.775 [main] INFO  SchemaPage - 📂 Source File : common.avsc
+2025-09-09 12:49:45.776 [main] INFO  SchemaPage - 📂 Destination File : common.avsc
+2025-09-09 12:49:45.776 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:45.776 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:45.776 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:45.776 [main] INFO  SchemaPage - Select file to check content SendSMS
+2025-09-09 12:49:58.453 [main] INFO  SchemaPage - ✅ Verification For: SendSMS.xsd
+2025-09-09 12:49:58.453 [main] INFO  SchemaPage - SendSMS.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:58.453 [main] INFO  SchemaPage - SendSMS.xsd Content Verification: 
+2025-09-09 12:49:58.453 [main] INFO  SchemaPage - 📂 Source File : SendSMS.xsd
+2025-09-09 12:49:58.453 [main] INFO  SchemaPage - 📂 Destination File : SendSMS.xsd
+2025-09-09 12:49:58.453 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:58.454 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:58.454 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:58.455 [main] INFO  SchemaPage - ✅ Verification For: LogRequest_lineage.yml
+2025-09-09 12:49:58.455 [main] INFO  SchemaPage - LogRequest_lineage.yml View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:58.456 [main] INFO  SchemaPage - LogRequest_lineage.yml Content Verification: 
+2025-09-09 12:49:58.456 [main] INFO  SchemaPage - 📂 Source File : LogRequest_lineage.yml
+2025-09-09 12:49:58.456 [main] INFO  SchemaPage - 📂 Destination File : LogRequest_lineage.yml
+2025-09-09 12:49:58.456 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:58.456 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:58.456 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:58.457 [main] INFO  SchemaPage - ✅ Verification For: ResponseHeader.avsc
+2025-09-09 12:49:58.458 [main] INFO  SchemaPage - ResponseHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:58.458 [main] INFO  SchemaPage - ResponseHeader.avsc Content Verification: 
+2025-09-09 12:49:58.458 [main] INFO  SchemaPage - 📂 Source File : ResponseHeader.avsc
+2025-09-09 12:49:58.458 [main] INFO  SchemaPage - 📂 Destination File : ResponseHeader.avsc
+2025-09-09 12:49:58.458 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:58.458 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:58.458 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:58.461 [main] INFO  SchemaPage - ✅ Verification For: CustomerExceptionRequest.avsc
+2025-09-09 12:49:58.461 [main] INFO  SchemaPage - CustomerExceptionRequest.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:58.461 [main] INFO  SchemaPage - CustomerExceptionRequest.avsc Content Verification: 
+2025-09-09 12:49:58.461 [main] INFO  SchemaPage - 📂 Source File : CustomerExceptionRequest.avsc
+2025-09-09 12:49:58.461 [main] INFO  SchemaPage - 📂 Destination File : CustomerExceptionRequest.avsc
+2025-09-09 12:49:58.461 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:58.461 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:58.461 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:58.462 [main] INFO  SchemaPage - ✅ Verification For: ResponseFooter.avsc
+2025-09-09 12:49:58.462 [main] INFO  SchemaPage - ResponseFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:49:58.462 [main] INFO  SchemaPage - ResponseFooter.avsc Content Verification: 
+2025-09-09 12:49:58.462 [main] INFO  SchemaPage - 📂 Source File : ResponseFooter.avsc
+2025-09-09 12:49:58.462 [main] INFO  SchemaPage - 📂 Destination File : ResponseFooter.avsc
+2025-09-09 12:49:58.462 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:49:58.462 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:49:58.463 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:49:58.463 [main] INFO  SchemaPage - Select file to check content common
+2025-09-09 12:50:07.104 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 12:50:07.171 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 12:50:11.232 [main] INFO  SchemaPage - ✅ Verification For: common.xsd
+2025-09-09 12:50:11.233 [main] INFO  SchemaPage - common.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:11.233 [main] INFO  SchemaPage - common.xsd Content Verification: 
+2025-09-09 12:50:11.233 [main] INFO  SchemaPage - 📂 Source File : common.xsd
+2025-09-09 12:50:11.233 [main] INFO  SchemaPage - 📂 Destination File : common.xsd
+2025-09-09 12:50:11.233 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:11.233 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:11.233 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:11.235 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestFooter.avsc
+2025-09-09 12:50:11.236 [main] INFO  SchemaPage - CustomerRequestFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:11.236 [main] INFO  SchemaPage - CustomerRequestFooter.avsc Content Verification: 
+2025-09-09 12:50:11.236 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestFooter.avsc
+2025-09-09 12:50:11.236 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestFooter.avsc
+2025-09-09 12:50:11.236 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:11.236 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:11.236 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:11.239 [main] INFO  SchemaPage - ✅ Verification For: EndPreRedeemSession.avsc
+2025-09-09 12:50:11.239 [main] INFO  SchemaPage - EndPreRedeemSession.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:11.239 [main] INFO  SchemaPage - EndPreRedeemSession.avsc Content Verification: 
+2025-09-09 12:50:11.240 [main] INFO  SchemaPage - 📂 Source File : EndPreRedeemSession.avsc
+2025-09-09 12:50:11.240 [main] INFO  SchemaPage - 📂 Destination File : EndPreRedeemSession.avsc
+2025-09-09 12:50:11.240 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:11.240 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:11.240 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:11.240 [main] INFO  SchemaPage - Select file to check content RequestHeader
+2025-09-09 12:50:19.979 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 12:50:19.988 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 12:50:24.052 [main] INFO  SchemaPage - ✅ Verification For: RequestHeader.xsd
+2025-09-09 12:50:24.053 [main] INFO  SchemaPage - RequestHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:24.053 [main] INFO  SchemaPage - RequestHeader.xsd Content Verification: 
+2025-09-09 12:50:24.053 [main] INFO  SchemaPage - 📂 Source File : RequestHeader.xsd
+2025-09-09 12:50:24.053 [main] INFO  SchemaPage - 📂 Destination File : RequestHeader.xsd
+2025-09-09 12:50:24.053 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:24.054 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:24.054 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:24.055 [main] INFO  SchemaPage - ✅ Verification For: CustomerExceptionRequest_lineage.yml
+2025-09-09 12:50:24.056 [main] INFO  SchemaPage - CustomerExceptionRequest_lineage.yml View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:24.056 [main] INFO  SchemaPage - CustomerExceptionRequest_lineage.yml Content Verification: 
+2025-09-09 12:50:24.056 [main] INFO  SchemaPage - 📂 Source File : CustomerExceptionRequest_lineage.yml
+2025-09-09 12:50:24.056 [main] INFO  SchemaPage - 📂 Destination File : CustomerExceptionRequest_lineage.yml
+2025-09-09 12:50:24.056 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:24.056 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:24.056 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:24.057 [main] INFO  SchemaPage - ✅ Verification For: RequestFooter.avsc
+2025-09-09 12:50:24.057 [main] INFO  SchemaPage - RequestFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:24.057 [main] INFO  SchemaPage - RequestFooter.avsc Content Verification: 
+2025-09-09 12:50:24.057 [main] INFO  SchemaPage - 📂 Source File : RequestFooter.avsc
+2025-09-09 12:50:24.058 [main] INFO  SchemaPage - 📂 Destination File : RequestFooter.avsc
+2025-09-09 12:50:24.058 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:24.058 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:24.058 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:24.059 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestHeader.avsc
+2025-09-09 12:50:24.059 [main] INFO  SchemaPage - CustomerRequestHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:24.059 [main] INFO  SchemaPage - CustomerRequestHeader.avsc Content Verification: 
+2025-09-09 12:50:24.059 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestHeader.avsc
+2025-09-09 12:50:24.059 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestHeader.avsc
+2025-09-09 12:50:24.059 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:24.059 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:24.059 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:24.060 [main] INFO  SchemaPage - Select file to check content LogRequest
+2025-09-09 12:50:32.786 [main] INFO  SchemaPage - Checked Lineage tab
+2025-09-09 12:50:42.834 [main] INFO  SchemaPage - Lineage from the table and content are matching
+2025-09-09 12:50:42.876 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 12:50:42.885 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 12:50:46.933 [main] INFO  SchemaPage - ✅ Verification For: LogRequest.xsd
+2025-09-09 12:50:46.934 [main] INFO  SchemaPage - LogRequest.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:46.934 [main] INFO  SchemaPage - LogRequest.xsd Content Verification: 
+2025-09-09 12:50:46.934 [main] INFO  SchemaPage - 📂 Source File : LogRequest.xsd
+2025-09-09 12:50:46.934 [main] INFO  SchemaPage - 📂 Destination File : LogRequest.xsd
+2025-09-09 12:50:46.934 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:46.934 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:46.934 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:46.936 [main] INFO  SchemaPage - ✅ Verification For: common_usage.csv
+2025-09-09 12:50:46.937 [main] INFO  SchemaPage - common_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:46.937 [main] INFO  SchemaPage - common_usage.csv Content Verification: 
+2025-09-09 12:50:46.937 [main] INFO  SchemaPage - 📂 Source File : common_usage.csv
+2025-09-09 12:50:46.937 [main] INFO  SchemaPage - 📂 Destination File : common_usage.csv
+2025-09-09 12:50:46.937 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:46.937 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:46.937 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:46.939 [main] INFO  SchemaPage - ✅ Verification For: RequestHeader.avsc
+2025-09-09 12:50:46.939 [main] INFO  SchemaPage - RequestHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:46.939 [main] INFO  SchemaPage - RequestHeader.avsc Content Verification: 
+2025-09-09 12:50:46.939 [main] INFO  SchemaPage - 📂 Source File : RequestHeader.avsc
+2025-09-09 12:50:46.939 [main] INFO  SchemaPage - 📂 Destination File : RequestHeader.avsc
+2025-09-09 12:50:46.939 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:46.939 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:46.940 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:46.940 [main] INFO  SchemaPage - Select file to check content RequestFooter
+2025-09-09 12:50:59.653 [main] INFO  SchemaPage - ✅ Verification For: RequestFooter.xsd
+2025-09-09 12:50:59.653 [main] INFO  SchemaPage - RequestFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:59.653 [main] INFO  SchemaPage - RequestFooter.xsd Content Verification: 
+2025-09-09 12:50:59.653 [main] INFO  SchemaPage - 📂 Source File : RequestFooter.xsd
+2025-09-09 12:50:59.653 [main] INFO  SchemaPage - 📂 Destination File : RequestFooter.xsd
+2025-09-09 12:50:59.653 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:59.653 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:59.653 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:59.655 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestHeader_usage.csv
+2025-09-09 12:50:59.655 [main] INFO  SchemaPage - CustomerRequestHeader_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:59.655 [main] INFO  SchemaPage - CustomerRequestHeader_usage.csv Content Verification: 
+2025-09-09 12:50:59.655 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestHeader_usage.csv
+2025-09-09 12:50:59.655 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestHeader_usage.csv
+2025-09-09 12:50:59.655 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:59.655 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:59.655 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:59.657 [main] INFO  SchemaPage - ✅ Verification For: DealerRequestHeader.avsc
+2025-09-09 12:50:59.657 [main] INFO  SchemaPage - DealerRequestHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:50:59.657 [main] INFO  SchemaPage - DealerRequestHeader.avsc Content Verification: 
+2025-09-09 12:50:59.657 [main] INFO  SchemaPage - 📂 Source File : DealerRequestHeader.avsc
+2025-09-09 12:50:59.657 [main] INFO  SchemaPage - 📂 Destination File : DealerRequestHeader.avsc
+2025-09-09 12:50:59.657 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:50:59.657 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:50:59.657 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:50:59.657 [main] INFO  SchemaPage - Select file to check content CustomerResponseFooter
+2025-09-09 12:51:12.327 [main] INFO  SchemaPage - ✅ Verification For: CustomerResponseFooter.xsd
+2025-09-09 12:51:12.327 [main] INFO  SchemaPage - CustomerResponseFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:51:12.327 [main] INFO  SchemaPage - CustomerResponseFooter.xsd Content Verification: 
+2025-09-09 12:51:12.327 [main] INFO  SchemaPage - 📂 Source File : CustomerResponseFooter.xsd
+2025-09-09 12:51:12.327 [main] INFO  SchemaPage - 📂 Destination File : CustomerResponseFooter.xsd
+2025-09-09 12:51:12.327 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:51:12.328 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:51:12.328 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:51:12.328 [main] INFO  SchemaPage - Select file to check content CustomerRequestHeader
+2025-09-09 12:51:20.974 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 12:51:21.040 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 12:51:25.098 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestHeader.xsd
+2025-09-09 12:51:25.098 [main] INFO  SchemaPage - CustomerRequestHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:51:25.098 [main] INFO  SchemaPage - CustomerRequestHeader.xsd Content Verification: 
+2025-09-09 12:51:25.098 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestHeader.xsd
+2025-09-09 12:51:25.098 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestHeader.xsd
+2025-09-09 12:51:25.098 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:51:25.098 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:51:25.099 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:51:25.099 [main] INFO  SchemaPage - Select file to check content DealerRequestFooter
+2025-09-09 12:51:37.728 [main] INFO  SchemaPage - ✅ Verification For: DealerRequestFooter.xsd
+2025-09-09 12:51:37.728 [main] INFO  SchemaPage - DealerRequestFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:51:37.728 [main] INFO  SchemaPage - DealerRequestFooter.xsd Content Verification: 
+2025-09-09 12:51:37.728 [main] INFO  SchemaPage - 📂 Source File : DealerRequestFooter.xsd
+2025-09-09 12:51:37.729 [main] INFO  SchemaPage - 📂 Destination File : DealerRequestFooter.xsd
+2025-09-09 12:51:37.729 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:51:37.729 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:51:37.729 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:51:37.729 [main] INFO  SchemaPage - Select file to check content ResponseFooter
+2025-09-09 12:51:50.355 [main] INFO  SchemaPage - ✅ Verification For: ResponseFooter.xsd
+2025-09-09 12:51:50.356 [main] INFO  SchemaPage - ResponseFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:51:50.356 [main] INFO  SchemaPage - ResponseFooter.xsd Content Verification: 
+2025-09-09 12:51:50.356 [main] INFO  SchemaPage - 📂 Source File : ResponseFooter.xsd
+2025-09-09 12:51:50.356 [main] INFO  SchemaPage - 📂 Destination File : ResponseFooter.xsd
+2025-09-09 12:51:50.356 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:51:50.356 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:51:50.356 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:51:50.358 [main] INFO  SchemaPage - ✅ Verification For: CustomerResponseHeader.avsc
+2025-09-09 12:51:50.358 [main] INFO  SchemaPage - CustomerResponseHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:51:50.358 [main] INFO  SchemaPage - CustomerResponseHeader.avsc Content Verification: 
+2025-09-09 12:51:50.358 [main] INFO  SchemaPage - 📂 Source File : CustomerResponseHeader.avsc
+2025-09-09 12:51:50.358 [main] INFO  SchemaPage - 📂 Destination File : CustomerResponseHeader.avsc
+2025-09-09 12:51:50.358 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:51:50.358 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:51:50.359 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:51:50.360 [main] INFO  SchemaPage - ✅ Verification For: DealerRequestFooter.avsc
+2025-09-09 12:51:50.360 [main] INFO  SchemaPage - DealerRequestFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:51:50.360 [main] INFO  SchemaPage - DealerRequestFooter.avsc Content Verification: 
+2025-09-09 12:51:50.360 [main] INFO  SchemaPage - 📂 Source File : DealerRequestFooter.avsc
+2025-09-09 12:51:50.360 [main] INFO  SchemaPage - 📂 Destination File : DealerRequestFooter.avsc
+2025-09-09 12:51:50.360 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:51:50.360 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:51:50.360 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:51:50.360 [main] INFO  SchemaPage - Select file to check content DealerRequestHeader
+2025-09-09 12:52:03.029 [main] INFO  SchemaPage - ✅ Verification For: DealerRequestHeader.xsd
+2025-09-09 12:52:03.029 [main] INFO  SchemaPage - DealerRequestHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:52:03.029 [main] INFO  SchemaPage - DealerRequestHeader.xsd Content Verification: 
+2025-09-09 12:52:03.029 [main] INFO  SchemaPage - 📂 Source File : DealerRequestHeader.xsd
+2025-09-09 12:52:03.029 [main] INFO  SchemaPage - 📂 Destination File : DealerRequestHeader.xsd
+2025-09-09 12:52:03.029 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:52:03.030 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:52:03.030 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:52:03.031 [main] INFO  SchemaPage - ✅ Verification For: CustomerExceptionRequest_usage.csv
+2025-09-09 12:52:03.031 [main] INFO  SchemaPage - CustomerExceptionRequest_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:52:03.031 [main] INFO  SchemaPage - CustomerExceptionRequest_usage.csv Content Verification: 
+2025-09-09 12:52:03.031 [main] INFO  SchemaPage - 📂 Source File : CustomerExceptionRequest_usage.csv
+2025-09-09 12:52:03.031 [main] INFO  SchemaPage - 📂 Destination File : CustomerExceptionRequest_usage.csv
+2025-09-09 12:52:03.031 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:52:03.031 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:52:03.032 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:52:03.032 [main] INFO  SchemaPage - Select file to check content ResponseHeader
+2025-09-09 12:52:15.676 [main] INFO  SchemaPage - ✅ Verification For: ResponseHeader.xsd
+2025-09-09 12:52:15.676 [main] INFO  SchemaPage - ResponseHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:52:15.677 [main] INFO  SchemaPage - ResponseHeader.xsd Content Verification: 
+2025-09-09 12:52:15.677 [main] INFO  SchemaPage - 📂 Source File : ResponseHeader.xsd
+2025-09-09 12:52:15.677 [main] INFO  SchemaPage - 📂 Destination File : ResponseHeader.xsd
+2025-09-09 12:52:15.677 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:52:15.677 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:52:15.677 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:52:15.677 [main] INFO  SchemaPage - Select file to check content CustomerRequestFooter
+2025-09-09 12:52:28.369 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestFooter.xsd
+2025-09-09 12:52:28.369 [main] INFO  SchemaPage - CustomerRequestFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:52:28.369 [main] INFO  SchemaPage - CustomerRequestFooter.xsd Content Verification: 
+2025-09-09 12:52:28.369 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestFooter.xsd
+2025-09-09 12:52:28.369 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestFooter.xsd
+2025-09-09 12:52:28.369 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:52:28.369 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:52:28.370 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:52:28.370 [main] INFO  SchemaPage - Select file to check content EndPreRedeemSession
+2025-09-09 12:52:41.046 [main] INFO  SchemaPage - ✅ Verification For: EndPreRedeemSession.xsd
+2025-09-09 12:52:41.046 [main] INFO  SchemaPage - EndPreRedeemSession.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:52:41.046 [main] INFO  SchemaPage - EndPreRedeemSession.xsd Content Verification: 
+2025-09-09 12:52:41.046 [main] INFO  SchemaPage - 📂 Source File : EndPreRedeemSession.xsd
+2025-09-09 12:52:41.046 [main] INFO  SchemaPage - 📂 Destination File : EndPreRedeemSession.xsd
+2025-09-09 12:52:41.046 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:52:41.046 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:52:41.047 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:52:41.048 [main] INFO  SchemaPage - ✅ Verification For: RequestHeader_usage.csv
+2025-09-09 12:52:41.048 [main] INFO  SchemaPage - RequestHeader_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:52:41.048 [main] INFO  SchemaPage - RequestHeader_usage.csv Content Verification: 
+2025-09-09 12:52:41.048 [main] INFO  SchemaPage - 📂 Source File : RequestHeader_usage.csv
+2025-09-09 12:52:41.048 [main] INFO  SchemaPage - 📂 Destination File : RequestHeader_usage.csv
+2025-09-09 12:52:41.048 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:52:41.048 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:52:41.048 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:52:41.048 [main] INFO  SchemaPage - Select file to check content CustomerResponseHeader
+2025-09-09 12:52:53.716 [main] INFO  SchemaPage - ✅ Verification For: CustomerResponseHeader.xsd
+2025-09-09 12:52:53.716 [main] INFO  SchemaPage - CustomerResponseHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:52:53.716 [main] INFO  SchemaPage - CustomerResponseHeader.xsd Content Verification: 
+2025-09-09 12:52:53.716 [main] INFO  SchemaPage - 📂 Source File : CustomerResponseHeader.xsd
+2025-09-09 12:52:53.716 [main] INFO  SchemaPage - 📂 Destination File : CustomerResponseHeader.xsd
+2025-09-09 12:52:53.717 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:52:53.717 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:52:53.717 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:52:53.718 [main] INFO  SchemaPage - ✅ Verification For: CustomerResponseFooter.avsc
+2025-09-09 12:52:53.718 [main] INFO  SchemaPage - CustomerResponseFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 12:52:53.718 [main] INFO  SchemaPage - CustomerResponseFooter.avsc Content Verification: 
+2025-09-09 12:52:53.718 [main] INFO  SchemaPage - 📂 Source File : CustomerResponseFooter.avsc
+2025-09-09 12:52:53.718 [main] INFO  SchemaPage - 📂 Destination File : CustomerResponseFooter.avsc
+2025-09-09 12:52:53.719 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 12:52:53.719 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 12:52:53.719 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 12:52:53.852 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 12:53:05.685 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 12:53:05.692 [main] INFO  XsltPage - ██╗  ██╗███████╗██╗     ████████╗
+2025-09-09 12:53:05.692 [main] INFO  XsltPage - ╚██╗██╔╝██╔════╝██║     ╚══██╔══╝
+2025-09-09 12:53:05.692 [main] INFO  XsltPage -  ╚███╔╝ ███████╗██║        ██║   
+2025-09-09 12:53:05.693 [main] INFO  XsltPage -  ██╔██╗ ╚════██║██║        ██║   
+2025-09-09 12:53:05.693 [main] INFO  XsltPage - ██╔╝ ██╗███████║███████╗   ██║   
+2025-09-09 12:53:05.693 [main] INFO  XsltPage - ╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝   
+2025-09-09 12:53:05.693 [main] INFO  XsltPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:53:05.693 [main] INFO  XsltPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 12:53:05.714 [main] INFO  XsltPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:53:05.820 [main] INFO  XsltPage - ✅ Success Icon Clicked.
+2025-09-09 12:53:10.657 [main] INFO  XsltPage - ⏳ Waiting for Schema Content table to load...
+2025-09-09 12:53:12.176 [main] INFO  XsltPage - 👉 Setting page records to 100...
+2025-09-09 12:53:12.244 [main] INFO  XsltPage - ⏳ Waiting for all checkboxes to be available after page reload...
+2025-09-09 12:53:12.270 [main] INFO  XsltPage - 👉 Selecting the 'select all' checkbox for schema files.
+2025-09-09 12:53:12.319 [main] INFO  XsltPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 12:53:12.407 [main] INFO  XsltPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 12:53:13.608 [main] INFO  XsltPage - ✅ Download request success message appeared: Download request accepted. Processing started.
+2025-09-09 12:53:13.609 [main] INFO  XsltPage - ⏳ Waiting for request success message to disappear...
+2025-09-09 12:53:18.268 [main] INFO  XsltPage - ✅ Download request success message disappeared.
+2025-09-09 12:53:18.279 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 12:53:18.763 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 12:53:18.763 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 12:53:18.763 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 12:53:19.967 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_XSL_Files.zip'
+2025-09-09 12:53:19.967 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_XSL_Files.zip'
+2025-09-09 12:53:20.036 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_XSL_Files.zip'
+2025-09-09 12:53:20.124 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_XSL_Files.zip'.
+2025-09-09 12:53:21.370 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 12:53:21.484 [main] INFO  XsltPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:53:21.484 [main] INFO  XsltPage - ⏳ Waiting for XSLT Success Icon to be clickable...
+2025-09-09 12:53:22.591 [main] INFO  XsltPage - 👉 Clicking Success Icon for XSLT 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:53:22.689 [main] INFO  XsltPage - ✅ XSLT Success Icon Clicked.
+2025-09-09 12:53:24.523 [main] INFO  XsltPage - ⏳ Waiting for XSLT Content table to load...
+2025-09-09 12:53:24.535 [main] INFO  XsltPage - ✅ XSLT Content table is present.
+2025-09-09 12:53:24.571 [main] INFO  XsltPage - Expected files count: 53 from /Users/praveenkanthj/Documents/Automation_Suit/Psyncopate_TibcoMS_TestSuite_V1.0/commonFolder/TestingData/PSY_Testing_Data_Prod/PSY_Testing_Data_Prod_XSL_Files
+2025-09-09 12:53:24.572 [main] INFO  XsltPage - Actual files count: 52 from /var/folders/db/76zx91mx0_g5_35cmky0xnlw0000gn/T/extractedZip15714367272498225895
+2025-09-09 12:53:24.572 [main] INFO  XsltPage - 🔍 Checking UI for: CreateProductRecord_InsertProduct
+2025-09-09 12:53:31.082 [main] INFO  XsltPage - ✅ XML content check passed for: CreateProductRecord_InsertProduct
+2025-09-09 12:53:33.151 [main] INFO  XsltPage - ✅ Matched: CreateProductRecord_InsertProduct.converted.xsl
+2025-09-09 12:53:33.151 [main] INFO  XsltPage - *********************************
+2025-09-09 12:53:33.151 [main] INFO  XsltPage - 🔍 Checking UI for: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put
+2025-09-09 12:53:39.681 [main] INFO  XsltPage - ✅ XML content check passed for: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put
+2025-09-09 12:53:41.734 [main] INFO  XsltPage - ✅ Matched: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put.converted.xsl
+2025-09-09 12:53:41.734 [main] INFO  XsltPage - *********************************
+2025-09-09 12:53:41.735 [main] INFO  XsltPage - ✅ Matched: ReceivePlanStatusChangeEventDecodePin_CLESendExceptionRequestJms.xsl
+2025-09-09 12:53:41.736 [main] INFO  XsltPage - *********************************
+2025-09-09 12:53:41.736 [main] INFO  XsltPage - 🔍 Checking UI for: WSDLDownloader_replaceURL
+2025-09-09 12:53:48.172 [main] INFO  XsltPage - ✅ XML content check passed for: WSDLDownloader_replaceURL
+2025-09-09 12:53:50.227 [main] INFO  XsltPage - ✅ Matched: WSDLDownloader_replaceURL.converted.xsl
+2025-09-09 12:53:50.227 [main] INFO  XsltPage - *********************************
+2025-09-09 12:53:50.229 [main] INFO  XsltPage - ✅ Matched: InsertMemoImpl_Invoke Common.xsl
+2025-09-09 12:53:50.229 [main] INFO  XsltPage - *********************************
+2025-09-09 12:53:50.229 [main] INFO  XsltPage - 🔍 Checking UI for: RetrieveNAPData_return_bindings
+2025-09-09 12:53:56.687 [main] INFO  XsltPage - ✅ XML content check passed for: RetrieveNAPData_return_bindings
+2025-09-09 12:53:58.741 [main] INFO  XsltPage - ✅ Matched: RetrieveNAPData_return_bindings.converted.xsl
+2025-09-09 12:53:58.741 [main] INFO  XsltPage - *********************************
+2025-09-09 12:53:58.741 [main] INFO  XsltPage - 🔍 Checking UI for: WebSelfCareTopLevelErrors_CallErrorHandler
+2025-09-09 12:54:05.243 [main] INFO  XsltPage - ✅ XML content check passed for: WebSelfCareTopLevelErrors_CallErrorHandler
+2025-09-09 12:54:07.298 [main] INFO  XsltPage - ✅ Matched: WebSelfCareTopLevelErrors_CallErrorHandler.converted.xsl
+2025-09-09 12:54:07.298 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:07.299 [main] INFO  XsltPage - ✅ Matched: SFTPPut_Java Method.xsl
+2025-09-09 12:54:07.299 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:07.299 [main] INFO  XsltPage - 🔍 Checking UI for: PublishToMQ_return_bindings
+2025-09-09 12:54:13.743 [main] INFO  XsltPage - ✅ XML content check passed for: PublishToMQ_return_bindings
+2025-09-09 12:54:15.795 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_return_bindings.converted.xsl
+2025-09-09 12:54:15.796 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:15.797 [main] INFO  XsltPage - ✅ Matched: addMultipleSOCtoCustomerStub_SOAPSendReply.xsl
+2025-09-09 12:54:15.797 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:15.798 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_Sleep.xsl
+2025-09-09 12:54:15.798 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:15.799 [main] INFO  XsltPage - ✅ Matched: RetrieveNAPData_return_bindings.xsl
+2025-09-09 12:54:15.800 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:15.800 [main] INFO  XsltPage - ❌ Missing actual file: .DS_Store
+2025-09-09 12:54:15.801 [main] INFO  XsltPage - ✅ Matched: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put.xsl
+2025-09-09 12:54:15.801 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:15.802 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_return_bindings.xsl
+2025-09-09 12:54:15.802 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:15.803 [main] INFO  XsltPage - ✅ Matched: CreateBuyRecord_return_bindings.xsl
+2025-09-09 12:54:15.803 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:15.803 [main] INFO  XsltPage - 🔍 Checking UI for: ReceivePlanStatusChangeEventDecodePin_CLESendExceptionRequestJms
+2025-09-09 12:54:22.365 [main] INFO  XsltPage - ✅ XML content check passed for: ReceivePlanStatusChangeEventDecodePin_CLESendExceptionRequestJms
+2025-09-09 12:54:24.426 [main] INFO  XsltPage - ✅ Matched: ReceivePlanStatusChangeEventDecodePin_CLESendExceptionRequestJms.converted.xsl
+2025-09-09 12:54:24.426 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:24.426 [main] INFO  XsltPage - 🔍 Checking UI for: CreateBuyRecord_return_bindings
+2025-09-09 12:54:30.863 [main] INFO  XsltPage - ✅ XML content check passed for: CreateBuyRecord_return_bindings
+2025-09-09 12:54:32.920 [main] INFO  XsltPage - ✅ Matched: CreateBuyRecord_return_bindings.converted.xsl
+2025-09-09 12:54:32.920 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:32.921 [main] INFO  XsltPage - ✅ Matched: RenewPassStatusOrch_Expire Pass Details SQL.xsl
+2025-09-09 12:54:32.921 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:32.922 [main] INFO  XsltPage - 🔍 Checking UI for: SFTPPut_Java Method
+2025-09-09 12:54:39.360 [main] INFO  XsltPage - ✅ XML content check passed for: SFTPPut_Java Method
+2025-09-09 12:54:41.413 [main] INFO  XsltPage - ✅ Matched: SFTPPut_Java Method.converted.xsl
+2025-09-09 12:54:41.413 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:41.413 [main] INFO  XsltPage - 🔍 Checking UI for: GetVendorPaytypeXREF_Generate Error
+2025-09-09 12:54:47.866 [main] INFO  XsltPage - ✅ XML content check passed for: GetVendorPaytypeXREF_Generate Error
+2025-09-09 12:54:49.924 [main] INFO  XsltPage - ✅ Matched: GetVendorPaytypeXREF_Generate Error.converted.xsl
+2025-09-09 12:54:49.924 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:49.925 [main] INFO  XsltPage - ✅ Matched: Generic Secure HTTP and SOAP Adapter_Map SOAP Response.xsl
+2025-09-09 12:54:49.925 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:49.925 [main] INFO  XsltPage - 🔍 Checking UI for: addMultipleSOCtoCustomerStub_SOAPSendReply
+2025-09-09 12:54:56.409 [main] INFO  XsltPage - ✅ XML content check passed for: addMultipleSOCtoCustomerStub_SOAPSendReply
+2025-09-09 12:54:58.459 [main] INFO  XsltPage - ✅ Matched: addMultipleSOCtoCustomerStub_SOAPSendReply.converted.xsl
+2025-09-09 12:54:58.459 [main] INFO  XsltPage - *********************************
+2025-09-09 12:54:58.459 [main] INFO  XsltPage - 🔍 Checking UI for: PerformDecodePinTest_Generate Error
+2025-09-09 12:55:04.916 [main] INFO  XsltPage - ✅ XML content check passed for: PerformDecodePinTest_Generate Error
+2025-09-09 12:55:06.979 [main] INFO  XsltPage - ✅ Matched: PerformDecodePinTest_Generate Error.converted.xsl
+2025-09-09 12:55:06.979 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:06.980 [main] INFO  XsltPage - ✅ Matched: GetVendorPaytypeXREF_return_bindings.xsl
+2025-09-09 12:55:06.980 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:06.981 [main] INFO  XsltPage - ✅ Matched: FraudFTPWorkingFiles_LogFTPError.xsl
+2025-09-09 12:55:06.981 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:06.981 [main] INFO  XsltPage - 🔍 Checking UI for: PublishToMQ_Sleep
+2025-09-09 12:55:13.375 [main] INFO  XsltPage - ✅ XML content check passed for: PublishToMQ_Sleep
+2025-09-09 12:55:15.429 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_Sleep.converted.xsl
+2025-09-09 12:55:15.429 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:15.429 [main] INFO  XsltPage - 🔍 Checking UI for: InsertMemoImpl_Invoke Common
+2025-09-09 12:55:21.876 [main] INFO  XsltPage - ✅ XML content check passed for: InsertMemoImpl_Invoke Common
+2025-09-09 12:55:23.931 [main] INFO  XsltPage - ✅ Matched: InsertMemoImpl_Invoke Common.converted.xsl
+2025-09-09 12:55:23.931 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:23.934 [main] INFO  XsltPage - ✅ Matched: ActivateDeviceSoap_GetClaimInfo.xsl
+2025-09-09 12:55:23.934 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:23.934 [main] INFO  XsltPage - 🔍 Checking UI for: SFTPGet_Java Method
+2025-09-09 12:55:30.388 [main] INFO  XsltPage - ✅ XML content check passed for: SFTPGet_Java Method
+2025-09-09 12:55:32.442 [main] INFO  XsltPage - ✅ Matched: SFTPGet_Java Method.converted.xsl
+2025-09-09 12:55:32.442 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:32.443 [main] INFO  XsltPage - ✅ Matched: WebSelfCareTopLevelErrors_CallErrorHandler.xsl
+2025-09-09 12:55:32.443 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:32.443 [main] INFO  XsltPage - 🔍 Checking UI for: RenewPassStatusOrch_Expire Pass Details SQL
+2025-09-09 12:55:38.943 [main] INFO  XsltPage - ✅ XML content check passed for: RenewPassStatusOrch_Expire Pass Details SQL
+2025-09-09 12:55:40.994 [main] INFO  XsltPage - ✅ Matched: RenewPassStatusOrch_Expire Pass Details SQL.converted.xsl
+2025-09-09 12:55:40.995 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:40.995 [main] INFO  XsltPage - ✅ Matched: WSDLDownloader_replaceURL.xsl
+2025-09-09 12:55:40.995 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:40.996 [main] INFO  XsltPage - 🔍 Checking UI for: CreateBuyRecord_InsertBuyRecord
+2025-09-09 12:55:47.737 [main] INFO  XsltPage - ✅ XML content check passed for: CreateBuyRecord_InsertBuyRecord
+2025-09-09 12:55:49.794 [main] INFO  XsltPage - ✅ Matched: CreateBuyRecord_InsertBuyRecord.converted.xsl
+2025-09-09 12:55:49.794 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:49.795 [main] INFO  XsltPage - ✅ Matched: Generic Secure HTTP and SOAP Adapter_Parse SOAP Post Data.xsl
+2025-09-09 12:55:49.795 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:49.795 [main] INFO  XsltPage - 🔍 Checking UI for: PaymentTechReplaceCreditCardSrcASF_LogProcessFileError
+2025-09-09 12:55:56.299 [main] INFO  XsltPage - ✅ XML content check passed for: PaymentTechReplaceCreditCardSrcASF_LogProcessFileError
+2025-09-09 12:55:58.352 [main] INFO  XsltPage - ✅ Matched: PaymentTechReplaceCreditCardSrcASF_LogProcessFileError.converted.xsl
+2025-09-09 12:55:58.352 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:58.353 [main] INFO  XsltPage - ✅ Matched: PerformDecodePinTest_Generate Error.xsl
+2025-09-09 12:55:58.353 [main] INFO  XsltPage - *********************************
+2025-09-09 12:55:58.353 [main] INFO  XsltPage - 🔍 Checking UI for: PublishToMQ_DebugLog
+2025-09-09 12:56:04.769 [main] INFO  XsltPage - ✅ XML content check passed for: PublishToMQ_DebugLog
+2025-09-09 12:56:06.825 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_DebugLog.converted.xsl
+2025-09-09 12:56:06.825 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:06.826 [main] INFO  XsltPage - ✅ Matched: PaymentTechReplaceCreditCardSrcASF_LogProcessFileError.xsl
+2025-09-09 12:56:06.826 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:06.827 [main] INFO  XsltPage - ✅ Matched: RESTDispatcher_REST Dispatch and Reply.xsl
+2025-09-09 12:56:06.827 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:06.827 [main] INFO  XsltPage - 🔍 Checking UI for: Generic Secure HTTP and SOAP Adapter_Parse SOAP Post Data
+2025-09-09 12:56:13.315 [main] INFO  XsltPage - ✅ XML content check passed for: Generic Secure HTTP and SOAP Adapter_Parse SOAP Post Data
+2025-09-09 12:56:15.373 [main] INFO  XsltPage - ✅ Matched: Generic Secure HTTP and SOAP Adapter_Parse SOAP Post Data.converted.xsl
+2025-09-09 12:56:15.373 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:15.373 [main] INFO  XsltPage - 🔍 Checking UI for: GetVendorPaytypeXREF_return_bindings
+2025-09-09 12:56:21.826 [main] INFO  XsltPage - ✅ XML content check passed for: GetVendorPaytypeXREF_return_bindings
+2025-09-09 12:56:23.878 [main] INFO  XsltPage - ✅ Matched: GetVendorPaytypeXREF_return_bindings.converted.xsl
+2025-09-09 12:56:23.879 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:23.879 [main] INFO  XsltPage - 🔍 Checking UI for: RESTDispatcher_REST Dispatch and Reply
+2025-09-09 12:56:30.356 [main] INFO  XsltPage - ✅ XML content check passed for: RESTDispatcher_REST Dispatch and Reply
+2025-09-09 12:56:32.405 [main] INFO  XsltPage - ✅ Matched: RESTDispatcher_REST Dispatch and Reply.converted.xsl
+2025-09-09 12:56:32.405 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:32.405 [main] INFO  XsltPage - 🔍 Checking UI for: FraudFTPWorkingFiles_LogFTPError
+2025-09-09 12:56:38.859 [main] INFO  XsltPage - ✅ XML content check passed for: FraudFTPWorkingFiles_LogFTPError
+2025-09-09 12:56:40.921 [main] INFO  XsltPage - ✅ Matched: FraudFTPWorkingFiles_LogFTPError.converted.xsl
+2025-09-09 12:56:40.921 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:40.921 [main] INFO  XsltPage - 🔍 Checking UI for: Generic Secure HTTP and SOAP Adapter_Map SOAP Response
+2025-09-09 12:56:47.456 [main] INFO  XsltPage - ✅ XML content check passed for: Generic Secure HTTP and SOAP Adapter_Map SOAP Response
+2025-09-09 12:56:49.510 [main] INFO  XsltPage - ✅ Matched: Generic Secure HTTP and SOAP Adapter_Map SOAP Response.converted.xsl
+2025-09-09 12:56:49.510 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:49.511 [main] INFO  XsltPage - ✅ Matched: SFTPGet_Java Method.xsl
+2025-09-09 12:56:49.511 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:49.511 [main] INFO  XsltPage - 🔍 Checking UI for: ActivateDeviceSoap_GetClaimInfo
+2025-09-09 12:56:55.958 [main] INFO  XsltPage - ✅ XML content check passed for: ActivateDeviceSoap_GetClaimInfo
+2025-09-09 12:56:58.028 [main] INFO  XsltPage - ✅ Matched: ActivateDeviceSoap_GetClaimInfo.converted.xsl
+2025-09-09 12:56:58.028 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:58.029 [main] INFO  XsltPage - ✅ Matched: GetVendorPaytypeXREF_Generate Error.xsl
+2025-09-09 12:56:58.029 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:58.030 [main] INFO  XsltPage - ✅ Matched: CreateProductRecord_InsertProduct.xsl
+2025-09-09 12:56:58.030 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:58.032 [main] INFO  XsltPage - ✅ Matched: CreateBuyRecord_InsertBuyRecord.xsl
+2025-09-09 12:56:58.032 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:58.032 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_DebugLog.xsl
+2025-09-09 12:56:58.032 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:58.033 [main] INFO  XsltPage - ✅ Matched: CreateProductRecord_return_bindings.xsl
+2025-09-09 12:56:58.033 [main] INFO  XsltPage - *********************************
+2025-09-09 12:56:58.033 [main] INFO  XsltPage - 🔍 Checking UI for: CreateProductRecord_return_bindings
+2025-09-09 12:57:04.464 [main] INFO  XsltPage - ✅ XML content check passed for: CreateProductRecord_return_bindings
+2025-09-09 12:57:06.517 [main] INFO  XsltPage - ✅ Matched: CreateProductRecord_return_bindings.converted.xsl
+2025-09-09 12:57:06.517 [main] INFO  XsltPage - *********************************
+2025-09-09 12:57:13.149 [main] INFO  XsltPage - ✅ File selected for upload.
+2025-09-09 12:57:14.807 [main] INFO  XsltPage - Action: Replacing existing file...
+2025-09-09 12:57:52.305 [main] INFO  XsltPage - ✅ File replaced successfully.
+2025-09-09 12:57:52.309 [main] INFO  XsltPage - ⏳ Checking every 5 seconds for status 'Success' or 'Failed' (max 2 minutes)...
+2025-09-09 12:58:12.364 [main] INFO  XsltPage - 🔄 Status not 'Success' or 'Failed' yet. Refreshing page and retrying...
+2025-09-09 12:58:18.271 [main] INFO  XsltPage - ✅ Status is now 'Success'
+2025-09-09 12:58:18.661 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 12:58:30.624 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 12:58:30.629 [main] INFO  ConnectorConfigPage -  ██████╗  ██████╗ ███╗   ██╗███╗   ██╗███████╗ ██████╗ ████████╗ ██████╗  ██████╗ 
+2025-09-09 12:58:30.629 [main] INFO  ConnectorConfigPage - ██╔════╝ ██╔═══██╗████╗  ██║████╗  ██║██╔════╝██╔════╝    ██╔══╝██╔═══██╗██╔═══██╗
+2025-09-09 12:58:30.629 [main] INFO  ConnectorConfigPage - ██║      ██║   ██║██╔██╗ ██║██╔██╗ ██║█████╗  ██║         ██║   ██║   ██║██████╔╝
+2025-09-09 12:58:30.629 [main] INFO  ConnectorConfigPage - ██║      ██║   ██║██║╚██╗██║██║╚██╗██║██╔══╝  ██║         ██║   ██║   ██║██╔══██╗
+2025-09-09 12:58:30.629 [main] INFO  ConnectorConfigPage - ╚██████  ╚██████╔╝██║ ╚████║██║ ╚████║███████╗╚██████╔    ██║   ╚██████╔╝██║  ██╗
+2025-09-09 12:58:30.629 [main] INFO  ConnectorConfigPage -  ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═══╝╚══════╝ ╚═════╝    ╚═╝    ╚═════╝ ╚═╝  ╚═╝
+2025-09-09 12:58:30.629 [main] INFO  ConnectorConfigPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:58:30.629 [main] INFO  ConnectorConfigPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 12:58:30.645 [main] INFO  ConnectorConfigPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:58:30.713 [main] INFO  ConnectorConfigPage - ✅ Success Icon Clicked.
+2025-09-09 12:58:32.547 [main] INFO  ConnectorConfigPage - ⏳ Waiting for Connector Content table to load...
+2025-09-09 12:58:34.051 [main] INFO  ConnectorConfigPage - 👉 Setting page records to 100...
+2025-09-09 12:58:34.109 [main] INFO  ConnectorConfigPage - ⏳ Waiting for all checkboxes to be available after page reload...
+2025-09-09 12:58:34.133 [main] INFO  ConnectorConfigPage - 👉 Selecting the 'select all' checkbox for Connector files.
+2025-09-09 12:58:34.178 [main] INFO  ConnectorConfigPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 12:58:34.245 [main] INFO  ConnectorConfigPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 12:58:35.393 [main] INFO  ConnectorConfigPage - ✅ Download request success message appeared: Download request accepted. Processing started.
+2025-09-09 12:58:35.393 [main] INFO  ConnectorConfigPage - ⏳ Waiting for request success message to disappear...
+2025-09-09 12:58:40.062 [main] INFO  ConnectorConfigPage - ✅ Download request success message disappeared.
+2025-09-09 12:58:40.073 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 12:58:40.550 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 12:58:40.550 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 12:58:40.550 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 12:58:41.783 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_Connector_Files.zip'
+2025-09-09 12:58:41.783 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_Connector_Files.zip'
+2025-09-09 12:58:41.851 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_Connector_Files.zip'
+2025-09-09 12:58:41.936 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_Connector_Files.zip'.
+2025-09-09 12:58:42.900 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 12:58:42.998 [main] INFO  ConnectorConfigPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:58:42.998 [main] INFO  ConnectorConfigPage - ⏳ Waiting for Connector Success Icon to be clickable...
+2025-09-09 12:58:44.141 [main] INFO  ConnectorConfigPage - 👉 Clicking Success Icon for Connector 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:58:44.228 [main] INFO  ConnectorConfigPage - ✅ Connector Success Icon Clicked.
+2025-09-09 12:58:46.064 [main] INFO  ConnectorConfigPage - ⏳ Waiting for Connector Content table to load...
+2025-09-09 12:58:46.075 [main] INFO  ConnectorConfigPage - ✅ Connector Content table is present.
+2025-09-09 12:58:46.230 [main] INFO  ConnectorConfigPage - 👉 Selecting Connector file checkbox...
+2025-09-09 12:58:46.316 [main] INFO  ConnectorConfigPage - ✅ Connector file checkbox selected.
+2025-09-09 12:58:47.898 [main] INFO  ConnectorConfigPage - 👉 Expected Total Queues & Topics :22
+2025-09-09 12:58:47.898 [main] INFO  ConnectorConfigPage - 👉 Actual Total Queues & Topics :22
+2025-09-09 12:58:47.898 [main] INFO  ConnectorConfigPage - ✅ Actual and Expected value equal
+2025-09-09 12:58:48.183 [main] INFO  ConnectorConfigPage - 👉 Clicking View button...
+2025-09-09 12:58:50.259 [main] INFO  ConnectorConfigPage - ❌ Missing file in actual result: .DS_Store
+2025-09-09 12:58:50.259 [main] INFO  ConnectorConfigPage - ***************************************************************
+2025-09-09 12:58:50.260 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'CFK Kafka Topics Resource'
+2025-09-09 12:58:50.260 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: CFK Kafka Topics Resource
+2025-09-09 12:58:50.283 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: CFK Kafka Topics Resource
+2025-09-09 12:58:50.358 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: CFK Kafka Topics Resource
+2025-09-09 12:58:51.863 [main] INFO  ConnectorConfigPage - 👉Clicked kafka CFK Kafka Topics Resource...
+2025-09-09 12:58:51.864 [main] INFO  ConnectorConfigPage - ✅ Matched: cfk.yaml
+2025-09-09 12:58:51.864 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:58:51.866 [main] INFO  ConnectorConfigPage - 👉 Viewing Kafka Content: 'Shell Script'
+2025-09-09 12:58:51.867 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Shell Script
+2025-09-09 12:58:51.890 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Shell Script
+2025-09-09 12:58:51.937 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Shell Script
+2025-09-09 12:58:53.440 [main] INFO  ConnectorConfigPage - 👉 Shell Script  topic create count...
+2025-09-09 12:58:53.457 [main] INFO  ConnectorConfigPage - 👉 Connector Shell script topic create count :14
+2025-09-09 12:58:53.457 [main] INFO  ConnectorConfigPage - ✅ Matched: topic_creation_script.sh
+2025-09-09 12:58:53.457 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:58:53.459 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:58:53.459 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:58:53.479 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:58:53.550 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:58:53.551 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: RESTDispatcher_HTTP Receiver_HttpSource
+2025-09-09 12:58:53.591 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: RESTDispatcher_HTTP Receiver_HttpSource
+2025-09-09 12:58:55.095 [main] INFO  ConnectorConfigPage - ✅ Matched: RESTDispatcher_HTTP Receiver_HttpSource.json
+2025-09-09 12:58:55.096 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:58:55.099 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:58:55.099 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:58:55.118 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:58:55.157 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:58:55.157 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: CreateBuyRecord_InsertBuyRecord_JdbcSink
+2025-09-09 12:58:55.167 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: CreateBuyRecord_InsertBuyRecord_JdbcSink
+2025-09-09 12:58:56.668 [main] INFO  ConnectorConfigPage - ✅ Matched: CreateBuyRecord_InsertBuyRecord_JdbcSink.json
+2025-09-09 12:58:56.668 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:58:56.670 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:58:56.670 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:58:56.689 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:58:56.727 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:58:56.728 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSource
+2025-09-09 12:58:56.737 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSource
+2025-09-09 12:58:58.239 [main] INFO  ConnectorConfigPage - ✅ Matched: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSource.json
+2025-09-09 12:58:58.239 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:58:58.242 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:58:58.243 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:58:58.261 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:58:58.300 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:58:58.301 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSink
+2025-09-09 12:58:58.310 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSink
+2025-09-09 12:58:59.815 [main] INFO  ConnectorConfigPage - ✅ Matched: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSink.json
+2025-09-09 12:58:59.815 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:58:59.818 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:58:59.818 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:58:59.838 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:58:59.881 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:58:59.881 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: GetVendorPaytypeXREF_GetVendorPaytypeXREF_JdbcSource
+2025-09-09 12:58:59.893 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: GetVendorPaytypeXREF_GetVendorPaytypeXREF_JdbcSource
+2025-09-09 12:59:01.396 [main] INFO  ConnectorConfigPage - ✅ Matched: GetVendorPaytypeXREF_GetVendorPaytypeXREF_JdbcSource.json
+2025-09-09 12:59:01.396 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:01.399 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:01.399 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:01.419 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:01.463 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:01.463 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: FraudFTPWorkingFiles_Group_SFTPSource
+2025-09-09 12:59:01.473 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: FraudFTPWorkingFiles_Group_SFTPSource
+2025-09-09 12:59:02.978 [main] INFO  ConnectorConfigPage - ✅ Matched: FraudFTPWorkingFiles_Group_SFTPSource.json
+2025-09-09 12:59:02.978 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:02.981 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:02.981 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:03.001 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:03.041 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:03.041 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: WSDLDownloader_HTTP Receiver_HttpSource
+2025-09-09 12:59:03.051 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: WSDLDownloader_HTTP Receiver_HttpSource
+2025-09-09 12:59:04.551 [main] INFO  ConnectorConfigPage - ✅ Matched: WSDLDownloader_HTTP Receiver_HttpSource.json
+2025-09-09 12:59:04.551 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:04.554 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:04.554 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:04.574 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:04.614 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:04.614 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: FraudFTPWorkingFiles_Group_SFTPSink
+2025-09-09 12:59:04.624 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: FraudFTPWorkingFiles_Group_SFTPSink
+2025-09-09 12:59:06.128 [main] INFO  ConnectorConfigPage - ✅ Matched: FraudFTPWorkingFiles_Group_SFTPSink.json
+2025-09-09 12:59:06.128 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:06.131 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:06.131 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:06.150 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:06.190 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:06.190 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: CreateProductRecord_InsertProduct_JdbcSink
+2025-09-09 12:59:06.200 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: CreateProductRecord_InsertProduct_JdbcSink
+2025-09-09 12:59:07.701 [main] INFO  ConnectorConfigPage - ✅ Matched: CreateProductRecord_InsertProduct_JdbcSink.json
+2025-09-09 12:59:07.701 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:07.704 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:07.704 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:07.722 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:07.767 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:07.767 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSource
+2025-09-09 12:59:07.777 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSource
+2025-09-09 12:59:09.282 [main] INFO  ConnectorConfigPage - ✅ Matched: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSource.json
+2025-09-09 12:59:09.282 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:09.284 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:09.284 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:09.304 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:09.344 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:09.344 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSink
+2025-09-09 12:59:09.363 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSink
+2025-09-09 12:59:10.868 [main] INFO  ConnectorConfigPage - ✅ Matched: PaymentTechReplaceCreditCardSrcASF_FTP Get_SFTPSink.json
+2025-09-09 12:59:10.868 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:10.869 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:10.870 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:10.889 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:10.927 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:10.927 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PsyIndustries_JmsUpdater_JDBC Query_JdbcSink
+2025-09-09 12:59:10.937 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PsyIndustries_JmsUpdater_JDBC Query_JdbcSink
+2025-09-09 12:59:12.442 [main] INFO  ConnectorConfigPage - ✅ Matched: PsyIndustries_JmsUpdater_JDBC Query_JdbcSink.json
+2025-09-09 12:59:12.442 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:12.444 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:12.444 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:12.464 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:12.508 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:12.508 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PublishToMQ_WebSphere MQ Put_IBMMQSink
+2025-09-09 12:59:12.517 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PublishToMQ_WebSphere MQ Put_IBMMQSink
+2025-09-09 12:59:14.021 [main] INFO  ConnectorConfigPage - ✅ Matched: PublishToMQ_WebSphere MQ Put_IBMMQSink.json
+2025-09-09 12:59:14.021 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:14.023 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:14.023 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:14.042 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:14.084 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:14.084 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: WSDLDownloader_Send HTTP Response_HttpSink
+2025-09-09 12:59:14.095 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: WSDLDownloader_Send HTTP Response_HttpSink
+2025-09-09 12:59:15.601 [main] INFO  ConnectorConfigPage - ✅ Matched: WSDLDownloader_Send HTTP Response_HttpSink.json
+2025-09-09 12:59:15.601 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:15.602 [main] INFO  ConnectorConfigPage - 👉 Viewing Connector Content: 'Confluent Connectors'
+2025-09-09 12:59:15.602 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Confluent Connectors
+2025-09-09 12:59:15.619 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Confluent Connectors
+2025-09-09 12:59:15.659 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Confluent Connectors
+2025-09-09 12:59:15.659 [main] INFO  ConnectorConfigPage - 🔍 Looking for connector with name: PublishToMQ_WebSphere MQ Put_IBMMQSource
+2025-09-09 12:59:15.668 [main] INFO  ConnectorConfigPage - ✅ Confluent Connector contains file in UI: PublishToMQ_WebSphere MQ Put_IBMMQSource
+2025-09-09 12:59:17.171 [main] INFO  ConnectorConfigPage - ✅ Matched: PublishToMQ_WebSphere MQ Put_IBMMQSource.json
+2025-09-09 12:59:17.171 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:17.173 [main] INFO  ConnectorConfigPage - 👉 Verifying Connection Configuration count...
+2025-09-09 12:59:17.173 [main] INFO  ConnectorConfigPage - Action: Verifying visibility of Kafka button: Connection Configurations
+2025-09-09 12:59:17.196 [main] INFO  ConnectorConfigPage - Action: Clicking the Kafka button: Connection Configurations
+2025-09-09 12:59:17.272 [main] INFO  ConnectorConfigPage - ✅ Successfully clicked the Kafka button: Connection Configurations
+2025-09-09 12:59:17.314 [main] INFO  ConnectorConfigPage - 👉 Connection Configuration count :20
+2025-09-09 12:59:17.314 [main] INFO  ConnectorConfigPage - ✅ Actual and Expected Kafka topic resource count are equal
+2025-09-09 12:59:17.851 [main] INFO  ConnectorConfigPage - ✅ Matched: Connections_Configurations.yaml
+2025-09-09 12:59:17.851 [main] INFO  ConnectorConfigPage - **********************************************✅ Matched ✅********************************************************
+2025-09-09 12:59:17.851 [main] INFO  ConnectorConfigPage - 👉 Closing Connector Content window
+2025-09-09 12:59:19.817 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 12:59:31.714 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 12:59:31.719 [main] INFO  MapperPage - ███╗   ███╗  █████╗  ██████╗  ██████╗  ███████╗ ██████╗ 
+2025-09-09 12:59:31.719 [main] INFO  MapperPage - ████╗ ████║ ██╔══██╗ ██╔══██╗ ██╔══██╗ ██╔════╝ ██╔══██╗
+2025-09-09 12:59:31.720 [main] INFO  MapperPage - ██╔████╔██║ ███████║ ██████╔╝ ██████╔╝ █████╗   ██████╔╝
+2025-09-09 12:59:31.720 [main] INFO  MapperPage - ██║╚██╔╝██║ ██╔══██║ ██╔══╝   ██╔══╝   ██╔══╝   ██╔══██╗
+2025-09-09 12:59:31.720 [main] INFO  MapperPage - ██║ ╚═╝ ██║ ██║  ██║ ██║      ██║      ███████╗ ██║  ██╗
+2025-09-09 12:59:31.720 [main] INFO  MapperPage - ╚═╝     ╚═╝ ╚═╝  ╚═╝ ╚═╝      ╚═╝      ╚══════╝ ╚═╝  ╚═╝
+2025-09-09 12:59:31.720 [main] INFO  MapperPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:59:31.720 [main] INFO  MapperPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 12:59:31.740 [main] INFO  MapperPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:59:31.851 [main] INFO  MapperPage - ✅ Success Icon Clicked.
+2025-09-09 12:59:33.643 [main] INFO  MapperPage - ⏳ Waiting for Mapper Documents Content table to load...
+2025-09-09 12:59:35.150 [main] INFO  MapperPage - 👉 Setting page records to 100...
+2025-09-09 12:59:35.217 [main] INFO  MapperPage - ⏳ Waiting for all checkboxes to be available after page reload...
+2025-09-09 12:59:35.241 [main] INFO  MapperPage - 👉 Selecting the 'select all' checkbox for Mapper files.
+2025-09-09 12:59:35.282 [main] INFO  MapperPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 12:59:35.347 [main] INFO  MapperPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 12:59:36.540 [main] INFO  MapperPage - ✅ Download request success message appeared: Download request accepted. Processing started.
+2025-09-09 12:59:36.540 [main] INFO  MapperPage - ⏳ Waiting for request success message to disappear...
+2025-09-09 12:59:41.209 [main] INFO  MapperPage - ✅ Download request success message disappeared.
+2025-09-09 12:59:41.222 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 12:59:41.688 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 12:59:41.688 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 12:59:41.688 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 12:59:42.894 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_Mapper_Files.zip'
+2025-09-09 12:59:42.894 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_Mapper_Files.zip'
+2025-09-09 12:59:42.965 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_Mapper_Files.zip'
+2025-09-09 12:59:43.048 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_Mapper_Files.zip'.
+2025-09-09 12:59:44.141 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 12:59:44.259 [main] INFO  MapperPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 12:59:44.259 [main] INFO  MapperPage - ⏳ Waiting for Mapper Success Icon to be clickable...
+2025-09-09 12:59:45.438 [main] INFO  MapperPage - 👉 Clicking Success Icon for Mapper 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 12:59:45.529 [main] INFO  MapperPage - ✅ Mapper Success Icon Clicked.
+2025-09-09 12:59:47.352 [main] INFO  MapperPage - ⏳ Waiting for Mapper Content table to load...
+2025-09-09 12:59:47.368 [main] INFO  MapperPage - ✅ Mapper Content table is present.
+2025-09-09 12:59:47.386 [main] INFO  MapperPage - 👉 Checkbox is not selected before so selecting...
+2025-09-09 12:59:47.430 [main] INFO  MapperPage - 👉 Clicking View button...
+2025-09-09 12:59:49.513 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Processes'
+2025-09-09 12:59:49.513 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Processes
+2025-09-09 12:59:49.539 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Processes
+2025-09-09 12:59:49.588 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Processes
+2025-09-09 12:59:51.090 [main] INFO  MapperPage - 👉Clicked Processes...
+2025-09-09 12:59:51.090 [main] INFO  MapperPage - Matched: Processes.csv
+2025-09-09 12:59:51.090 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 12:59:51.114 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Field Mappings'
+2025-09-09 12:59:51.114 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Field Mappings
+2025-09-09 12:59:51.140 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Field Mappings
+2025-09-09 12:59:51.182 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Field Mappings
+2025-09-09 12:59:52.684 [main] INFO  MapperPage - 👉Clicked Field Mappings...
+2025-09-09 12:59:52.685 [main] INFO  MapperPage - Matched: Field Mappings.csv
+2025-09-09 12:59:52.685 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 12:59:52.685 [main] INFO  MapperPage - ⏭️ Skipping non-CSV file: .DS_Store
+2025-09-09 12:59:52.693 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Transitions'
+2025-09-09 12:59:52.693 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Transition
+2025-09-09 13:00:02.705 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Transitions
+2025-09-09 13:00:02.731 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Transitions
+2025-09-09 13:00:02.773 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Transitions
+2025-09-09 13:00:04.274 [main] INFO  MapperPage - 👉Clicked Transitions...
+2025-09-09 13:00:04.275 [main] INFO  MapperPage - Matched: Transitions.csv
+2025-09-09 13:00:04.275 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 13:00:05.796 [main] INFO  MapperPage - Matched: Activities.csv
+2025-09-09 13:00:05.797 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 13:00:05.799 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Use Cases'
+2025-09-09 13:00:05.799 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Use Cases
+2025-09-09 13:00:05.826 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Use Cases
+2025-09-09 13:00:05.875 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Use Cases
+2025-09-09 13:00:07.375 [main] INFO  MapperPage - 👉Clicked Use Cases...
+2025-09-09 13:00:07.376 [main] INFO  MapperPage - Matched: Use Cases.csv
+2025-09-09 13:00:07.376 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 13:00:07.384 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Mapping References'
+2025-09-09 13:00:07.385 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Mapping References
+2025-09-09 13:00:07.412 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Mapping References
+2025-09-09 13:00:07.456 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Mapping References
+2025-09-09 13:00:08.961 [main] INFO  MapperPage - 👉Clicked Mapping References...
+2025-09-09 13:00:08.962 [main] INFO  MapperPage - Matched: Mapping References.csv
+2025-09-09 13:00:08.962 [main] INFO  MapperPage - ******************************************************************************************************
+2025-09-09 13:00:08.962 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Use Cases'
+2025-09-09 13:00:08.962 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Use Cases
+2025-09-09 13:00:08.987 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Use Cases
+2025-09-09 13:00:09.031 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Use Cases
+2025-09-09 13:00:10.533 [main] INFO  MapperPage - 👉Clicked Use Cases...
+2025-09-09 13:00:10.540 [main] INFO  MapperPage - Attempting to set page size to 100...
+2025-09-09 13:00:12.592 [main] INFO  MapperPage - ✅ Successfully set page size to 100.
+2025-09-09 13:00:12.592 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Use Cases'
+2025-09-09 13:00:12.592 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Use Cases
+2025-09-09 13:00:12.657 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Use Cases
+2025-09-09 13:00:12.694 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Use Cases
+2025-09-09 13:00:14.196 [main] INFO  MapperPage - 👉Clicked Use Cases...
+2025-09-09 13:00:14.198 [main] INFO  MapperPage - Found 26 Use case Marmaid Diagrams to process.
+2025-09-09 13:00:14.199 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreatePremiumProductCustomizationUpgradeRequestsKafka
+2025-09-09 13:00:14.325 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumProductCustomizationUpgradeRequestsKafka'.
+2025-09-09 13:00:15.581 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:16.592 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumProductCustomizationUpgradeRequestsKafka.svg (5555 bytes)
+2025-09-09 13:00:16.592 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumProductCustomizationUpgradeRequestsKafka.svg] with downloaded file [CreatePremiumProductCustomizationUpgradeRequestsKafka.svg].
+2025-09-09 13:00:16.594 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:16.658 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:17.662 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreateProductRecord
+2025-09-09 13:00:17.717 [main] INFO  MapperPage -  -> Clicked link for 'CreateProductRecord'.
+2025-09-09 13:00:18.781 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:19.789 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreateProductRecord.svg (8002 bytes)
+2025-09-09 13:00:19.790 [main] INFO  MapperPage -  -> Comparing expected file [CreateProductRecord.svg] with downloaded file [CreateProductRecord.svg].
+2025-09-09 13:00:19.791 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:19.857 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:20.859 [main] INFO  MapperPage - Processing Use case marmaid diagram:: addMultipleSOCtoCustomerStub
+2025-09-09 13:00:20.928 [main] INFO  MapperPage -  -> Clicked link for 'addMultipleSOCtoCustomerStub'.
+2025-09-09 13:00:21.999 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:23.006 [main] INFO  MapperPage -  -> ✅ Downloaded file found: addMultipleSOCtoCustomerStub.svg (5554 bytes)
+2025-09-09 13:00:23.007 [main] INFO  MapperPage -  -> Comparing expected file [addMultipleSOCtoCustomerStub.svg] with downloaded file [addMultipleSOCtoCustomerStub.svg].
+2025-09-09 13:00:23.009 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:23.074 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:24.076 [main] INFO  MapperPage - Processing Use case marmaid diagram:: RESTDispatcher
+2025-09-09 13:00:24.190 [main] INFO  MapperPage -  -> Clicked link for 'RESTDispatcher'.
+2025-09-09 13:00:25.264 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:26.267 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RESTDispatcher.svg (5500 bytes)
+2025-09-09 13:00:26.267 [main] INFO  MapperPage -  -> Comparing expected file [RESTDispatcher.svg] with downloaded file [RESTDispatcher.svg].
+2025-09-09 13:00:26.268 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:26.328 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:27.329 [main] INFO  MapperPage - Processing Use case marmaid diagram:: Generic Secure HTTP and SOAP Adapter
+2025-09-09 13:00:27.459 [main] INFO  MapperPage -  -> Clicked link for 'Generic Secure HTTP and SOAP Adapter'.
+2025-09-09 13:00:28.537 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:29.544 [main] INFO  MapperPage -  -> ✅ Downloaded file found: Generic Secure HTTP and SOAP Adapter.svg (5711 bytes)
+2025-09-09 13:00:29.544 [main] INFO  MapperPage -  -> Comparing expected file [Generic Secure HTTP and SOAP Adapter.svg] with downloaded file [Generic Secure HTTP and SOAP Adapter.svg].
+2025-09-09 13:00:29.546 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:29.603 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:30.605 [main] INFO  MapperPage - Processing Use case marmaid diagram:: AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq
+2025-09-09 13:00:30.672 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq'.
+2025-09-09 13:00:31.748 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:32.755 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg (5607 bytes)
+2025-09-09 13:00:32.755 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg] with downloaded file [AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg].
+2025-09-09 13:00:32.756 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:32.820 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:33.821 [main] INFO  MapperPage - Processing Use case marmaid diagram:: WebSelfCareTopLevelErrors
+2025-09-09 13:00:33.977 [main] INFO  MapperPage -  -> Clicked link for 'WebSelfCareTopLevelErrors'.
+2025-09-09 13:00:35.060 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:36.068 [main] INFO  MapperPage -  -> ✅ Downloaded file found: WebSelfCareTopLevelErrors.svg (7071 bytes)
+2025-09-09 13:00:36.068 [main] INFO  MapperPage -  -> Comparing expected file [WebSelfCareTopLevelErrors.svg] with downloaded file [WebSelfCareTopLevelErrors.svg].
+2025-09-09 13:00:36.070 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:36.128 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:37.129 [main] INFO  MapperPage - Processing Use case marmaid diagram:: PaymentTechReplaceCreditCardSrcASF
+2025-09-09 13:00:37.261 [main] INFO  MapperPage -  -> Clicked link for 'PaymentTechReplaceCreditCardSrcASF'.
+2025-09-09 13:00:38.358 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:39.365 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PaymentTechReplaceCreditCardSrcASF.svg (7504 bytes)
+2025-09-09 13:00:39.365 [main] INFO  MapperPage -  -> Comparing expected file [PaymentTechReplaceCreditCardSrcASF.svg] with downloaded file [PaymentTechReplaceCreditCardSrcASF.svg].
+2025-09-09 13:00:39.367 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:39.424 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:40.426 [main] INFO  MapperPage - Processing Use case marmaid diagram:: AuthorizePremiumProductCustomizationUpgradeRequestsKafka
+2025-09-09 13:00:40.562 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumProductCustomizationUpgradeRequestsKafka'.
+2025-09-09 13:00:41.755 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:42.763 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg (5553 bytes)
+2025-09-09 13:00:42.763 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg] with downloaded file [AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg].
+2025-09-09 13:00:42.765 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:42.823 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:43.824 [main] INFO  MapperPage - Processing Use case marmaid diagram:: ActivateDeviceSoap
+2025-09-09 13:00:43.916 [main] INFO  MapperPage -  -> Clicked link for 'ActivateDeviceSoap'.
+2025-09-09 13:00:45.008 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:46.016 [main] INFO  MapperPage -  -> ✅ Downloaded file found: ActivateDeviceSoap.svg (5434 bytes)
+2025-09-09 13:00:46.016 [main] INFO  MapperPage -  -> Comparing expected file [ActivateDeviceSoap.svg] with downloaded file [ActivateDeviceSoap.svg].
+2025-09-09 13:00:46.017 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:46.077 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:47.080 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq
+2025-09-09 13:00:47.120 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq'.
+2025-09-09 13:00:48.309 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:49.315 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg (5593 bytes)
+2025-09-09 13:00:49.316 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg] with downloaded file [CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg].
+2025-09-09 13:00:49.317 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:49.384 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:50.389 [main] INFO  MapperPage - Processing Use case marmaid diagram:: ReceivePlanStatusChangeEventDecodePin
+2025-09-09 13:00:50.570 [main] INFO  MapperPage -  -> Clicked link for 'ReceivePlanStatusChangeEventDecodePin'.
+2025-09-09 13:00:51.711 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:52.719 [main] INFO  MapperPage -  -> ✅ Downloaded file found: ReceivePlanStatusChangeEventDecodePin.svg (14556 bytes)
+2025-09-09 13:00:52.719 [main] INFO  MapperPage -  -> Comparing expected file [ReceivePlanStatusChangeEventDecodePin.svg] with downloaded file [ReceivePlanStatusChangeEventDecodePin.svg].
+2025-09-09 13:00:52.721 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:52.780 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:53.784 [main] INFO  MapperPage - Processing Use case marmaid diagram:: FraudFTPWorkingFiles
+2025-09-09 13:00:53.863 [main] INFO  MapperPage -  -> Clicked link for 'FraudFTPWorkingFiles'.
+2025-09-09 13:00:54.941 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:55.945 [main] INFO  MapperPage -  -> ✅ Downloaded file found: FraudFTPWorkingFiles.svg (9055 bytes)
+2025-09-09 13:00:55.945 [main] INFO  MapperPage -  -> Comparing expected file [FraudFTPWorkingFiles.svg] with downloaded file [FraudFTPWorkingFiles.svg].
+2025-09-09 13:00:55.948 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:56.011 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:00:57.012 [main] INFO  MapperPage - Processing Use case marmaid diagram:: PerformDecodePinTest
+2025-09-09 13:00:57.198 [main] INFO  MapperPage -  -> Clicked link for 'PerformDecodePinTest'.
+2025-09-09 13:00:58.441 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:00:59.449 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PerformDecodePinTest.svg (6478 bytes)
+2025-09-09 13:00:59.449 [main] INFO  MapperPage -  -> Comparing expected file [PerformDecodePinTest.svg] with downloaded file [PerformDecodePinTest.svg].
+2025-09-09 13:00:59.451 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:00:59.509 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:00.514 [main] INFO  MapperPage - Processing Use case marmaid diagram:: PsyIndustries_JmsUpdater
+2025-09-09 13:01:00.612 [main] INFO  MapperPage -  -> Clicked link for 'PsyIndustries_JmsUpdater'.
+2025-09-09 13:01:01.814 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:02.820 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PsyIndustries_JmsUpdater.svg (5531 bytes)
+2025-09-09 13:01:02.821 [main] INFO  MapperPage -  -> Comparing expected file [PsyIndustries_JmsUpdater.svg] with downloaded file [PsyIndustries_JmsUpdater.svg].
+2025-09-09 13:01:02.822 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:02.879 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:03.880 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ
+2025-09-09 13:01:04.044 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ'.
+2025-09-09 13:01:05.119 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:06.126 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg (5528 bytes)
+2025-09-09 13:01:06.127 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg] with downloaded file [CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg].
+2025-09-09 13:01:06.129 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:06.188 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:07.189 [main] INFO  MapperPage - Processing Use case marmaid diagram:: SFTPPut
+2025-09-09 13:01:07.298 [main] INFO  MapperPage -  -> Clicked link for 'SFTPPut'.
+2025-09-09 13:01:08.371 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:09.378 [main] INFO  MapperPage -  -> ✅ Downloaded file found: SFTPPut.svg (5362 bytes)
+2025-09-09 13:01:09.378 [main] INFO  MapperPage -  -> Comparing expected file [SFTPPut.svg] with downloaded file [SFTPPut.svg].
+2025-09-09 13:01:09.379 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:09.436 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:10.438 [main] INFO  MapperPage - Processing Use case marmaid diagram:: RetrieveNAPData
+2025-09-09 13:01:10.509 [main] INFO  MapperPage -  -> Clicked link for 'RetrieveNAPData'.
+2025-09-09 13:01:11.574 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:12.582 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RetrieveNAPData.svg (5656 bytes)
+2025-09-09 13:01:12.582 [main] INFO  MapperPage -  -> Comparing expected file [RetrieveNAPData.svg] with downloaded file [RetrieveNAPData.svg].
+2025-09-09 13:01:12.584 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:12.649 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:13.651 [main] INFO  MapperPage - Processing Use case marmaid diagram:: WSDLDownloader
+2025-09-09 13:01:13.760 [main] INFO  MapperPage -  -> Clicked link for 'WSDLDownloader'.
+2025-09-09 13:01:14.958 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:15.966 [main] INFO  MapperPage -  -> ✅ Downloaded file found: WSDLDownloader.svg (5888 bytes)
+2025-09-09 13:01:15.966 [main] INFO  MapperPage -  -> Comparing expected file [WSDLDownloader.svg] with downloaded file [WSDLDownloader.svg].
+2025-09-09 13:01:15.968 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:16.028 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:17.030 [main] INFO  MapperPage - Processing Use case marmaid diagram:: AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ
+2025-09-09 13:01:17.115 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ'.
+2025-09-09 13:01:18.203 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:19.211 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg (5590 bytes)
+2025-09-09 13:01:19.211 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg] with downloaded file [AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg].
+2025-09-09 13:01:19.212 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:19.273 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:20.275 [main] INFO  MapperPage - Processing Use case marmaid diagram:: PublishToMQ
+2025-09-09 13:01:20.311 [main] INFO  MapperPage -  -> Clicked link for 'PublishToMQ'.
+2025-09-09 13:01:21.384 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:22.391 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PublishToMQ.svg (7705 bytes)
+2025-09-09 13:01:22.391 [main] INFO  MapperPage -  -> Comparing expected file [PublishToMQ.svg] with downloaded file [PublishToMQ.svg].
+2025-09-09 13:01:22.393 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:22.470 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:23.471 [main] INFO  MapperPage - Processing Use case marmaid diagram:: RenewPassStatusOrch
+2025-09-09 13:01:23.637 [main] INFO  MapperPage -  -> Clicked link for 'RenewPassStatusOrch'.
+2025-09-09 13:01:24.788 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:25.791 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RenewPassStatusOrch.svg (12137 bytes)
+2025-09-09 13:01:25.791 [main] INFO  MapperPage -  -> Comparing expected file [RenewPassStatusOrch.svg] with downloaded file [RenewPassStatusOrch.svg].
+2025-09-09 13:01:25.792 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:25.851 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:26.856 [main] INFO  MapperPage - Processing Use case marmaid diagram:: SFTPGet
+2025-09-09 13:01:26.910 [main] INFO  MapperPage -  -> Clicked link for 'SFTPGet'.
+2025-09-09 13:01:28.130 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:29.138 [main] INFO  MapperPage -  -> ✅ Downloaded file found: SFTPGet.svg (5362 bytes)
+2025-09-09 13:01:29.138 [main] INFO  MapperPage -  -> Comparing expected file [SFTPGet.svg] with downloaded file [SFTPGet.svg].
+2025-09-09 13:01:29.140 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:29.202 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:30.207 [main] INFO  MapperPage - Processing Use case marmaid diagram:: GetVendorPaytypeXREF
+2025-09-09 13:01:30.304 [main] INFO  MapperPage -  -> Clicked link for 'GetVendorPaytypeXREF'.
+2025-09-09 13:01:31.421 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:32.428 [main] INFO  MapperPage -  -> ✅ Downloaded file found: GetVendorPaytypeXREF.svg (8015 bytes)
+2025-09-09 13:01:32.428 [main] INFO  MapperPage -  -> Comparing expected file [GetVendorPaytypeXREF.svg] with downloaded file [GetVendorPaytypeXREF.svg].
+2025-09-09 13:01:32.430 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:32.487 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:33.491 [main] INFO  MapperPage - Processing Use case marmaid diagram:: CreateBuyRecord
+2025-09-09 13:01:33.655 [main] INFO  MapperPage -  -> Clicked link for 'CreateBuyRecord'.
+2025-09-09 13:01:34.913 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:35.920 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreateBuyRecord.svg (5705 bytes)
+2025-09-09 13:01:35.920 [main] INFO  MapperPage -  -> Comparing expected file [CreateBuyRecord.svg] with downloaded file [CreateBuyRecord.svg].
+2025-09-09 13:01:35.921 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:35.978 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:36.980 [main] INFO  MapperPage - Processing Use case marmaid diagram:: InsertMemoImpl
+2025-09-09 13:01:37.122 [main] INFO  MapperPage -  -> Clicked link for 'InsertMemoImpl'.
+2025-09-09 13:01:38.279 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:39.286 [main] INFO  MapperPage -  -> ✅ Downloaded file found: InsertMemoImpl.svg (7407 bytes)
+2025-09-09 13:01:39.286 [main] INFO  MapperPage -  -> Comparing expected file [InsertMemoImpl.svg] with downloaded file [InsertMemoImpl.svg].
+2025-09-09 13:01:39.287 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:39.346 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:40.352 [main] INFO  MapperPage - 👉 Viewing Mapper Content: 'Processes'
+2025-09-09 13:01:40.352 [main] INFO  MapperPage - 🔍 Looking for Mapper button: Processes
+2025-09-09 13:01:40.383 [main] INFO  MapperPage - 👉 Clicking on Mapper button: Processes
+2025-09-09 13:01:40.452 [main] INFO  MapperPage - ✅ Successfully clicked the Mapper button: Processes
+2025-09-09 13:01:41.954 [main] INFO  MapperPage - 👉Clicked Processes...
+2025-09-09 13:01:41.954 [main] INFO  MapperPage - Attempting to set page size to 100...
+2025-09-09 13:01:44.028 [main] INFO  MapperPage - ✅ Successfully set page size to 100.
+2025-09-09 13:01:44.030 [main] INFO  MapperPage - Found 26 process marmaid diagrams to process.
+2025-09-09 13:01:44.030 [main] INFO  MapperPage - Processing process marmaid diagram: CreatePremiumProductCustomizationUpgradeRequestsKafka
+2025-09-09 13:01:44.106 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumProductCustomizationUpgradeRequestsKafka'.
+2025-09-09 13:01:45.450 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:46.458 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumProductCustomizationUpgradeRequestsKafka.svg (8623 bytes)
+2025-09-09 13:01:46.458 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumProductCustomizationUpgradeRequestsKafka.svg] with downloaded file [CreatePremiumProductCustomizationUpgradeRequestsKafka.svg].
+2025-09-09 13:01:46.460 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:46.522 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:47.527 [main] INFO  MapperPage - Processing process marmaid diagram: CreateProductRecord
+2025-09-09 13:01:47.689 [main] INFO  MapperPage -  -> Clicked link for 'CreateProductRecord'.
+2025-09-09 13:01:48.928 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:49.935 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreateProductRecord.svg (24051 bytes)
+2025-09-09 13:01:49.936 [main] INFO  MapperPage -  -> Comparing expected file [CreateProductRecord.svg] with downloaded file [CreateProductRecord.svg].
+2025-09-09 13:01:49.939 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:50.001 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:51.002 [main] INFO  MapperPage - Processing process marmaid diagram: addMultipleSOCtoCustomerStub
+2025-09-09 13:01:51.148 [main] INFO  MapperPage -  -> Clicked link for 'addMultipleSOCtoCustomerStub'.
+2025-09-09 13:01:52.318 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:53.326 [main] INFO  MapperPage -  -> ✅ Downloaded file found: addMultipleSOCtoCustomerStub.svg (8149 bytes)
+2025-09-09 13:01:53.326 [main] INFO  MapperPage -  -> Comparing expected file [addMultipleSOCtoCustomerStub.svg] with downloaded file [addMultipleSOCtoCustomerStub.svg].
+2025-09-09 13:01:53.328 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:53.387 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:54.388 [main] INFO  MapperPage - Processing process marmaid diagram: RESTDispatcher
+2025-09-09 13:01:54.468 [main] INFO  MapperPage -  -> Clicked link for 'RESTDispatcher'.
+2025-09-09 13:01:55.594 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:56.601 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RESTDispatcher.svg (8211 bytes)
+2025-09-09 13:01:56.601 [main] INFO  MapperPage -  -> Comparing expected file [RESTDispatcher.svg] with downloaded file [RESTDispatcher.svg].
+2025-09-09 13:01:56.602 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:01:56.666 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:01:57.671 [main] INFO  MapperPage - Processing process marmaid diagram: Generic Secure HTTP and SOAP Adapter
+2025-09-09 13:01:57.790 [main] INFO  MapperPage -  -> Clicked link for 'Generic Secure HTTP and SOAP Adapter'.
+2025-09-09 13:01:58.930 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:01:59.938 [main] INFO  MapperPage -  -> ✅ Downloaded file found: Generic Secure HTTP and SOAP Adapter.svg (28522 bytes)
+2025-09-09 13:01:59.938 [main] INFO  MapperPage -  -> Comparing expected file [Generic Secure HTTP and SOAP Adapter.svg] with downloaded file [Generic Secure HTTP and SOAP Adapter.svg].
+2025-09-09 13:01:59.941 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:00.003 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:01.008 [main] INFO  MapperPage - Processing process marmaid diagram: AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq
+2025-09-09 13:02:01.152 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq'.
+2025-09-09 13:02:02.247 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:03.252 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg (8576 bytes)
+2025-09-09 13:02:03.252 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg] with downloaded file [AuthorizePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg].
+2025-09-09 13:02:03.254 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:03.313 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:04.318 [main] INFO  MapperPage - Processing process marmaid diagram: WebSelfCareTopLevelErrors
+2025-09-09 13:02:04.459 [main] INFO  MapperPage -  -> Clicked link for 'WebSelfCareTopLevelErrors'.
+2025-09-09 13:02:05.627 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:06.635 [main] INFO  MapperPage -  -> ✅ Downloaded file found: WebSelfCareTopLevelErrors.svg (10433 bytes)
+2025-09-09 13:02:06.635 [main] INFO  MapperPage -  -> Comparing expected file [WebSelfCareTopLevelErrors.svg] with downloaded file [WebSelfCareTopLevelErrors.svg].
+2025-09-09 13:02:06.637 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:06.697 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:07.700 [main] INFO  MapperPage - Processing process marmaid diagram: PaymentTechReplaceCreditCardSrcASF
+2025-09-09 13:02:07.811 [main] INFO  MapperPage -  -> Clicked link for 'PaymentTechReplaceCreditCardSrcASF'.
+2025-09-09 13:02:09.003 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:10.007 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PaymentTechReplaceCreditCardSrcASF.svg (25624 bytes)
+2025-09-09 13:02:10.007 [main] INFO  MapperPage -  -> Comparing expected file [PaymentTechReplaceCreditCardSrcASF.svg] with downloaded file [PaymentTechReplaceCreditCardSrcASF.svg].
+2025-09-09 13:02:10.010 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:10.070 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:11.074 [main] INFO  MapperPage - Processing process marmaid diagram: AuthorizePremiumProductCustomizationUpgradeRequestsKafka
+2025-09-09 13:02:11.231 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumProductCustomizationUpgradeRequestsKafka'.
+2025-09-09 13:02:12.381 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:13.386 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg (8153 bytes)
+2025-09-09 13:02:13.386 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg] with downloaded file [AuthorizePremiumProductCustomizationUpgradeRequestsKafka.svg].
+2025-09-09 13:02:13.388 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:13.445 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:14.448 [main] INFO  MapperPage - Processing process marmaid diagram: ActivateDeviceSoap
+2025-09-09 13:02:14.619 [main] INFO  MapperPage -  -> Clicked link for 'ActivateDeviceSoap'.
+2025-09-09 13:02:15.800 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:16.805 [main] INFO  MapperPage -  -> ✅ Downloaded file found: ActivateDeviceSoap.svg (12691 bytes)
+2025-09-09 13:02:16.805 [main] INFO  MapperPage -  -> Comparing expected file [ActivateDeviceSoap.svg] with downloaded file [ActivateDeviceSoap.svg].
+2025-09-09 13:02:16.807 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:16.865 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:17.867 [main] INFO  MapperPage - Processing process marmaid diagram: CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq
+2025-09-09 13:02:17.952 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq'.
+2025-09-09 13:02:19.032 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:20.040 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg (8543 bytes)
+2025-09-09 13:02:20.040 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg] with downloaded file [CreatePremiumTechnicalCustomizationUpgradeRequestsActivemq.svg].
+2025-09-09 13:02:20.041 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:20.103 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:21.108 [main] INFO  MapperPage - Processing process marmaid diagram: ReceivePlanStatusChangeEventDecodePin
+2025-09-09 13:02:21.225 [main] INFO  MapperPage -  -> Clicked link for 'ReceivePlanStatusChangeEventDecodePin'.
+2025-09-09 13:02:22.511 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:23.516 [main] INFO  MapperPage -  -> ✅ Downloaded file found: ReceivePlanStatusChangeEventDecodePin.svg (27590 bytes)
+2025-09-09 13:02:23.516 [main] INFO  MapperPage -  -> Comparing expected file [ReceivePlanStatusChangeEventDecodePin.svg] with downloaded file [ReceivePlanStatusChangeEventDecodePin.svg].
+2025-09-09 13:02:23.519 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:23.578 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:24.578 [main] INFO  MapperPage - Processing process marmaid diagram: FraudFTPWorkingFiles
+2025-09-09 13:02:24.652 [main] INFO  MapperPage -  -> Clicked link for 'FraudFTPWorkingFiles'.
+2025-09-09 13:02:25.775 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:26.783 [main] INFO  MapperPage -  -> ✅ Downloaded file found: FraudFTPWorkingFiles.svg (23863 bytes)
+2025-09-09 13:02:26.783 [main] INFO  MapperPage -  -> Comparing expected file [FraudFTPWorkingFiles.svg] with downloaded file [FraudFTPWorkingFiles.svg].
+2025-09-09 13:02:26.785 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:26.847 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:27.851 [main] INFO  MapperPage - Processing process marmaid diagram: PerformDecodePinTest
+2025-09-09 13:02:28.025 [main] INFO  MapperPage -  -> Clicked link for 'PerformDecodePinTest'.
+2025-09-09 13:02:29.126 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:30.131 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PerformDecodePinTest.svg (22573 bytes)
+2025-09-09 13:02:30.131 [main] INFO  MapperPage -  -> Comparing expected file [PerformDecodePinTest.svg] with downloaded file [PerformDecodePinTest.svg].
+2025-09-09 13:02:30.134 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:30.193 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:31.194 [main] INFO  MapperPage - Processing process marmaid diagram: PsyIndustries_JmsUpdater
+2025-09-09 13:02:31.281 [main] INFO  MapperPage -  -> Clicked link for 'PsyIndustries_JmsUpdater'.
+2025-09-09 13:02:32.443 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:33.448 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PsyIndustries_JmsUpdater.svg (8426 bytes)
+2025-09-09 13:02:33.449 [main] INFO  MapperPage -  -> Comparing expected file [PsyIndustries_JmsUpdater.svg] with downloaded file [PsyIndustries_JmsUpdater.svg].
+2025-09-09 13:02:33.450 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:33.507 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:34.510 [main] INFO  MapperPage - Processing process marmaid diagram: CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ
+2025-09-09 13:02:34.610 [main] INFO  MapperPage -  -> Clicked link for 'CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ'.
+2025-09-09 13:02:35.831 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:36.836 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg (8383 bytes)
+2025-09-09 13:02:36.836 [main] INFO  MapperPage -  -> Comparing expected file [CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg] with downloaded file [CreatePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg].
+2025-09-09 13:02:36.838 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:36.895 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:37.898 [main] INFO  MapperPage - Processing process marmaid diagram: SFTPPut
+2025-09-09 13:02:37.943 [main] INFO  MapperPage -  -> Clicked link for 'SFTPPut'.
+2025-09-09 13:02:39.042 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:40.049 [main] INFO  MapperPage -  -> ✅ Downloaded file found: SFTPPut.svg (9465 bytes)
+2025-09-09 13:02:40.050 [main] INFO  MapperPage -  -> Comparing expected file [SFTPPut.svg] with downloaded file [SFTPPut.svg].
+2025-09-09 13:02:40.051 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:40.113 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:41.115 [main] INFO  MapperPage - Processing process marmaid diagram: RetrieveNAPData
+2025-09-09 13:02:41.217 [main] INFO  MapperPage -  -> Clicked link for 'RetrieveNAPData'.
+2025-09-09 13:02:42.528 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:43.534 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RetrieveNAPData.svg (12475 bytes)
+2025-09-09 13:02:43.534 [main] INFO  MapperPage -  -> Comparing expected file [RetrieveNAPData.svg] with downloaded file [RetrieveNAPData.svg].
+2025-09-09 13:02:43.535 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:43.592 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:44.596 [main] INFO  MapperPage - Processing process marmaid diagram: WSDLDownloader
+2025-09-09 13:02:44.739 [main] INFO  MapperPage -  -> Clicked link for 'WSDLDownloader'.
+2025-09-09 13:02:45.872 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:46.879 [main] INFO  MapperPage -  -> ✅ Downloaded file found: WSDLDownloader.svg (13815 bytes)
+2025-09-09 13:02:46.880 [main] INFO  MapperPage -  -> Comparing expected file [WSDLDownloader.svg] with downloaded file [WSDLDownloader.svg].
+2025-09-09 13:02:46.881 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:46.941 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:47.945 [main] INFO  MapperPage - Processing process marmaid diagram: AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ
+2025-09-09 13:02:47.992 [main] INFO  MapperPage -  -> Clicked link for 'AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ'.
+2025-09-09 13:02:49.145 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:50.153 [main] INFO  MapperPage -  -> ✅ Downloaded file found: AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg (8542 bytes)
+2025-09-09 13:02:50.153 [main] INFO  MapperPage -  -> Comparing expected file [AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg] with downloaded file [AuthorizePremiumDesignCustomizationUpgradeRequestsRabbitMQ.svg].
+2025-09-09 13:02:50.155 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:50.229 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:51.235 [main] INFO  MapperPage - Processing process marmaid diagram: PublishToMQ
+2025-09-09 13:02:51.398 [main] INFO  MapperPage -  -> Clicked link for 'PublishToMQ'.
+2025-09-09 13:02:52.555 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:53.563 [main] INFO  MapperPage -  -> ✅ Downloaded file found: PublishToMQ.svg (17466 bytes)
+2025-09-09 13:02:53.563 [main] INFO  MapperPage -  -> Comparing expected file [PublishToMQ.svg] with downloaded file [PublishToMQ.svg].
+2025-09-09 13:02:53.565 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:53.625 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:54.630 [main] INFO  MapperPage - Processing process marmaid diagram: RenewPassStatusOrch
+2025-09-09 13:02:54.751 [main] INFO  MapperPage -  -> Clicked link for 'RenewPassStatusOrch'.
+2025-09-09 13:02:55.958 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:02:56.964 [main] INFO  MapperPage -  -> ✅ Downloaded file found: RenewPassStatusOrch.svg (17916 bytes)
+2025-09-09 13:02:56.964 [main] INFO  MapperPage -  -> Comparing expected file [RenewPassStatusOrch.svg] with downloaded file [RenewPassStatusOrch.svg].
+2025-09-09 13:02:56.966 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:02:57.024 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:02:58.025 [main] INFO  MapperPage - Processing process marmaid diagram: SFTPGet
+2025-09-09 13:02:58.080 [main] INFO  MapperPage -  -> Clicked link for 'SFTPGet'.
+2025-09-09 13:02:59.284 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:03:00.288 [main] INFO  MapperPage -  -> ✅ Downloaded file found: SFTPGet.svg (9465 bytes)
+2025-09-09 13:03:00.288 [main] INFO  MapperPage -  -> Comparing expected file [SFTPGet.svg] with downloaded file [SFTPGet.svg].
+2025-09-09 13:03:00.289 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:03:00.353 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:03:01.353 [main] INFO  MapperPage - Processing process marmaid diagram: GetVendorPaytypeXREF
+2025-09-09 13:03:01.435 [main] INFO  MapperPage -  -> Clicked link for 'GetVendorPaytypeXREF'.
+2025-09-09 13:03:02.818 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:03:03.826 [main] INFO  MapperPage -  -> ✅ Downloaded file found: GetVendorPaytypeXREF.svg (22858 bytes)
+2025-09-09 13:03:03.826 [main] INFO  MapperPage -  -> Comparing expected file [GetVendorPaytypeXREF.svg] with downloaded file [GetVendorPaytypeXREF.svg].
+2025-09-09 13:03:03.828 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:03:03.891 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:03:04.896 [main] INFO  MapperPage - Processing process marmaid diagram: CreateBuyRecord
+2025-09-09 13:03:05.010 [main] INFO  MapperPage -  -> Clicked link for 'CreateBuyRecord'.
+2025-09-09 13:03:06.237 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:03:07.242 [main] INFO  MapperPage -  -> ✅ Downloaded file found: CreateBuyRecord.svg (22007 bytes)
+2025-09-09 13:03:07.243 [main] INFO  MapperPage -  -> Comparing expected file [CreateBuyRecord.svg] with downloaded file [CreateBuyRecord.svg].
+2025-09-09 13:03:07.245 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:03:07.305 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:03:08.310 [main] INFO  MapperPage - Processing process marmaid diagram: InsertMemoImpl
+2025-09-09 13:03:08.371 [main] INFO  MapperPage -  -> Clicked link for 'InsertMemoImpl'.
+2025-09-09 13:03:09.672 [main] INFO  MapperPage -  -> Clicked download icon. Attempt 1.
+2025-09-09 13:03:10.680 [main] INFO  MapperPage -  -> ✅ Downloaded file found: InsertMemoImpl.svg (18259 bytes)
+2025-09-09 13:03:10.680 [main] INFO  MapperPage -  -> Comparing expected file [InsertMemoImpl.svg] with downloaded file [InsertMemoImpl.svg].
+2025-09-09 13:03:10.682 [main] INFO  MapperPage -  -> ✅ File content comparison successful.
+2025-09-09 13:03:10.745 [main] INFO  MapperPage -  -> Closed marmaid diagram view.
+2025-09-09 13:03:11.750 [main] INFO  MapperPage - 👉 Closing Mapper grid window
+2025-09-09 13:03:13.733 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 13:03:25.570 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 13:03:25.577 [main] INFO  ApiPage -  █████╗  ██████╗ ██╗
+2025-09-09 13:03:25.577 [main] INFO  ApiPage - ██╔══██╗ ██╔══██╗██║
+2025-09-09 13:03:25.577 [main] INFO  ApiPage - ███████║ ██████╔╝██║
+2025-09-09 13:03:25.577 [main] INFO  ApiPage - ██╔══██║ ██╔══╝  ██║
+2025-09-09 13:03:25.577 [main] INFO  ApiPage - ██║  ██║ ██║     ██║
+2025-09-09 13:03:25.577 [main] INFO  ApiPage - ╚═╝  ╚═╝ ╚═╝     ╚═╝
+2025-09-09 13:03:25.577 [main] INFO  ApiPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 13:03:25.577 [main] INFO  ApiPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 13:03:25.598 [main] INFO  ApiPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 13:03:25.679 [main] INFO  ApiPage - ✅ Success Icon Clicked.
+2025-09-09 13:03:27.518 [main] INFO  ApiPage - ⏳ Waiting for API Content table to load...
+2025-09-09 13:03:29.020 [main] INFO  ApiPage - 👉 Setting page records to 100...
+2025-09-09 13:03:29.083 [main] INFO  ApiPage - ⏳ Waiting for all checkboxes to be available after page reload...
+2025-09-09 13:03:29.105 [main] INFO  ApiPage - 👉 Selecting the 'select all' checkbox for API files.
+2025-09-09 13:03:29.145 [main] INFO  ApiPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 13:03:29.208 [main] INFO  ApiPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 13:03:30.334 [main] INFO  ApiPage - ✅ Download request success message appeared: Download request accepted. Processing started.
+2025-09-09 13:03:30.334 [main] INFO  ApiPage - ⏳ Waiting for request success message to disappear...
+2025-09-09 13:03:34.989 [main] INFO  ApiPage - ✅ Download request success message disappeared.
+2025-09-09 13:03:34.998 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 13:03:35.482 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 13:03:35.482 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 13:03:35.482 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 13:03:47.140 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:04:13.388 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:04:39.680 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:05:05.963 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:05:32.235 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:05:58.233 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:06:24.551 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:06:50.859 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:07:17.244 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:07:43.605 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:08:09.846 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:08:36.179 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:09:02.473 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:09:28.808 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:09:55.126 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:10:21.427 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:10:47.762 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:11:14.090 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:11:40.347 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:12:06.596 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:12:32.927 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:12:59.240 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:13:25.514 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 13:13:41.501 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 13:13:43.087 [main] INFO  LoginPage - ▶️ Starting delete/extract process for project: PSY_Testing_Data_Prod
+2025-09-09 13:13:45.432 [main] INFO  HomePage - Action: Clicking trash icon...
+2025-09-09 13:13:47.100 [main] INFO  HomePage - ✅ Hovered over profile icon.
+2025-09-09 13:13:48.116 [main] INFO  HomePage - Attempting to click Trash icon...
+2025-09-09 13:13:50.240 [main] INFO  HomePage - ✅ Trash icon clicked successfully.
+2025-09-09 13:13:51.808 [main] INFO  TrashPage - Locating restore button for project 'PSY_Testing_Data_Prod'.
+2025-09-09 13:13:51.882 [main] INFO  TrashPage - Restored project 'PSY_Testing_Data_Prod'.
+2025-09-09 13:13:52.210 [main] WARN  TrashPage - Restore confirmation button is present but not displayed.
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ======================================= N O   E R R O R S   F O U N D =============================================
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - All good to go! No errors were found in the log file. 👍
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ========================================================================
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ███████╗███╗   ██╗██████╗ 
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ██╔════╝████╗  ██║██╔══██╗
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - █████╗  ██╔██╗ ██║██║  ██║
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ██╔══╝  ██║╚██╗██║██║  ██║
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ███████╗██║ ╚████║██████╔╝
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ╚══════╝╚═╝  ╚═══╝╚═════╝ 
+2025-09-09 13:14:03.401 [main] INFO  RunCucumberTest - ========================================================================

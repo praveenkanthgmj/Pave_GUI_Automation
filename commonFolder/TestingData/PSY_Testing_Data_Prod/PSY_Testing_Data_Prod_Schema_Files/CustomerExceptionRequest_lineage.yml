@@ -1,0 +1,6 @@
+../Common/CustomerRequestFooter.xsd: {}
+../Common/CustomerRequestHeader.xsd: {}
+../Common/CustomerResponseFooter.xsd: {}
+../Common/CustomerResponseHeader.xsd: {}
+../Common/DealerRequestFooter.xsd: {}
+../Common/DealerRequestHeader.xsd: {}

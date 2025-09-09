@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	 xmlns:common="http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0"
+	 targetNamespace="http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0"
+	 elementFormDefault="qualified"
+	 attributeFormDefault="unqualified">
+	<xs:complexType name="FaultResponse">
+		<xs:sequence>
+			<xs:element ref="common:ErrorCode"/>
+			<xs:element ref="common:ErrorMsg"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="ErrorCode" type="xs:string"/>
+	<xs:element name="ErrorMsg" type="xs:string"/>
+	<xs:complexType name="Header">
+		<xs:sequence>
+			<xs:element ref="common:TransactionId" minOccurs="0"/>
+			<xs:element ref="common:OriginalSource"/>
+			<xs:element ref="common:EventyType" minOccurs="0"/>
+			<xs:element ref="common:CreateTimeStamp" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="TransactionId" type="xs:string"/>
+	<xs:element name="OriginalSource" type="xs:string"/>
+	<xs:element name="EventyType" type="xs:string"/>
+	<xs:element name="CreateTimeStamp" type="xs:string"/>
+	<xs:attribute name="FirstName" type="xs:string"/>
+	<xs:attribute name="LastName" type="xs:string"/>
+	<xs:attribute name="MiddleName" type="xs:string"/>
+	<xs:attribute name="Suffix" type="xs:string"/>
+	<xs:attributeGroup name="Name">
+		<xs:attribute ref="common:FirstName"/>
+		<xs:attribute ref="common:MiddleName"/>
+		<xs:attribute ref="common:LastName"/>
+		<xs:attribute ref="common:Suffix"/>
+	</xs:attributeGroup>
+	<xs:complexType name="PSYTestingEventType">
+		<xs:sequence>
+			<xs:element name="Context" type="common:ContextType" minOccurs="0"/>
+			<xs:element name="Payload" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ContextType">
+		<xs:sequence>
+			<xs:element name="LegContext" type="common:LegContextType" maxOccurs="unbounded"/>
+			<xs:element name="LegNumber" type="xs:int"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="LegContextType">
+		<xs:sequence>
+			<xs:element name="LegID" type="xs:string"/>
+			<xs:element name="LegNumber" type="xs:int"/>
+			<xs:element name="LegApplicationID" type="xs:string"/>
+			<xs:element name="legPhysicalID" type="xs:string"/>
+			<xs:element name="LegOperation" type="xs:string"/>
+			<xs:element name="Timestamp" type="xs:dateTime"/>
+			<xs:element name="TimeZone" type="xs:string" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="PSYTestingEvent" type="common:PSYTestingEventType"/>
+</xs:schema>

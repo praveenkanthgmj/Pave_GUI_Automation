@@ -1,0 +1,25 @@
+{
+    "name": "WSDLDownloader_Send HTTP Response_HttpSink",
+    "config": {
+        "confluent.topic.bootstrap.servers": "<<PLEASE SPECIFY BOOTSTRAP SERVER DETAILS>>",
+        "confluent.topic.replication.factor": 1,
+        "connector.class": "io.confluent.connect.http.HttpSinkConnector",
+        "headers": "Content-Type: application/json",
+        "http.api.url": "http://3.128.224.104:8105",
+        "key.converter": "io.confluent.connect.avro.AvroConverter",
+        "key.converter.schema.registry.url": "<<PLEASE SPECIFY SCHEMA REGISTRY URL>>",
+        "max.retries": "20",
+        "reporter.bootstrap.servers": "<<PLEASE SPECIFY BOOTSTRAP SERVER DETAILS>>",
+        "reporter.error.topic.name": "error-responses",
+        "reporter.error.topic.replication.factor": 1,
+        "reporter.result.topic.name": "success-responses",
+        "reporter.topic.replication.factor": 1,
+        "request.body.format": "json",
+        "request.method": "POST",
+        "retry.backoff.ms": "50000",
+        "tasks.max": "1",
+        "topics": "PSY_Testing_Data_Updated_V1_WSDLDownloader_Send_HTTP_Response_HttpSink",
+        "value.converter": "io.confluent.connect.avro.AvroConverter",
+        "value.converter.schema.registry.url": "<<PLEASE SPECIFY SCHEMA REGISTRY URL>>"
+    }
+}

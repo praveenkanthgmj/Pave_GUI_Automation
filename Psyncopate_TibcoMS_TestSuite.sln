@@ -1,0 +1,70 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "commonFolder", "commonFolder", "{8DBC3306-AC13-2296-1A07-3217A609192D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TestingData", "TestingData", "{5EC73FA0-0639-672A-0790-4B837D0E2BAA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PSY_Testing_Data_Prod", "PSY_Testing_Data_Prod", "{B916AEF7-C378-DF2E-DE7E-7549C6E9D428}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PSY_Testing_Data_Prod_APICode_Files", "PSY_Testing_Data_Prod_APICode_Files", "{F5ED752F-E0B0-9793-55F5-D8F255D5165E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "prj10382_apicode", "prj10382_apicode", "{24BEC18C-C051-B492-9ED4-7C856394EEF5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RestServices", "RestServices", "{957AAE0C-E740-7E36-A46C-CF08A2ABEB14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "rest_to_rest_dotnet", "commonFolder\TestingData\PSY_Testing_Data_Prod\PSY_Testing_Data_Prod_APICode_Files\prj10382_apicode\RestServices\rest_to_rest_dotnet\rest_to_rest_dotnet.csproj", "{9FD3A663-DEAD-73B4-F2B9-19E3D9B343F4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Soap2RestServices", "Soap2RestServices", "{E1C9FB52-85C1-FC82-7EE7-2627F1A81F83}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "soap_to_rest_dotnet", "soap_to_rest_dotnet", "{29FE0920-2734-358A-8002-54392ED69DE7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SoapToRestDotNetService", "SoapToRestDotNetService", "{7B27635A-6D27-8683-4C15-FA2F9FC61A0D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoapToRestDotNetService", "commonFolder\TestingData\PSY_Testing_Data_Prod\PSY_Testing_Data_Prod_APICode_Files\prj10382_apicode\Soap2RestServices\soap_to_rest_dotnet\SoapToRestDotNetService\src\SoapToRestDotNetService.csproj", "{97E8259A-A5EF-C7C1-A852-4730186F74EC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{B3929AF4-C8B0-6768-81EF-8FF80B04E49D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test.Tests", "commonFolder\TestingData\PSY_Testing_Data_Prod\PSY_Testing_Data_Prod_APICode_Files\prj10382_apicode\Soap2RestServices\soap_to_rest_dotnet\SoapToRestDotNetService\test\Test.Tests\Test.Tests.csproj", "{AEE4569C-E4DF-8463-A1FF-8BD22FF67920}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9FD3A663-DEAD-73B4-F2B9-19E3D9B343F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FD3A663-DEAD-73B4-F2B9-19E3D9B343F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FD3A663-DEAD-73B4-F2B9-19E3D9B343F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FD3A663-DEAD-73B4-F2B9-19E3D9B343F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97E8259A-A5EF-C7C1-A852-4730186F74EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97E8259A-A5EF-C7C1-A852-4730186F74EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97E8259A-A5EF-C7C1-A852-4730186F74EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97E8259A-A5EF-C7C1-A852-4730186F74EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AEE4569C-E4DF-8463-A1FF-8BD22FF67920}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEE4569C-E4DF-8463-A1FF-8BD22FF67920}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEE4569C-E4DF-8463-A1FF-8BD22FF67920}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEE4569C-E4DF-8463-A1FF-8BD22FF67920}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5EC73FA0-0639-672A-0790-4B837D0E2BAA} = {8DBC3306-AC13-2296-1A07-3217A609192D}
+		{B916AEF7-C378-DF2E-DE7E-7549C6E9D428} = {5EC73FA0-0639-672A-0790-4B837D0E2BAA}
+		{F5ED752F-E0B0-9793-55F5-D8F255D5165E} = {B916AEF7-C378-DF2E-DE7E-7549C6E9D428}
+		{24BEC18C-C051-B492-9ED4-7C856394EEF5} = {F5ED752F-E0B0-9793-55F5-D8F255D5165E}
+		{957AAE0C-E740-7E36-A46C-CF08A2ABEB14} = {24BEC18C-C051-B492-9ED4-7C856394EEF5}
+		{9FD3A663-DEAD-73B4-F2B9-19E3D9B343F4} = {957AAE0C-E740-7E36-A46C-CF08A2ABEB14}
+		{E1C9FB52-85C1-FC82-7EE7-2627F1A81F83} = {24BEC18C-C051-B492-9ED4-7C856394EEF5}
+		{29FE0920-2734-358A-8002-54392ED69DE7} = {E1C9FB52-85C1-FC82-7EE7-2627F1A81F83}
+		{7B27635A-6D27-8683-4C15-FA2F9FC61A0D} = {29FE0920-2734-358A-8002-54392ED69DE7}
+		{97E8259A-A5EF-C7C1-A852-4730186F74EC} = {7B27635A-6D27-8683-4C15-FA2F9FC61A0D}
+		{B3929AF4-C8B0-6768-81EF-8FF80B04E49D} = {7B27635A-6D27-8683-4C15-FA2F9FC61A0D}
+		{AEE4569C-E4DF-8463-A1FF-8BD22FF67920} = {B3929AF4-C8B0-6768-81EF-8FF80B04E49D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {43DEC06A-C8EA-4F9C-BBCF-8B5BABBC5AEB}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,817 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xsd:schema xmlns:typens="http://www.apertio.com/webservice/PHSUsNapSoap/v1" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://www.apertio.com/webservice/PHSUsNapSoap/v1">
+            <xsd:element name="ActivateReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="firstName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="middleName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="lastName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="birthDate" type="xsd:specialDate"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="zipCode" type="xsd:numericSpecial15"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="meiedn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="eimSerial" type="xsd:numericSpecial20"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="statusCode" type="xsd:singleCharType"/>
+                        <xsd:choice>
+                            <xsd:element maxOccurs="200" minOccurs="0" name="socCode" type="xsd:string"/>
+                            <xsd:element maxOccurs="200" minOccurs="0" name="socWithBackDatedFlag" type="xsd:socWithBackDatedFlagType"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="converted" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="accountType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="accountSubType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="ban" type="xsd:numericSpecial10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="planIndicator" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="billCycleCloseDay" type="xsd:integer"/>
+                        <xsd:element maxOccurs="10" minOccurs="0" name="unitAllocation" type="xsd:unitAllocationDataType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="meiednPairs" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="pairFlags" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="language" type="xsd:languageType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="ReconcileCustomerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="firstName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="middleName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="lastName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="birthDate" type="xsd:specialDate"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="zipCode" type="xsd:numericSpecial15"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="meiedn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="eimSerial" type="xsd:numericSpecial20"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="statusCode" type="xsd:singleCharType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="converted" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="accountType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="accountSubType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="friendlyFirstName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="friendlyMiddleName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="friendlyLastName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="registrationStatus" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="email" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="question" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="answer" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="password" type="xsd:string"/>
+                        <xsd:choice>
+                            <xsd:element maxOccurs="200" minOccurs="0" name="socCode" type="xsd:string"/>
+                            <xsd:element maxOccurs="200" minOccurs="0" name="socWithBackDatedFlag" type="xsd:socWithBackDatedFlagType"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="ban" type="xsd:numericSpecial10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="planIndicator" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="multilineCustType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="registrationInfo" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="subStatusReasonCode" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="overrideConflict" type="xsd:boolean"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="billCycleCloseDay" type="xsd:integer"/>
+                        <xsd:element maxOccurs="10" minOccurs="0" name="unitAllocation" type="xsd:unitAllocationDataType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="meiednPairs" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="pairFlags" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="language" type="xsd:languageType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetCustomerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetCustomerRes">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerProfile" type="xsd:custProfileType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="resultCode" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetCustomerForMeiednReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="meiedn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetCustomerForMeiednRes">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerProfile" type="xsd:custProfileType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="resultCode" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="DeleteCustomerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="AddMultipleSOCtoCustomerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:choice>
+                            <xsd:element maxOccurs="200" minOccurs="1" name="socCode" type="xsd:string"/>
+                            <xsd:element maxOccurs="200" minOccurs="1" name="socWithBackDatedFlag" type="xsd:socWithBackDatedFlagType"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="DeleteMultipleSOCfromCustomerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:choice>
+                            <xsd:element maxOccurs="200" minOccurs="1" name="socCode" type="xsd:string"/>
+                            <xsd:element maxOccurs="200" minOccurs="1" name="socWithBackDatedFlag" type="xsd:socWithBackDatedFlagType"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="AddSOCtoCustomerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:choice>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="socCode" type="xsd:string"/>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="socWithBackDatedFlag" type="xsd:socWithBackDatedFlagType"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="DeleteSOCfromCustomerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:choice>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="socCode" type="xsd:string"/>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="socWithBackDatedFlag" type="xsd:socWithBackDatedFlagType"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetCustSocReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetCustSocRes">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="resultCode" type="xsd:integer"/>
+                        <xsd:element maxOccurs="200" minOccurs="1" name="socCode" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateMeiednReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="meiedn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="oldMeiedn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateIesiEimSerialReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="oldIesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="eimSerial" type="xsd:numericSpecial20"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateStatusReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="statusCode" type="xsd:singleCharType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="subStatusReasonCode" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateCustomerProfileReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="friendlyFirstName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="friendlyMiddleName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="friendlyLastName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="registrationStatus" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="birthDate" type="xsd:specialDate"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="zipCode" type="xsd:numericSpecial15"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="email" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="question" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="answer" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="password" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="multilineCustType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="language" type="xsd:languageType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateCustomerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="firstName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="middleName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="lastName" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="birthDate" type="xsd:specialDate"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="zipCode" type="xsd:numericSpecial15"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="meiedn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="iesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="eimSerial" type="xsd:numericSpecial20"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="statusCode" type="xsd:singleCharType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="accountType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="accountSubType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="ban" type="xsd:numericSpecial10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="planIndicator" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="subStatusReasonCode" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="converted" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="billCycleCloseDay" type="xsd:integer"/>
+                        <xsd:element maxOccurs="10" minOccurs="0" name="unitAllocation" type="xsd:unitAllocationDataType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="meiednPairs" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="pairFlags" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="language" type="xsd:languageType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdatePasswordReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="password" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateEmailReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="email" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateQuestionReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="question" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateAnswerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="answer" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetNAPSOCsReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetNAPSOCsRes">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="resultCode" type="xsd:integer"/>
+                        <xsd:element maxOccurs="unbounded" minOccurs="1" name="socData" type="xsd:socDataType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateAccountTypeSubTypeAndZIPReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="accountType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="accountSubType" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="zipCode" type="xsd:numericSpecial15"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateCustomerTypeAndPIReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="planIndicator" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="newCustType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateBillCycleCloseDayReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="ban" type="xsd:numericSpecial10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="billCycleCloseDay" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateBANReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="ban" type="xsd:numericSpecial10"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="billCycleCloseDay" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateThrottleAndBillCycleEndReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="throttleFlag" type="xsd:boolean"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="billCycleEndDate" type="xsd:specialDateTime"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateCustomerSOCsReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="socs" type="xsd:socWithBackDatedFlagType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateMarketingClassReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="meiedn" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="marketingClass" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateMEIEDNPairsReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="msisdnPairs" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="pairFlags" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="AddCustomerSmallCellReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="msisdn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="50" minOccurs="1" name="equipment" type="xsd:equipmentWithAddressType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="DeleteSmallCellReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:sequence minOccurs="0">
+                            <xsd:element maxOccurs="1" minOccurs="1" name="msisdn" type="xsd:numeric10"/>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                            <xsd:element maxOccurs="1" minOccurs="0" name="customerId" type="xsd:long"/>
+                        </xsd:sequence>
+                        <xsd:choice minOccurs="0">
+                            <xsd:sequence>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="oui" type="xsd:string"/>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="serialNumber" type="xsd:string"/>
+                            </xsd:sequence>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="csgId" type="xsd:string"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateCustomerSmallCellReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="msisdn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="equipment" type="xsd:equipmentType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="UpdateSmallCellAddressReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="msisdn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="customerId" type="xsd:long"/>
+                        <xsd:choice>
+                            <xsd:sequence>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="oui" type="xsd:string"/>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="serialNumber" type="xsd:string"/>
+                            </xsd:sequence>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="csgId" type="xsd:string"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="address" type="xsd:addressType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="SwapCustomerSmallCellReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="msisdn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="customerId" type="xsd:long"/>
+                        <xsd:choice>
+                            <xsd:sequence>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="oldOui" type="xsd:string"/>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="oldSerialNumber" type="xsd:string"/>
+                            </xsd:sequence>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="oldCsgId" type="xsd:string"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="equipment" type="xsd:equipmentType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetSmallCellReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:choice>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="msisdn" type="xsd:numeric10"/>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                            <xsd:sequence>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="oui" type="xsd:string"/>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="serialNumber" type="xsd:string"/>
+                            </xsd:sequence>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="csgId" type="xsd:string"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="GetSmallCellRes">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="ownerIesi" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="ownerMeiedn" type="xsd:string"/>
+                        <xsd:sequence>
+                            <xsd:element maxOccurs="50" minOccurs="0" name="equipment" type="xsd:equipmentWithAddressType"/>
+                        </xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="resultCode" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="ReconcileSmallCellReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="msisdn" type="xsd:numeric10"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="customerId" type="xsd:long"/>
+                        <xsd:element maxOccurs="50" minOccurs="1" name="equipment" type="xsd:equipmentWithAddressType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="SmallCellEventTriggerReq">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:choice>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="msisdn" type="xsd:numeric10"/>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                            <xsd:sequence>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="oui" type="xsd:string"/>
+                                <xsd:element maxOccurs="1" minOccurs="1" name="serialNumber" type="xsd:string"/>
+                            </xsd:sequence>
+                            <xsd:element maxOccurs="1" minOccurs="1" name="csgId" type="xsd:string"/>
+                        </xsd:choice>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="StandardResult">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="resultCode" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="Fault">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="errorCode" type="xsd:integer"/>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="errorMessage" type="xsd:string"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="SocFaults">
+                <xsd:complexType>
+                    <xsd:sequence>
+                        <xsd:element maxOccurs="1" minOccurs="0" name="resultCode" type="xsd:integer"/>
+                        <xsd:element maxOccurs="200" minOccurs="1" name="socFault" type="xsd:socFaultType"/>
+                        <xsd:element maxOccurs="1" minOccurs="1" name="transRef" type="xsd:transRefType"/>
+                    </xsd:sequence>
+                </xsd:complexType>
+            </xsd:element>
+            <xsd:complexType name="socFaultType">
+                <xsd:sequence>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="errorCode" type="xsd:integer"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="errorMessage" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="socCode" type="xsd:string"/>
+                </xsd:sequence>
+            </xsd:complexType>
+            <xsd:simpleType name="singleCharType">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>        Customer status: A = Active, S = Suspended, C = Cancelled, O = Other
+        
+						</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:pattern value="[ASCO]"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:simpleType name="custTypeType">
+                <xsd:restriction base="xsd:integer">
+                    <xsd:annotation>
+                        <xsd:documentation>        Customer type: 1 = postpaid, 2 = prepaid, 3 = take control/flex-pay
+        
+						</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:pattern value="[1-3]"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:simpleType name="numeric15">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>        Numeric string, length range from 1 to 15
+        
+						</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:pattern value="[0-9]{1,15}"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:simpleType name="numeric10">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>        Numeric string, length range equal to 10
+        
+						</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:pattern value="[0-9]{10}"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:complexType name="socDataType">
+                <xsd:sequence>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="socCode" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="isDANGER" type="xsd:boolean"/>
+                </xsd:sequence>
+            </xsd:complexType>
+            <xsd:complexType name="socWithBackDatedFlagType">
+                <xsd:sequence>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="socCode" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="isBackDatedFlag" type="xsd:boolean"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="expirationTime" type="xsd:specialDateTime"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="resetFlag" type="xsd:boolean"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="adjustValue" type="xsd:int"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="adjustValueExpirationTime" type="xsd:specialDateTime"/>
+                    <xsd:element maxOccurs="5" minOccurs="0" name="device" type="xsd:string"/>
+                </xsd:sequence>
+            </xsd:complexType>
+            <xsd:complexType name="unitAllocationDataType">
+                <xsd:sequence>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="unitAllocationType" type="xsd:int"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="unitAllocationValue" type="xsd:numericSpecial10"/>
+                </xsd:sequence>
+            </xsd:complexType>
+            <xsd:complexType name="custProfileType">
+                <xsd:sequence>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="customerId" type="xsd:long"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="msisdn" type="xsd:numeric10"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="iesi" type="xsd:numeric15"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="eimSerial" type="xsd:numericSpecial20"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="custType" type="xsd:custTypeType"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="firstName" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="middleName" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="lastName" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="friendlyFirstName" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="friendlyMiddleName" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="friendlyLastName" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="registrationStatus" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="birthDate" type="xsd:specialDate"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="zipCode" type="xsd:numericSpecial15"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="statusCode" type="xsd:singleCharType"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="email" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="question" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="answer" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="password" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="accountType" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="accountSubType" type="xsd:string"/>
+                    <xsd:element maxOccurs="200" minOccurs="0" name="socs" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="ban" type="xsd:numericSpecial10"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="planIndicator" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="multilineCustType" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="subStatusReasonCode" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="billCycleCloseDay" type="xsd:integer"/>
+                    <xsd:element maxOccurs="10" minOccurs="0" name="unitAllocation" type="xsd:unitAllocationDataType"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="msisdnPairs" type="xsd:numeric10"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="pairFlags" type="xsd:integer"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="language" type="xsd:languageType"/>
+                </xsd:sequence>
+            </xsd:complexType>
+            <xsd:complexType name="transRefType">
+                <xsd:sequence>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="clientName" type="xsd:string1to30"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="clientRequestId" type="xsd:string1to50"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="serverName" type="xsd:string1to30"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="serverResponseId" type="xsd:string1to50"/>
+                </xsd:sequence>
+            </xsd:complexType>
+            <xsd:simpleType name="string1to30">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>String, length range from 1 to 30</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:maxLength value="30"/>
+                    <xsd:minLength value="1"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:simpleType name="string1to50">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>String, length range between 1 to 50</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:maxLength value="50"/>
+                    <xsd:minLength value="1"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:simpleType name="numericSpecial10">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>        Numeric string, length range from 1 to 10, including reset value indicator
+        
+						</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:pattern value="(U0000)|(u0000)|([0-9]){1,10}"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:simpleType name="numericSpecial15">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>        Numeric string, length range from 1 to 15, including reset value indicator
+        
+						</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:pattern value="(U0000)|(u0000)|([0-9]){1,15}"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:simpleType name="numericSpecial20">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>        Numeric string, length range from 1 to 20, including reset value indicator
+        
+						</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:pattern value="(U0000)|(u0000)|([0-9]){1,20}"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:simpleType name="resetIndicator">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>Special value U000 - reset value</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:pattern value="U0000|u0000"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:simpleType name="specialDate">
+                <xsd:annotation>
+                    <xsd:documentation>          Date type together with reset value indicator
+        
+					</xsd:documentation>
+                </xsd:annotation>
+                <xsd:union memberTypes="xsd:date typens:resetIndicator">        </xsd:union>
+            </xsd:simpleType>
+            <xsd:simpleType name="specialDateTime">
+                <xsd:annotation>
+                    <xsd:documentation>          DateTime type together with reset value indicator
+        
+					</xsd:documentation>
+                </xsd:annotation>
+                <xsd:union memberTypes="xsd:dateTime typens:resetIndicator">        </xsd:union>
+            </xsd:simpleType>
+            <xsd:simpleType name="languageType">
+                <xsd:restriction base="xsd:string">
+                    <xsd:annotation>
+                        <xsd:documentation>Language</xsd:documentation>
+                    </xsd:annotation>
+                    <xsd:length value="3"/>
+                </xsd:restriction>
+            </xsd:simpleType>
+            <xsd:complexType name="addressType">
+                <xsd:sequence>
+                    <xsd:element default="1" maxOccurs="1" minOccurs="0" name="addressId" type="xsd:integer"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="isActive" type="xsd:boolean"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="streetAddress1" type="xsd:normalizedString"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="streetAddress2" type="xsd:normalizedString"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="city" type="xsd:normalizedString"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="state" type="xsd:normalizedString"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="county" type="xsd:normalizedString"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="zipCode" type="xsd:normalizedString"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="lat" type="xsd:decimal"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="long" type="xsd:decimal"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="uncertaintyId" type="xsd:string"/>
+                </xsd:sequence>
+            </xsd:complexType>
+            <xsd:complexType name="equipmentConfigurationType">
+                <xsd:sequence>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="accessMode" type="xsd:string"/>
+                    <xsd:element default="false" maxOccurs="1" minOccurs="1" name="isBlacklisted" type="xsd:boolean"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="status" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="radioType" type="xsd:string"/>
+                </xsd:sequence>
+            </xsd:complexType>
+            <xsd:complexType name="equipmentType">
+                <xsd:sequence>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="oui" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="serialNumber" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="csgId" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="sku" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="imei" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="configuration" type="xsd:equipmentConfigurationType"/>
+                </xsd:sequence>
+            </xsd:complexType>
+            <xsd:complexType name="equipmentWithAddressType">
+                <xsd:sequence>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="oui" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="serialNumber" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="csgId" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="sku" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="0" name="imei" type="xsd:string"/>
+                    <xsd:element maxOccurs="1" minOccurs="1" name="configuration" type="xsd:equipmentConfigurationType"/>
+                    <xsd:element maxOccurs="5" minOccurs="0" name="address" type="xsd:addressType"/>
+                </xsd:sequence>
+            </xsd:complexType>
+        </xsd:schema>
+    

@@ -1,0 +1,23 @@
+{
+    "name": "PublishToMQ_WebSphere MQ Put_IBMMQSink",
+    "config": {
+        "confluent.topic.bootstrap.servers": "<<PLEASE SPECIFY BOOTSTRAP SERVER DETAILS>>",
+        "confluent.topic.replication.factor": "1",
+        "connector.class": "io.confluent.connect.jms.IbmMqSinkConnector",
+        "jms.destination.name": "MY.QUEUE",
+        "jms.destination.type": "queue",
+        "key.converter": "io.confluent.connect.avro.AvroConverter",
+        "key.converter.schema.registry.url": "<<PLEASE SPECIFY SCHEMA REGISTRY URL>>",
+        "mq.channel": "TO.QMGR1",
+        "mq.hostname": "18.118.207.88",
+        "mq.password": "psyncopate",
+        "mq.port": "1212",
+        "mq.queue.manager": "QMGR1",
+        "mq.transport.type": "client",
+        "mq.username": "psyncopate",
+        "tasks.max": "1",
+        "topics": "PSY_Testing_Data_Updated_V1_PublishToMQ_WebSphere_MQ_Put_IBMMQSink",
+        "value.converter": "io.confluent.connect.avro.AvroConverter",
+        "value.converter.schema.registry.url": "<<PLEASE SPECIFY SCHEMA REGISTRY URL>>"
+    }
+}

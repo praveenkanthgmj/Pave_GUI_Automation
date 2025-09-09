@@ -1,0 +1,208 @@
+{
+    "name": "type0",
+    "type": "record",
+    "fields": [
+        {
+            "name": "EndPreRedeemSessionResponse",
+            "type": [
+                "null",
+                {
+                    "name": "EndPreRedeemSessionResponseType",
+                    "type": "record",
+                    "fields": [
+                        {
+                            "name": "balance",
+                            "type": [
+                                "null",
+                                "double"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:balance",
+                            "default": null
+                        },
+                        {
+                            "name": "balanceExpiryDate",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:balanceExpiryDate",
+                            "default": null
+                        },
+                        {
+                            "name": "promotedBalanceIncrement",
+                            "type": [
+                                "null",
+                                "double"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:promotedBalanceIncrement",
+                            "default": null
+                        },
+                        {
+                            "name": "balanceExpiryDateIncrementFromToday",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:balanceExpiryDateIncrementFromToday",
+                            "default": null
+                        },
+                        {
+                            "name": "numberOfCouponsInASingleSession",
+                            "type": [
+                                "null",
+                                "int"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:numberOfCouponsInASingleSession",
+                            "default": null
+                        },
+                        {
+                            "name": "totalCouponAmountInASingleSession",
+                            "type": [
+                                "null",
+                                "double"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:totalCouponAmountInASingleSession",
+                            "default": null
+                        },
+                        {
+                            "name": "annualRefillIsInProgress",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:annualRefillIsInProgress",
+                            "default": null
+                        },
+                        {
+                            "name": "balanceInMinute",
+                            "type": [
+                                "null",
+                                "int"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:balanceInMinute",
+                            "default": null
+                        },
+                        {
+                            "name": "promBalIncrInMin",
+                            "type": [
+                                "null",
+                                "int"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:promBalIncrInMin",
+                            "default": null
+                        },
+                        {
+                            "name": "refillEffectiveDate",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:refillEffectiveDate",
+                            "default": null
+                        },
+                        {
+                            "name": "expBalance",
+                            "type": [
+                                "null",
+                                "double"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:expBalance",
+                            "default": null
+                        },
+                        {
+                            "name": "expBalanceInMinute",
+                            "type": [
+                                "null",
+                                "int"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:expBalanceInMinute",
+                            "default": null
+                        },
+                        {
+                            "name": "nonExpBalance",
+                            "type": [
+                                "null",
+                                "double"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:nonExpBalance",
+                            "default": null
+                        },
+                        {
+                            "name": "nonExpBalanceInMinute",
+                            "type": [
+                                "null",
+                                "int"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:nonExpBalanceInMinute",
+                            "default": null
+                        },
+                        {
+                            "name": "nextCycleBillDate",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:nextCycleBillDate",
+                            "default": null
+                        }
+                    ]
+                }
+            ],
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:EndPreRedeemSessionResponse"
+        },
+        {
+            "name": "EndPreRedeemSessionRequest",
+            "type": [
+                "null",
+                {
+                    "name": "EndPreRedeemSessionRequestType",
+                    "type": "record",
+                    "fields": [
+                        {
+                            "name": "ApplicationID",
+                            "type": "string",
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:ApplicationID"
+                        },
+                        {
+                            "name": "OperatorID",
+                            "type": "string",
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:OperatorID"
+                        },
+                        {
+                            "name": "UserID",
+                            "type": "string",
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:UserID"
+                        },
+                        {
+                            "name": "PWD",
+                            "type": "string",
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:PWD"
+                        },
+                        {
+                            "name": "meiedn",
+                            "type": "string",
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:meiedn"
+                        },
+                        {
+                            "name": "reasonCode",
+                            "type": [
+                                "null",
+                                "string"
+                            ],
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:reasonCode",
+                            "default": null
+                        },
+                        {
+                            "name": "channel",
+                            "type": "string",
+                            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:channel"
+                        }
+                    ]
+                }
+            ],
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/EndPreRedeemSession:EndPreRedeemSessionRequest"
+        }
+    ],
+    "source": "document",
+    "namespace": "<<PLEASE SPECIFY NAMESPACE>>"
+}

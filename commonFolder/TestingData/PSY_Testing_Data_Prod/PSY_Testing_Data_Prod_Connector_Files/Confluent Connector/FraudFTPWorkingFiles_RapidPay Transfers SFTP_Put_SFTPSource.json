@@ -1,0 +1,20 @@
+{
+    "name": "FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put_SFTPSource",
+    "config": {
+        "behavior.on.error": "IGNORE",
+        "cleanup.policy": "NONE",
+        "connector.class": "io.confluent.connect.sftp.SftpCsvSourceConnector",
+        "csv.first.row.as.header": "true",
+        "error.path": "/Demo_project/errror",
+        "finished.path": "/Demo_project/finished",
+        "input.file.pattern": ".*",
+        "input.path": "/Demo_project/",
+        "kafka.topic": "PSY_Testing_Data_Updated_V1_FraudFTPWorkingFiles_RapidPay_Transfers_SFTP_Put_SFTPSource",
+        "schema.generation.enabled": "true",
+        "sftp.host": "eu-central-1.sftpcloud.io",
+        "sftp.password": "av3LDDp0ghsF6TiVg8LPzpcsI0nzK4GG",
+        "sftp.port": "22",
+        "sftp.username": "4014e742375644eb8f9bd70f2904c209",
+        "tasks.max": "1"
+    }
+}

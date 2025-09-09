@@ -1,0 +1,110 @@
+2025-09-09 11:09:57.722 [main] INFO  RunCucumberTest - Cleared original log file for the new run.
+2025-09-09 11:15:48.650 [main] INFO  RunCucumberTest - 🟢 System keep-awake thread started.
+2025-09-09 11:15:49.045 [main] INFO  Hooks - ========================================================================
+2025-09-09 11:15:49.045 [main] INFO  Hooks - ███████╗████████╗ █████╗ ██████╗ ████████╗
+2025-09-09 11:15:49.045 [main] INFO  Hooks - ██╔════╝╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝
+2025-09-09 11:15:49.045 [main] INFO  Hooks - ███████╗   ██║   ███████║██████╔╝   ██║   
+2025-09-09 11:15:49.045 [main] INFO  Hooks - ╚════██║   ██║   ██╔══██║██╔══██╗   ██║   
+2025-09-09 11:15:49.045 [main] INFO  Hooks - ███████║   ██║   ██║  ██║██║  ██║   ██║   
+2025-09-09 11:15:49.046 [main] INFO  Hooks - ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   
+2025-09-09 11:15:49.046 [main] INFO  Hooks - ========================================================================
+2025-09-09 11:15:49.594 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+2025-09-09 11:15:49.632 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as /Users/praveenkanthj/.cache/selenium/chromedriver/mac64/139.0.7258.154/chromedriver
+2025-09-09 11:15:51.278 [main] INFO  ConfigReader - ✅ Loaded config.properties successfully
+2025-09-09 11:15:51.279 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 11:15:53.674 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 11:16:59.979 [main] INFO  HomePage - ✅ Sign-in successful: Navigated to expected URL.
+2025-09-09 11:16:59.979 [main] INFO  HomePage - Action: Verifying page title...
+2025-09-09 11:17:00.028 [main] INFO  HomePage - Result: ✅ Page title verified successfully.
+2025-09-09 11:17:01.675 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 11:17:13.480 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 11:17:13.500 [main] INFO  KafkaAccPage - ██╗  ██╗   █████╗    ███████╗  ██╗  ██╗   █████╗ 
+2025-09-09 11:17:13.500 [main] INFO  KafkaAccPage - ██║ ██╔╝  ██╔══██╗   ██╔════╝  ██║ ██╔╝  ██╔══██╗
+2025-09-09 11:17:13.500 [main] INFO  KafkaAccPage - █████╔╝   ███████║   █████╗    █████╔╝   ███████║
+2025-09-09 11:17:13.500 [main] INFO  KafkaAccPage - ██║ ╚██╗  ██║  ██║   ██║       ██║ ╚██╗  ██║  ██║
+2025-09-09 11:17:13.500 [main] INFO  KafkaAccPage - ██╝  ╚██╗ ╚═╝  ╚═╝   ╚═╝       ██╝  ╚██╗ ╚═╝  ╚═╝
+2025-09-09 11:17:13.500 [main] INFO  KafkaAccPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 11:17:13.500 [main] INFO  KafkaAccPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 11:17:13.522 [main] INFO  KafkaAccPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 11:17:13.691 [main] INFO  KafkaAccPage - ✅ Success Icon Clicked.
+2025-09-09 11:17:15.504 [main] INFO  KafkaAccPage - ⏳ Waiting for Kafka Content table to load...
+2025-09-09 11:17:17.095 [main] INFO  KafkaAccPage - 👉 Selected the Kafka file checkbox.
+2025-09-09 11:17:17.095 [main] INFO  KafkaAccPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 11:17:17.155 [main] INFO  KafkaAccPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 11:17:18.290 [main] INFO  KafkaAccPage - ✅ Confirmation message appeared.
+2025-09-09 11:17:18.291 [main] INFO  KafkaAccPage - ⏳ Waiting for confirmation message to disappear...
+2025-09-09 11:17:22.978 [main] INFO  KafkaAccPage - ✅ Confirmation message disappeared.
+2025-09-09 11:17:22.994 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 11:17:23.598 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 11:17:23.599 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 11:17:23.599 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 11:17:35.748 [main] INFO  DownloadsPage - 🔄 Status not 'Success' yet. Refreshing page and waiting 15 seconds...
+2025-09-09 11:17:51.660 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_Kafka_Files.zip'
+2025-09-09 11:17:51.660 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_Kafka_Files.zip'
+2025-09-09 11:17:51.729 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_Kafka_Files.zip'
+2025-09-09 11:17:51.806 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_Kafka_Files.zip'.
+2025-09-09 11:17:52.780 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 11:17:52.915 [main] INFO  KafkaAccPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 11:17:52.916 [main] INFO  KafkaAccPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 11:17:54.044 [main] INFO  KafkaAccPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 11:17:54.124 [main] INFO  KafkaAccPage - ✅ Success Icon Clicked.
+2025-09-09 11:17:55.972 [main] INFO  KafkaAccPage - ⏳ Waiting for Kafka Content table to load...
+2025-09-09 11:17:57.663 [main] INFO  KafkaAccPage - 👉 Selecting Kafka file checkbox...
+2025-09-09 11:17:57.753 [main] INFO  KafkaAccPage - ✅ Kafka file checkbox selected.
+2025-09-09 11:17:59.290 [main] INFO  KafkaAccPage - 👉 Expected Total Queues & Topics :18
+2025-09-09 11:17:59.307 [main] INFO  KafkaAccPage - 👉 Actual Total Queues & Topics :18
+2025-09-09 11:17:59.308 [main] INFO  KafkaAccPage - ✅ Actual and Expected value equal
+2025-09-09 11:17:59.613 [main] INFO  KafkaAccPage - 👉 Clicking View button...
+2025-09-09 11:18:01.690 [main] INFO  KafkaAccPage - 📦 Found latest ZIP: dld263_JMS.zip
+2025-09-09 11:18:01.694 [main] INFO  KafkaAccPage - 📂 Using extracted folder: PSY_Testing_Data_Prod_Kafka_Files
+2025-09-09 11:18:01.697 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'CFK Kafka Topics Resource'
+2025-09-09 11:18:01.698 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: CFK Kafka Topics Resource
+2025-09-09 11:18:01.730 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: CFK Kafka Topics Resource
+2025-09-09 11:18:01.778 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: CFK Kafka Topics Resource
+2025-09-09 11:18:03.283 [main] INFO  KafkaAccPage - 👉Clicked kafka CFK Kafka Topics Resource...
+2025-09-09 11:18:03.283 [main] INFO  KafkaAccPage - ✅ Matched: cfk.yaml
+2025-09-09 11:18:03.284 [main] INFO  KafkaAccPage - -----------------------------------✅ MATCHED ✅-------------------------------------
+2025-09-09 11:18:03.285 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'Shell Script'
+2025-09-09 11:18:03.286 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: Shell Script
+2025-09-09 11:18:03.310 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: Shell Script
+2025-09-09 11:18:03.363 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: Shell Script
+2025-09-09 11:18:04.866 [main] INFO  KafkaAccPage - 👉 kafka Shell Script  topic create count...
+2025-09-09 11:18:04.881 [main] INFO  KafkaAccPage - 👉 Kafka Shell script topic create count :18
+2025-09-09 11:18:04.882 [main] INFO  KafkaAccPage - ✅ Actual and Expected Shell Script kafka topic create count are equal
+2025-09-09 11:18:04.882 [main] INFO  KafkaAccPage - ✅ Matched: topic_creation_script.sh
+2025-09-09 11:18:04.882 [main] INFO  KafkaAccPage - -----------------------------------✅ MATCHED ✅-------------------------------------
+2025-09-09 11:18:04.884 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'Flink Jobs'
+2025-09-09 11:18:04.884 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: Flink Jobs
+2025-09-09 11:18:04.906 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: Flink Jobs
+2025-09-09 11:18:04.957 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: Flink Jobs
+2025-09-09 11:18:06.459 [main] INFO  KafkaAccPage - ✅ Matched: Flink_Jobs.sql
+2025-09-09 11:18:06.459 [main] INFO  KafkaAccPage - -----------------------------------✅ MATCHED ✅-------------------------------------
+2025-09-09 11:18:06.459 [main] INFO  KafkaAccPage - 👉 Closing Kafka Topic Configuration window
+2025-09-09 11:18:08.045 [main] INFO  KafkaAccPage - 👉 Clicking View button...
+2025-09-09 11:18:10.117 [main] INFO  KafkaAccPage - 👉 Verifing Kafka topic resource count...
+2025-09-09 11:18:10.132 [main] INFO  KafkaAccPage - 👉 Kafka topic resource count :18
+2025-09-09 11:18:10.132 [main] INFO  KafkaAccPage - ✅ Actual and Expected Kafka topic resource count are equal
+2025-09-09 11:18:10.132 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'Shell Script'
+2025-09-09 11:18:10.132 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: Shell Script
+2025-09-09 11:18:10.151 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: Shell Script
+2025-09-09 11:18:10.197 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: Shell Script
+2025-09-09 11:18:11.699 [main] INFO  KafkaAccPage - 👉 kafka Shell Script  topic create count...
+2025-09-09 11:18:11.708 [main] INFO  KafkaAccPage - 👉 Kafka Shell script topic create count :18
+2025-09-09 11:18:11.709 [main] INFO  KafkaAccPage - ✅ Actual and Expected Shell Script kafka topic create count are equal
+2025-09-09 11:18:11.709 [main] INFO  KafkaAccPage - 👉 Viewing Kafka Content: 'Flink Jobs'
+2025-09-09 11:18:11.709 [main] INFO  KafkaAccPage - Action: Verifying visibility of Kafka button: Flink Jobs
+2025-09-09 11:18:11.726 [main] INFO  KafkaAccPage - Action: Clicking the Kafka button: Flink Jobs
+2025-09-09 11:18:11.770 [main] INFO  KafkaAccPage - ✅ Successfully clicked the Kafka button: Flink Jobs
+2025-09-09 11:18:13.275 [main] INFO  KafkaAccPage - 👉 Closing Kafka Topic Configuration window
+2025-09-09 11:18:15.065 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - ======================================= N O   E R R O R S   F O U N D =============================================
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - All good to go! No errors were found in the log file. 👍
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - ========================================================================
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - ███████╗███╗   ██╗██████╗ 
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - ██╔════╝████╗  ██║██╔══██╗
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - █████╗  ██╔██╗ ██║██║  ██║
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - ██╔══╝  ██║╚██╗██║██║  ██║
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - ███████╗██║ ╚████║██████╔╝
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - ╚══════╝╚═╝  ╚═══╝╚═════╝ 
+2025-09-09 11:18:15.066 [main] INFO  RunCucumberTest - ========================================================================

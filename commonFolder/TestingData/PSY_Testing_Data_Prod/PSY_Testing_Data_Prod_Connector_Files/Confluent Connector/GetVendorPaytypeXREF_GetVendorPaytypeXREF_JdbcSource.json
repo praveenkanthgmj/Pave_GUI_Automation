@@ -1,0 +1,28 @@
+{
+    "name": "GetVendorPaytypeXREF_GetVendorPaytypeXREF_JdbcSource",
+    "config": {
+        "connection.password": "Pave$Accl#db$123",
+        "connection.url": "jdbc:postgresql://localhost:5432/dev_accl",
+        "connection.user": "dbmasteruser",
+        "connector.class": "io.confluent.connect.jdbc.JdbcSourceConnector",
+        "errors.log.enable": "true",
+        "errors.tolerance": "all",
+        "incrementing.column.name": "<<PLEASE SPECIFY PRIMARY KEY COLUMN NAME>>",
+        "key.converter": "io.confluent.connect.avro.AvroConverter",
+        "key.converter.schema.registry.url": "<<PLEASE SPECIFY SCHEMA REGISTRY URL>>",
+        "mode": "incrementing",
+        "poll.interval.ms": "500",
+        "query": "select * from (select project_id,project_name from accl.projects where user_id = 'test@mydomain.com';)",
+        "tasks.max": "1",
+        "timestamp.delay.interval.ms": "500",
+        "topic.prefix": "PSY_Testing_Data_Updated_V1_GetVendorPaytypeXREF_GetVendorPaytypeXREF_JDBCSource",
+        "transforms": "copyIdToKey,extractKeyFromStruct",
+        "transforms.copyIdToKey.fields": "<<PLEASE SPECIFY PRIMARY KEY COLUMN NAME>>",
+        "transforms.copyIdToKey.type": "org.apache.kafka.connect.transforms.ValueToKey",
+        "transforms.extractKeyFromStruct.field": "<<PLEASE SPECIFY PRIMARY KEY COLUMN NAME>>",
+        "transforms.extractKeyFromStruct.type": "org.apache.kafka.connect.transforms.ExtractField$Key",
+        "validate.non.null": false,
+        "value.converter": "io.confluent.connect.avro.AvroConverter",
+        "value.converter.schema.registry.url": "<<PLEASE SPECIFY SCHEMA REGISTRY URL>>"
+    }
+}

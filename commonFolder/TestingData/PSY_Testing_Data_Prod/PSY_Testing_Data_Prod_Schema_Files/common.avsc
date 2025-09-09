@@ -1,0 +1,148 @@
+{
+    "name": "type0",
+    "type": "record",
+    "fields": [
+        {
+            "name": "TransactionId",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:TransactionId"
+        },
+        {
+            "name": "OriginalSource",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:OriginalSource"
+        },
+        {
+            "name": "ErrorMsg",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:ErrorMsg"
+        },
+        {
+            "name": "CreateTimeStamp",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:CreateTimeStamp"
+        },
+        {
+            "name": "EventyType",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:EventyType"
+        },
+        {
+            "name": "ErrorCode",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:ErrorCode"
+        },
+        {
+            "name": "PSYTestingEvent",
+            "type": [
+                "null",
+                {
+                    "name": "PSYTestingEventType",
+                    "type": "record",
+                    "fields": [
+                        {
+                            "name": "Context",
+                            "type": [
+                                "null",
+                                {
+                                    "name": "ContextType",
+                                    "type": "record",
+                                    "fields": [
+                                        {
+                                            "name": "LegContext",
+                                            "type": {
+                                                "type": "array",
+                                                "items": {
+                                                    "name": "LegContextType",
+                                                    "type": "record",
+                                                    "fields": [
+                                                        {
+                                                            "name": "LegID",
+                                                            "type": "string",
+                                                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:LegID"
+                                                        },
+                                                        {
+                                                            "name": "LegNumber",
+                                                            "type": "int",
+                                                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:LegNumber"
+                                                        },
+                                                        {
+                                                            "name": "LegApplicationID",
+                                                            "type": "string",
+                                                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:LegApplicationID"
+                                                        },
+                                                        {
+                                                            "name": "legPhysicalID",
+                                                            "type": "string",
+                                                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:legPhysicalID"
+                                                        },
+                                                        {
+                                                            "name": "LegOperation",
+                                                            "type": "string",
+                                                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:LegOperation"
+                                                        },
+                                                        {
+                                                            "name": "Timestamp_value",
+                                                            "type": {
+                                                                "type": "long",
+                                                                "logicalType": "timestamp-millis"
+                                                            },
+                                                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:Timestamp"
+                                                        },
+                                                        {
+                                                            "name": "TimeZone",
+                                                            "type": [
+                                                                "null",
+                                                                "string"
+                                                            ],
+                                                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:TimeZone",
+                                                            "default": null
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:LegContext"
+                                        },
+                                        {
+                                            "name": "LegNumber",
+                                            "type": "int",
+                                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:LegNumber"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:Context",
+                            "default": null
+                        },
+                        {
+                            "name": "Payload",
+                            "type": "string",
+                            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:Payload"
+                        }
+                    ]
+                }
+            ],
+            "source": "element http://PSYTesting.com/PSYTesting/ESB/Internal/Standard/common/V1_0:PSYTestingEvent"
+        }
+    ],
+    "source": "document",
+    "namespace": "<<PLEASE SPECIFY NAMESPACE>>"
+}

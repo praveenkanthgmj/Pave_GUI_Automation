@@ -1,0 +1,29 @@
+{
+    "name": "CreateBuyRecord_InsertBuyRecord_JdbcSink",
+    "config": {
+        "auto.create": true,
+        "auto.evolve": true,
+        "batch.size": "1000",
+        "connection.password": "Pave$Accl#db$123",
+        "connection.pool.size": 10,
+        "connection.url": "jdbc:postgresql://localhost:5432/dev_accl",
+        "connection.user": "dbmasteruser",
+        "connector.class": "io.confluent.connect.jdbc.JdbcSinkConnector",
+        "flush.size": "100",
+        "insert.mode": "insert",
+        "insert.statement": "insert into buy ( loc_num, stock_num, cust_id, purch_date, emp_id, lein_hld, payoff_amt, seller_id, factory_days, appr_prd_num, bill_lading, carrier, expected_arrival, misc_seller, buyers_price, product_grade, appr_prd_loc_num, purchase_status, bos_date, purchase_fee, purchase_fee_override, lien_type, lien_attention_of, lien_holder_address, lien_holder_city, lien_holder_state, lien_holder_zip, lien_holder_zip_extension, lien_product_number, payoff_good_until, fs_estimated_payoff, lien_holder_has_title, payoff_quoted_by, payoff_quoted_date, lien_holder_phone, payoff_emp_id, title_state, sc_estimated_payoff, fs_payoff_request, second_lien, lien_per_diem, payoff_status, orig_purch_date, orig_emp_loc_num, orig_emp_id, orig_emp_name, orig_product_line, consumerism_buyback, appr_entry_date, post_sale_inspection, intel_product_num, autocheck_flag, orig_cust_name, orig_purch_price, orig_purch_owner, orig_purch_owner_addr, ic_detail_number)  values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ",
+        "key.converter": "io.confluent.connect.avro.AvroConverter",
+        "key.converter.schema.registry.url": "<<PLEASE SPECIFY SCHEMA REGISTRY URL>>",
+        "max.retries": "3",
+        "pk.mode": "none",
+        "table.name.format": "buy",
+        "tasks.max": "1",
+        "topics": "PSY_Testing_Data_Updated_V1_CreateBuyRecord_InsertBuyRecord_JDBCSink",
+        "transforms": "ReplaceField",
+        "transforms.ReplaceField.exclude": ".*",
+        "transforms.ReplaceField.include": " loc_num, stock_num, cust_id, purch_date, emp_id, lein_hld, payoff_amt, seller_id, factory_days, appr_prd_num, bill_lading, carrier, expected_arrival, misc_seller, buyers_price, product_grade, appr_prd_loc_num, purchase_status, bos_date, purchase_fee, purchase_fee_override, lien_type, lien_attention_of, lien_holder_address, lien_holder_city, lien_holder_state, lien_holder_zip, lien_holder_zip_extension, lien_product_number, payoff_good_until, fs_estimated_payoff, lien_holder_has_title, payoff_quoted_by, payoff_quoted_date, lien_holder_phone, payoff_emp_id, title_state, sc_estimated_payoff, fs_payoff_request, second_lien, lien_per_diem, payoff_status, orig_purch_date, orig_emp_loc_num, orig_emp_id, orig_emp_name, orig_product_line, consumerism_buyback, appr_entry_date, post_sale_inspection, intel_product_num, autocheck_flag, orig_cust_name, orig_purch_price, orig_purch_owner, orig_purch_owner_addr, ic_detail_number",
+        "transforms.ReplaceField.type": "org.apache.kafka.connect.transforms.ReplaceField$Value",
+        "value.converter": "io.confluent.connect.avro.AvroConverter",
+        "value.converter.schema.registry.url": "<<PLEASE SPECIFY SCHEMA REGISTRY URL>>"
+    }
+}

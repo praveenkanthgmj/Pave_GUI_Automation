@@ -1,0 +1,55 @@
+{
+    "name": "SendSMSRequest",
+    "type": "record",
+    "fields": [
+        {
+            "name": "ApplicationID",
+            "type": "string",
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/SendSMS:ApplicationID"
+        },
+        {
+            "name": "OperatorID",
+            "type": "string",
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/SendSMS:OperatorID"
+        },
+        {
+            "name": "PmtAmount",
+            "type": "string",
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/SendSMS:PmtAmount"
+        },
+        {
+            "name": "PmtDate",
+            "type": "string",
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/SendSMS:PmtDate"
+        },
+        {
+            "name": "meiedn",
+            "type": "string",
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/SendSMS:meiedn"
+        },
+        {
+            "name": "ConfirmationNo",
+            "type": "string",
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/SendSMS:ConfirmationNo"
+        },
+        {
+            "name": "servicePartnerId",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/SendSMS:servicePartnerId",
+            "default": null
+        },
+        {
+            "name": "languageInd",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.psyncopate.com/Applications/WSC/ApplicationServiceInterfaces/SendSMS:languageInd",
+            "default": null
+        }
+    ],
+    "namespace": "<<PLEASE SPECIFY NAMESPACE>>"
+}

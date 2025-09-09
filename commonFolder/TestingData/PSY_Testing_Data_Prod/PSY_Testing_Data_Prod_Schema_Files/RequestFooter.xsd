@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xsd:schema xmlns="http://www.tibco.com/CommonLE2/namespace/Public/Common/RequestFooter.xsd"
+	 xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+	 targetNamespace="http://www.tibco.com/CommonLE2/namespace/Public/Common/RequestFooter.xsd"
+	 elementFormDefault="qualified"
+	 attributeFormDefault="unqualified">
+	<xsd:element name="RequestFooter">
+		<xsd:complexType>
+			<xsd:sequence>
+				<xsd:element name="ApplicationID" type="xsd:string"/>
+				<xsd:element name="ComponentName" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="Hostname" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="Timestamp" type="xsd:dateTime"/>
+				<xsd:element name="TransactionDomain" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="TransactionType" type="xsd:string" minOccurs="0"/>
+				<xsd:element name="TransactionID" type="xsd:string" minOccurs="0"/>
+			</xsd:sequence>
+		</xsd:complexType>
+	</xsd:element>
+</xsd:schema>

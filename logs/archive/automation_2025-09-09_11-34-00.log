@@ -1,0 +1,392 @@
+2025-09-09 11:18:15.069 [main] INFO  RunCucumberTest - Cleared original log file for the new run.
+2025-09-09 11:29:10.692 [main] INFO  RunCucumberTest - 🟢 System keep-awake thread started.
+2025-09-09 11:29:11.141 [main] INFO  Hooks - ========================================================================
+2025-09-09 11:29:11.142 [main] INFO  Hooks - ███████╗████████╗ █████╗ ██████╗ ████████╗
+2025-09-09 11:29:11.142 [main] INFO  Hooks - ██╔════╝╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝
+2025-09-09 11:29:11.142 [main] INFO  Hooks - ███████╗   ██║   ███████║██████╔╝   ██║   
+2025-09-09 11:29:11.142 [main] INFO  Hooks - ╚════██║   ██║   ██╔══██║██╔══██╗   ██║   
+2025-09-09 11:29:11.142 [main] INFO  Hooks - ███████║   ██║   ██║  ██║██║  ██║   ██║   
+2025-09-09 11:29:11.142 [main] INFO  Hooks - ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   
+2025-09-09 11:29:11.142 [main] INFO  Hooks - ========================================================================
+2025-09-09 11:29:12.082 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+2025-09-09 11:29:12.151 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as /Users/praveenkanthj/.cache/selenium/chromedriver/mac64/139.0.7258.154/chromedriver
+2025-09-09 11:29:13.734 [main] INFO  ConfigReader - ✅ Loaded config.properties successfully
+2025-09-09 11:29:13.735 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 11:29:15.553 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 11:29:58.230 [main] INFO  HomePage - ✅ Sign-in successful: Navigated to expected URL.
+2025-09-09 11:29:58.231 [main] INFO  HomePage - Action: Verifying page title...
+2025-09-09 11:29:58.279 [main] INFO  HomePage - Result: ✅ Page title verified successfully.
+2025-09-09 11:29:59.920 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 11:30:12.124 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 11:30:12.135 [main] INFO  SchemaPage - ███████╗ ██████╗ ██╗   ██╗  ███████╗ ███╗    ██╗      ████╗ 
+2025-09-09 11:30:12.135 [main] INFO  SchemaPage - ██╔════╝██╔════╗ ██║   ██║ ██╔═════╝ ████╗  ████║   ██╔══ ██╗
+2025-09-09 11:30:12.135 [main] INFO  SchemaPage - ███████╗██║      ██║██║██║ ██╗████║  ██╗  ██║  ██║  ████████║
+2025-09-09 11:30:12.135 [main] INFO  SchemaPage - ╚════██║██║      ██║   ██║ ██╔══╝    ██║  ██╗  ██║  ██╔══ ██║
+2025-09-09 11:30:12.135 [main] INFO  SchemaPage - ███████║╚██████╔╝██    ██╔  ███████╗ ██║  ██║  ██║  ██║   ██║
+2025-09-09 11:30:12.136 [main] INFO  SchemaPage - ╚══════╝ ╚═════╝  ╚═════╝ ╚══════╝ ╚═╝  ╚═══╝ ╚═╝  ╚══╝   ╚═╝
+2025-09-09 11:30:12.136 [main] INFO  SchemaPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 11:30:12.136 [main] INFO  SchemaPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 11:30:12.158 [main] INFO  SchemaPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 11:30:12.325 [main] INFO  SchemaPage - ✅ Success Icon Clicked.
+2025-09-09 11:30:14.184 [main] INFO  SchemaPage - ⏳ Waiting for Schema Content table to load...
+2025-09-09 11:30:15.704 [main] INFO  SchemaPage - 👉 Setting page records to 100...
+2025-09-09 11:30:15.779 [main] INFO  SchemaPage - ⏳ Waiting for all checkboxes to be available after page reload...
+2025-09-09 11:30:15.816 [main] INFO  SchemaPage - 👉 Selecting the 'select all' checkbox for schema files.
+2025-09-09 11:30:15.881 [main] INFO  SchemaPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 11:30:15.984 [main] INFO  SchemaPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 11:30:17.123 [main] INFO  SchemaPage - ✅ Download request success message appeared: Download request accepted. Processing started.
+2025-09-09 11:30:17.124 [main] INFO  SchemaPage - ⏳ Waiting for request success message to disappear...
+2025-09-09 11:30:21.805 [main] INFO  SchemaPage - ✅ Download request success message disappeared.
+2025-09-09 11:30:21.823 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 11:30:22.365 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 11:30:22.365 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 11:30:22.365 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 11:30:24.273 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_Schema_Files.zip'
+2025-09-09 11:30:24.273 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_Schema_Files.zip'
+2025-09-09 11:30:24.341 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_Schema_Files.zip'
+2025-09-09 11:30:24.425 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_Schema_Files.zip'.
+2025-09-09 11:30:25.676 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 11:30:25.789 [main] INFO  SchemaPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 11:30:25.789 [main] INFO  SchemaPage - ⏳ Waiting for Schema Success Icon to be clickable...
+2025-09-09 11:30:26.947 [main] INFO  SchemaPage - 👉 Clicking Success Icon for Schema 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 11:30:27.036 [main] INFO  SchemaPage - ✅ Schema Success Icon Clicked.
+2025-09-09 11:30:28.859 [main] INFO  SchemaPage - ⏳ Waiting for Schema Content table to load...
+2025-09-09 11:30:28.868 [main] INFO  SchemaPage - ✅ Schema Content table is present.
+2025-09-09 11:30:28.919 [main] INFO  SchemaPage - ✅ Verification For: LogRequest.avsc
+2025-09-09 11:30:28.920 [main] INFO  SchemaPage - LogRequest.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:30:28.920 [main] INFO  SchemaPage - LogRequest.avsc Content Verification: 
+2025-09-09 11:30:28.920 [main] INFO  SchemaPage - 📂 Source File : LogRequest.avsc
+2025-09-09 11:30:28.920 [main] INFO  SchemaPage - 📂 Destination File : LogRequest.avsc
+2025-09-09 11:30:28.920 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:30:28.920 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:30:28.920 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:30:28.921 [main] INFO  SchemaPage - ✅ Verification For: SendSMS.avsc
+2025-09-09 11:30:28.921 [main] INFO  SchemaPage - SendSMS.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:30:28.921 [main] INFO  SchemaPage - SendSMS.avsc Content Verification: 
+2025-09-09 11:30:28.921 [main] INFO  SchemaPage - 📂 Source File : SendSMS.avsc
+2025-09-09 11:30:28.921 [main] INFO  SchemaPage - 📂 Destination File : SendSMS.avsc
+2025-09-09 11:30:28.921 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:30:28.921 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:30:28.922 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:30:28.922 [main] INFO  SchemaPage - ✅ Verification For: LogRequest_usage.csv
+2025-09-09 11:30:28.922 [main] INFO  SchemaPage - LogRequest_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:30:28.922 [main] INFO  SchemaPage - LogRequest_usage.csv Content Verification: 
+2025-09-09 11:30:28.922 [main] INFO  SchemaPage - 📂 Source File : LogRequest_usage.csv
+2025-09-09 11:30:28.923 [main] INFO  SchemaPage - 📂 Destination File : LogRequest_usage.csv
+2025-09-09 11:30:28.923 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:30:28.923 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:30:28.923 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:30:28.923 [main] INFO  SchemaPage - Missing file in actual result: .DS_Store
+2025-09-09 11:30:28.923 [main] INFO  SchemaPage - Select file to check content CustomerExceptionRequest
+2025-09-09 11:30:37.811 [main] INFO  SchemaPage - Checked Lineage tab
+2025-09-09 11:30:47.839 [main] INFO  SchemaPage - Lineage from the table and content are matching
+2025-09-09 11:30:47.889 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 11:30:47.899 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 11:30:51.958 [main] INFO  SchemaPage - ✅ Verification For: CustomerExceptionRequest.xsd
+2025-09-09 11:30:51.958 [main] INFO  SchemaPage - CustomerExceptionRequest.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:30:51.958 [main] INFO  SchemaPage - CustomerExceptionRequest.xsd Content Verification: 
+2025-09-09 11:30:51.958 [main] INFO  SchemaPage - 📂 Source File : CustomerExceptionRequest.xsd
+2025-09-09 11:30:51.958 [main] INFO  SchemaPage - 📂 Destination File : CustomerExceptionRequest.xsd
+2025-09-09 11:30:51.958 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:30:51.959 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:30:51.959 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:30:51.960 [main] INFO  SchemaPage - ✅ Verification For: common.avsc
+2025-09-09 11:30:51.960 [main] INFO  SchemaPage - common.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:30:51.960 [main] INFO  SchemaPage - common.avsc Content Verification: 
+2025-09-09 11:30:51.961 [main] INFO  SchemaPage - 📂 Source File : common.avsc
+2025-09-09 11:30:51.961 [main] INFO  SchemaPage - 📂 Destination File : common.avsc
+2025-09-09 11:30:51.961 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:30:51.961 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:30:51.961 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:30:51.961 [main] INFO  SchemaPage - Select file to check content SendSMS
+2025-09-09 11:31:04.738 [main] INFO  SchemaPage - ✅ Verification For: SendSMS.xsd
+2025-09-09 11:31:04.739 [main] INFO  SchemaPage - SendSMS.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:04.739 [main] INFO  SchemaPage - SendSMS.xsd Content Verification: 
+2025-09-09 11:31:04.739 [main] INFO  SchemaPage - 📂 Source File : SendSMS.xsd
+2025-09-09 11:31:04.739 [main] INFO  SchemaPage - 📂 Destination File : SendSMS.xsd
+2025-09-09 11:31:04.740 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:04.740 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:04.740 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:04.742 [main] INFO  SchemaPage - ✅ Verification For: LogRequest_lineage.yml
+2025-09-09 11:31:04.742 [main] INFO  SchemaPage - LogRequest_lineage.yml View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:04.742 [main] INFO  SchemaPage - LogRequest_lineage.yml Content Verification: 
+2025-09-09 11:31:04.742 [main] INFO  SchemaPage - 📂 Source File : LogRequest_lineage.yml
+2025-09-09 11:31:04.742 [main] INFO  SchemaPage - 📂 Destination File : LogRequest_lineage.yml
+2025-09-09 11:31:04.742 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:04.742 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:04.742 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:04.744 [main] INFO  SchemaPage - ✅ Verification For: ResponseHeader.avsc
+2025-09-09 11:31:04.744 [main] INFO  SchemaPage - ResponseHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:04.744 [main] INFO  SchemaPage - ResponseHeader.avsc Content Verification: 
+2025-09-09 11:31:04.744 [main] INFO  SchemaPage - 📂 Source File : ResponseHeader.avsc
+2025-09-09 11:31:04.744 [main] INFO  SchemaPage - 📂 Destination File : ResponseHeader.avsc
+2025-09-09 11:31:04.744 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:04.745 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:04.745 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:04.748 [main] INFO  SchemaPage - ✅ Verification For: CustomerExceptionRequest.avsc
+2025-09-09 11:31:04.748 [main] INFO  SchemaPage - CustomerExceptionRequest.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:04.748 [main] INFO  SchemaPage - CustomerExceptionRequest.avsc Content Verification: 
+2025-09-09 11:31:04.748 [main] INFO  SchemaPage - 📂 Source File : CustomerExceptionRequest.avsc
+2025-09-09 11:31:04.748 [main] INFO  SchemaPage - 📂 Destination File : CustomerExceptionRequest.avsc
+2025-09-09 11:31:04.749 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:04.749 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:04.749 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:04.750 [main] INFO  SchemaPage - ✅ Verification For: ResponseFooter.avsc
+2025-09-09 11:31:04.750 [main] INFO  SchemaPage - ResponseFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:04.750 [main] INFO  SchemaPage - ResponseFooter.avsc Content Verification: 
+2025-09-09 11:31:04.750 [main] INFO  SchemaPage - 📂 Source File : ResponseFooter.avsc
+2025-09-09 11:31:04.750 [main] INFO  SchemaPage - 📂 Destination File : ResponseFooter.avsc
+2025-09-09 11:31:04.750 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:04.750 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:04.750 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:04.750 [main] INFO  SchemaPage - Select file to check content common
+2025-09-09 11:31:13.411 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 11:31:13.481 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 11:31:17.541 [main] INFO  SchemaPage - ✅ Verification For: common.xsd
+2025-09-09 11:31:17.541 [main] INFO  SchemaPage - common.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:17.541 [main] INFO  SchemaPage - common.xsd Content Verification: 
+2025-09-09 11:31:17.541 [main] INFO  SchemaPage - 📂 Source File : common.xsd
+2025-09-09 11:31:17.541 [main] INFO  SchemaPage - 📂 Destination File : common.xsd
+2025-09-09 11:31:17.541 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:17.542 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:17.542 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:17.544 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestFooter.avsc
+2025-09-09 11:31:17.544 [main] INFO  SchemaPage - CustomerRequestFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:17.544 [main] INFO  SchemaPage - CustomerRequestFooter.avsc Content Verification: 
+2025-09-09 11:31:17.544 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestFooter.avsc
+2025-09-09 11:31:17.544 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestFooter.avsc
+2025-09-09 11:31:17.544 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:17.544 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:17.545 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:17.547 [main] INFO  SchemaPage - ✅ Verification For: EndPreRedeemSession.avsc
+2025-09-09 11:31:17.547 [main] INFO  SchemaPage - EndPreRedeemSession.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:17.548 [main] INFO  SchemaPage - EndPreRedeemSession.avsc Content Verification: 
+2025-09-09 11:31:17.548 [main] INFO  SchemaPage - 📂 Source File : EndPreRedeemSession.avsc
+2025-09-09 11:31:17.548 [main] INFO  SchemaPage - 📂 Destination File : EndPreRedeemSession.avsc
+2025-09-09 11:31:17.548 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:17.548 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:17.548 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:17.548 [main] INFO  SchemaPage - Select file to check content RequestHeader
+2025-09-09 11:31:26.262 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 11:31:26.332 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 11:31:30.397 [main] INFO  SchemaPage - ✅ Verification For: RequestHeader.xsd
+2025-09-09 11:31:30.398 [main] INFO  SchemaPage - RequestHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:30.398 [main] INFO  SchemaPage - RequestHeader.xsd Content Verification: 
+2025-09-09 11:31:30.398 [main] INFO  SchemaPage - 📂 Source File : RequestHeader.xsd
+2025-09-09 11:31:30.398 [main] INFO  SchemaPage - 📂 Destination File : RequestHeader.xsd
+2025-09-09 11:31:30.398 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:30.398 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:30.398 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:30.400 [main] INFO  SchemaPage - ✅ Verification For: CustomerExceptionRequest_lineage.yml
+2025-09-09 11:31:30.400 [main] INFO  SchemaPage - CustomerExceptionRequest_lineage.yml View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:30.400 [main] INFO  SchemaPage - CustomerExceptionRequest_lineage.yml Content Verification: 
+2025-09-09 11:31:30.400 [main] INFO  SchemaPage - 📂 Source File : CustomerExceptionRequest_lineage.yml
+2025-09-09 11:31:30.401 [main] INFO  SchemaPage - 📂 Destination File : CustomerExceptionRequest_lineage.yml
+2025-09-09 11:31:30.401 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:30.401 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:30.401 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:30.403 [main] INFO  SchemaPage - ✅ Verification For: RequestFooter.avsc
+2025-09-09 11:31:30.403 [main] INFO  SchemaPage - RequestFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:30.403 [main] INFO  SchemaPage - RequestFooter.avsc Content Verification: 
+2025-09-09 11:31:30.403 [main] INFO  SchemaPage - 📂 Source File : RequestFooter.avsc
+2025-09-09 11:31:30.403 [main] INFO  SchemaPage - 📂 Destination File : RequestFooter.avsc
+2025-09-09 11:31:30.403 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:30.403 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:30.403 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:30.405 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestHeader.avsc
+2025-09-09 11:31:30.405 [main] INFO  SchemaPage - CustomerRequestHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:30.405 [main] INFO  SchemaPage - CustomerRequestHeader.avsc Content Verification: 
+2025-09-09 11:31:30.405 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestHeader.avsc
+2025-09-09 11:31:30.405 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestHeader.avsc
+2025-09-09 11:31:30.405 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:30.405 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:30.405 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:30.406 [main] INFO  SchemaPage - Select file to check content LogRequest
+2025-09-09 11:31:39.139 [main] INFO  SchemaPage - Checked Lineage tab
+2025-09-09 11:31:49.185 [main] INFO  SchemaPage - Lineage from the table and content are matching
+2025-09-09 11:31:49.233 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 11:31:49.241 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 11:31:53.291 [main] INFO  SchemaPage - ✅ Verification For: LogRequest.xsd
+2025-09-09 11:31:53.291 [main] INFO  SchemaPage - LogRequest.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:53.291 [main] INFO  SchemaPage - LogRequest.xsd Content Verification: 
+2025-09-09 11:31:53.291 [main] INFO  SchemaPage - 📂 Source File : LogRequest.xsd
+2025-09-09 11:31:53.291 [main] INFO  SchemaPage - 📂 Destination File : LogRequest.xsd
+2025-09-09 11:31:53.291 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:53.291 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:53.292 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:53.293 [main] INFO  SchemaPage - ✅ Verification For: common_usage.csv
+2025-09-09 11:31:53.293 [main] INFO  SchemaPage - common_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:53.293 [main] INFO  SchemaPage - common_usage.csv Content Verification: 
+2025-09-09 11:31:53.293 [main] INFO  SchemaPage - 📂 Source File : common_usage.csv
+2025-09-09 11:31:53.294 [main] INFO  SchemaPage - 📂 Destination File : common_usage.csv
+2025-09-09 11:31:53.294 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:53.294 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:53.294 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:53.295 [main] INFO  SchemaPage - ✅ Verification For: RequestHeader.avsc
+2025-09-09 11:31:53.295 [main] INFO  SchemaPage - RequestHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:31:53.295 [main] INFO  SchemaPage - RequestHeader.avsc Content Verification: 
+2025-09-09 11:31:53.295 [main] INFO  SchemaPage - 📂 Source File : RequestHeader.avsc
+2025-09-09 11:31:53.296 [main] INFO  SchemaPage - 📂 Destination File : RequestHeader.avsc
+2025-09-09 11:31:53.296 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:31:53.296 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:31:53.296 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:31:53.296 [main] INFO  SchemaPage - Select file to check content RequestFooter
+2025-09-09 11:32:05.989 [main] INFO  SchemaPage - ✅ Verification For: RequestFooter.xsd
+2025-09-09 11:32:05.989 [main] INFO  SchemaPage - RequestFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:32:05.989 [main] INFO  SchemaPage - RequestFooter.xsd Content Verification: 
+2025-09-09 11:32:05.989 [main] INFO  SchemaPage - 📂 Source File : RequestFooter.xsd
+2025-09-09 11:32:05.989 [main] INFO  SchemaPage - 📂 Destination File : RequestFooter.xsd
+2025-09-09 11:32:05.989 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:32:05.990 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:32:05.990 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:32:05.992 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestHeader_usage.csv
+2025-09-09 11:32:05.992 [main] INFO  SchemaPage - CustomerRequestHeader_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:32:05.992 [main] INFO  SchemaPage - CustomerRequestHeader_usage.csv Content Verification: 
+2025-09-09 11:32:05.992 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestHeader_usage.csv
+2025-09-09 11:32:05.992 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestHeader_usage.csv
+2025-09-09 11:32:05.992 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:32:05.992 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:32:05.992 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:32:05.994 [main] INFO  SchemaPage - ✅ Verification For: DealerRequestHeader.avsc
+2025-09-09 11:32:05.994 [main] INFO  SchemaPage - DealerRequestHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:32:05.994 [main] INFO  SchemaPage - DealerRequestHeader.avsc Content Verification: 
+2025-09-09 11:32:05.994 [main] INFO  SchemaPage - 📂 Source File : DealerRequestHeader.avsc
+2025-09-09 11:32:05.994 [main] INFO  SchemaPage - 📂 Destination File : DealerRequestHeader.avsc
+2025-09-09 11:32:05.994 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:32:05.995 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:32:05.995 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:32:05.995 [main] INFO  SchemaPage - Select file to check content CustomerResponseFooter
+2025-09-09 11:32:18.663 [main] INFO  SchemaPage - ✅ Verification For: CustomerResponseFooter.xsd
+2025-09-09 11:32:18.664 [main] INFO  SchemaPage - CustomerResponseFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:32:18.664 [main] INFO  SchemaPage - CustomerResponseFooter.xsd Content Verification: 
+2025-09-09 11:32:18.664 [main] INFO  SchemaPage - 📂 Source File : CustomerResponseFooter.xsd
+2025-09-09 11:32:18.664 [main] INFO  SchemaPage - 📂 Destination File : CustomerResponseFooter.xsd
+2025-09-09 11:32:18.664 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:32:18.664 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:32:18.665 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:32:18.665 [main] INFO  SchemaPage - Select file to check content CustomerRequestHeader
+2025-09-09 11:32:27.333 [main] INFO  SchemaPage - Checked Usage tab
+2025-09-09 11:32:27.401 [main] INFO  SchemaPage - Usage from the table and content are matching
+2025-09-09 11:32:31.460 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestHeader.xsd
+2025-09-09 11:32:31.460 [main] INFO  SchemaPage - CustomerRequestHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:32:31.460 [main] INFO  SchemaPage - CustomerRequestHeader.xsd Content Verification: 
+2025-09-09 11:32:31.460 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestHeader.xsd
+2025-09-09 11:32:31.460 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestHeader.xsd
+2025-09-09 11:32:31.460 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:32:31.461 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:32:31.461 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:32:31.461 [main] INFO  SchemaPage - Select file to check content DealerRequestFooter
+2025-09-09 11:32:44.086 [main] INFO  SchemaPage - ✅ Verification For: DealerRequestFooter.xsd
+2025-09-09 11:32:44.086 [main] INFO  SchemaPage - DealerRequestFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:32:44.086 [main] INFO  SchemaPage - DealerRequestFooter.xsd Content Verification: 
+2025-09-09 11:32:44.086 [main] INFO  SchemaPage - 📂 Source File : DealerRequestFooter.xsd
+2025-09-09 11:32:44.086 [main] INFO  SchemaPage - 📂 Destination File : DealerRequestFooter.xsd
+2025-09-09 11:32:44.086 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:32:44.087 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:32:44.087 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:32:44.087 [main] INFO  SchemaPage - Select file to check content ResponseFooter
+2025-09-09 11:32:56.682 [main] INFO  SchemaPage - ✅ Verification For: ResponseFooter.xsd
+2025-09-09 11:32:56.682 [main] INFO  SchemaPage - ResponseFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:32:56.682 [main] INFO  SchemaPage - ResponseFooter.xsd Content Verification: 
+2025-09-09 11:32:56.682 [main] INFO  SchemaPage - 📂 Source File : ResponseFooter.xsd
+2025-09-09 11:32:56.682 [main] INFO  SchemaPage - 📂 Destination File : ResponseFooter.xsd
+2025-09-09 11:32:56.682 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:32:56.682 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:32:56.682 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:32:56.683 [main] INFO  SchemaPage - ✅ Verification For: CustomerResponseHeader.avsc
+2025-09-09 11:32:56.683 [main] INFO  SchemaPage - CustomerResponseHeader.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:32:56.683 [main] INFO  SchemaPage - CustomerResponseHeader.avsc Content Verification: 
+2025-09-09 11:32:56.683 [main] INFO  SchemaPage - 📂 Source File : CustomerResponseHeader.avsc
+2025-09-09 11:32:56.683 [main] INFO  SchemaPage - 📂 Destination File : CustomerResponseHeader.avsc
+2025-09-09 11:32:56.683 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:32:56.683 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:32:56.683 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:32:56.684 [main] INFO  SchemaPage - ✅ Verification For: DealerRequestFooter.avsc
+2025-09-09 11:32:56.685 [main] INFO  SchemaPage - DealerRequestFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:32:56.685 [main] INFO  SchemaPage - DealerRequestFooter.avsc Content Verification: 
+2025-09-09 11:32:56.685 [main] INFO  SchemaPage - 📂 Source File : DealerRequestFooter.avsc
+2025-09-09 11:32:56.685 [main] INFO  SchemaPage - 📂 Destination File : DealerRequestFooter.avsc
+2025-09-09 11:32:56.685 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:32:56.685 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:32:56.685 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:32:56.685 [main] INFO  SchemaPage - Select file to check content DealerRequestHeader
+2025-09-09 11:33:09.249 [main] INFO  SchemaPage - ✅ Verification For: DealerRequestHeader.xsd
+2025-09-09 11:33:09.249 [main] INFO  SchemaPage - DealerRequestHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:33:09.250 [main] INFO  SchemaPage - DealerRequestHeader.xsd Content Verification: 
+2025-09-09 11:33:09.250 [main] INFO  SchemaPage - 📂 Source File : DealerRequestHeader.xsd
+2025-09-09 11:33:09.250 [main] INFO  SchemaPage - 📂 Destination File : DealerRequestHeader.xsd
+2025-09-09 11:33:09.250 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:33:09.250 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:33:09.250 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:33:09.253 [main] INFO  SchemaPage - ✅ Verification For: CustomerExceptionRequest_usage.csv
+2025-09-09 11:33:09.253 [main] INFO  SchemaPage - CustomerExceptionRequest_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:33:09.253 [main] INFO  SchemaPage - CustomerExceptionRequest_usage.csv Content Verification: 
+2025-09-09 11:33:09.253 [main] INFO  SchemaPage - 📂 Source File : CustomerExceptionRequest_usage.csv
+2025-09-09 11:33:09.254 [main] INFO  SchemaPage - 📂 Destination File : CustomerExceptionRequest_usage.csv
+2025-09-09 11:33:09.254 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:33:09.254 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:33:09.254 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:33:09.254 [main] INFO  SchemaPage - Select file to check content ResponseHeader
+2025-09-09 11:33:21.896 [main] INFO  SchemaPage - ✅ Verification For: ResponseHeader.xsd
+2025-09-09 11:33:21.897 [main] INFO  SchemaPage - ResponseHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:33:21.897 [main] INFO  SchemaPage - ResponseHeader.xsd Content Verification: 
+2025-09-09 11:33:21.897 [main] INFO  SchemaPage - 📂 Source File : ResponseHeader.xsd
+2025-09-09 11:33:21.897 [main] INFO  SchemaPage - 📂 Destination File : ResponseHeader.xsd
+2025-09-09 11:33:21.897 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:33:21.897 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:33:21.897 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:33:21.897 [main] INFO  SchemaPage - Select file to check content CustomerRequestFooter
+2025-09-09 11:33:34.604 [main] INFO  SchemaPage - ✅ Verification For: CustomerRequestFooter.xsd
+2025-09-09 11:33:34.605 [main] INFO  SchemaPage - CustomerRequestFooter.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:33:34.605 [main] INFO  SchemaPage - CustomerRequestFooter.xsd Content Verification: 
+2025-09-09 11:33:34.605 [main] INFO  SchemaPage - 📂 Source File : CustomerRequestFooter.xsd
+2025-09-09 11:33:34.605 [main] INFO  SchemaPage - 📂 Destination File : CustomerRequestFooter.xsd
+2025-09-09 11:33:34.606 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:33:34.606 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:33:34.606 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:33:34.606 [main] INFO  SchemaPage - Select file to check content EndPreRedeemSession
+2025-09-09 11:33:47.294 [main] INFO  SchemaPage - ✅ Verification For: EndPreRedeemSession.xsd
+2025-09-09 11:33:47.294 [main] INFO  SchemaPage - EndPreRedeemSession.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:33:47.294 [main] INFO  SchemaPage - EndPreRedeemSession.xsd Content Verification: 
+2025-09-09 11:33:47.294 [main] INFO  SchemaPage - 📂 Source File : EndPreRedeemSession.xsd
+2025-09-09 11:33:47.294 [main] INFO  SchemaPage - 📂 Destination File : EndPreRedeemSession.xsd
+2025-09-09 11:33:47.294 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:33:47.294 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:33:47.295 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:33:47.297 [main] INFO  SchemaPage - ✅ Verification For: RequestHeader_usage.csv
+2025-09-09 11:33:47.297 [main] INFO  SchemaPage - RequestHeader_usage.csv View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:33:47.297 [main] INFO  SchemaPage - RequestHeader_usage.csv Content Verification: 
+2025-09-09 11:33:47.297 [main] INFO  SchemaPage - 📂 Source File : RequestHeader_usage.csv
+2025-09-09 11:33:47.297 [main] INFO  SchemaPage - 📂 Destination File : RequestHeader_usage.csv
+2025-09-09 11:33:47.297 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:33:47.297 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:33:47.297 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:33:47.297 [main] INFO  SchemaPage - Select file to check content CustomerResponseHeader
+2025-09-09 11:33:59.947 [main] INFO  SchemaPage - ✅ Verification For: CustomerResponseHeader.xsd
+2025-09-09 11:33:59.947 [main] INFO  SchemaPage - CustomerResponseHeader.xsd View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:33:59.948 [main] INFO  SchemaPage - CustomerResponseHeader.xsd Content Verification: 
+2025-09-09 11:33:59.948 [main] INFO  SchemaPage - 📂 Source File : CustomerResponseHeader.xsd
+2025-09-09 11:33:59.948 [main] INFO  SchemaPage - 📂 Destination File : CustomerResponseHeader.xsd
+2025-09-09 11:33:59.948 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:33:59.948 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:33:59.948 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:33:59.950 [main] INFO  SchemaPage - ✅ Verification For: CustomerResponseFooter.avsc
+2025-09-09 11:33:59.950 [main] INFO  SchemaPage - CustomerResponseFooter.avsc View Verification - Status: ✅ Success | Remarks: Tabs appear with content
+2025-09-09 11:33:59.950 [main] INFO  SchemaPage - CustomerResponseFooter.avsc Content Verification: 
+2025-09-09 11:33:59.950 [main] INFO  SchemaPage - 📂 Source File : CustomerResponseFooter.avsc
+2025-09-09 11:33:59.950 [main] INFO  SchemaPage - 📂 Destination File : CustomerResponseFooter.avsc
+2025-09-09 11:33:59.950 [main] INFO  SchemaPage - ✅ Status : Success
+2025-09-09 11:33:59.950 [main] INFO  SchemaPage - ✅ Remarks : File contents are equivalent
+2025-09-09 11:33:59.950 [main] INFO  SchemaPage - ******************************************************************************************************
+2025-09-09 11:34:00.241 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 11:34:00.241 [main] INFO  RunCucumberTest - ======================================= N O   E R R O R S   F O U N D =============================================
+2025-09-09 11:34:00.241 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 11:34:00.241 [main] INFO  RunCucumberTest - All good to go! No errors were found in the log file. 👍
+2025-09-09 11:34:00.241 [main] INFO  RunCucumberTest - ========================================================================
+2025-09-09 11:34:00.241 [main] INFO  RunCucumberTest - ███████╗███╗   ██╗██████╗ 
+2025-09-09 11:34:00.241 [main] INFO  RunCucumberTest - ██╔════╝████╗  ██║██╔══██╗
+2025-09-09 11:34:00.241 [main] INFO  RunCucumberTest - █████╗  ██╔██╗ ██║██║  ██║
+2025-09-09 11:34:00.242 [main] INFO  RunCucumberTest - ██╔══╝  ██║╚██╗██║██║  ██║
+2025-09-09 11:34:00.242 [main] INFO  RunCucumberTest - ███████╗██║ ╚████║██████╔╝
+2025-09-09 11:34:00.242 [main] INFO  RunCucumberTest - ╚══════╝╚═╝  ╚═══╝╚═════╝ 
+2025-09-09 11:34:00.242 [main] INFO  RunCucumberTest - ========================================================================

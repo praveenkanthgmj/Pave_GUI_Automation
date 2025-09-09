@@ -1,0 +1,256 @@
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: dev.prod
+  namespace: confluent
+spec:
+  name: DEV_PROD
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: my.queue
+  namespace: confluent
+spec:
+  name: MY.QUEUE
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: my-topic
+  namespace: confluent
+spec:
+  name: my-topic
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: activemq.producer
+  namespace: confluent
+spec:
+  name: activemq_producer
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: jms.queue.receiver.care.queue
+  namespace: confluent
+spec:
+  name: JMS_Queue_Receiver_Care_Queue
+  configs:
+    cleanup.policy: compact
+    retention.ms: '0'
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: jms.samson.nap.dataservice.queue
+  namespace: confluent
+spec:
+  name: JMS_Samson_NAP_DATASERVICE_QUEUE
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.reqservice.receive.topic
+  namespace: confluent
+spec:
+  name: sps.bts.reqservice.receive.topic
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.onlinerequest.receive.topic
+  namespace: confluent
+spec:
+  name: sps.bts.onlinerequest.receive.topic
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.search.request.receive.topic
+  namespace: confluent
+spec:
+  name: sps.bts.search.request.receive.topic
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sales.unaudited.otdb.returns.col.queue
+  namespace: confluent
+spec:
+  name: Sales.UnAudited.OTDB.Returns.COL.Queue
+  configs:
+    cleanup.policy: compact
+    retention.ms: '0'
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.notification.action.request.queue
+  namespace: confluent
+spec:
+  name: sps.bts.notification.action.request.queue
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.notification.action.response.queue
+  namespace: confluent
+spec:
+  name: sps.bts.notification.action.response.queue
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.notification.details.request.queue
+  namespace: confluent
+spec:
+  name: sps.bts.notification.details.request.queue
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.session.validate.json.request.queue
+  namespace: confluent
+spec:
+  name: sps.bts.session.validate.json.request.queue
+  configs:
+    cleanup.policy: compact
+    retention.ms: 1min
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.session.validate.json.response.queue
+  namespace: confluent
+spec:
+  name: sps.bts.session.validate.json.response.queue
+  configs:
+    cleanup.policy: compact
+    retention.ms: 1min
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.raap.directbusinesslink.response.topic
+  namespace: confluent
+spec:
+  name: sps.bts.raap.directbusinesslink.response.topic
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: sps.bts.raap.secondaryattributes.response.topic
+  namespace: confluent
+spec:
+  name: sps.bts.raap.secondaryattributes.response.topic
+  configs:
+    cleanup.policy: delete
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3
+---
+apiVersion: platform.confluent.io/v1beta1
+kind: KafkaTopic
+metadata:
+  name: psytesting.esb.plan.bridge.plan.status.receiveplanstatuschangepindecode.v1.0
+  namespace: confluent
+spec:
+  name: PSYTesting.ESB.Plan.BRIDGE.Plan.Status.ReceivePlanStatusChangePINDecode.V1_0
+  configs:
+    cleanup.policy: compact
+    retention.ms: '0'
+  kafkaClusterRef:
+    name: kafka
+  partitionCount: 3
+  replicas: 3

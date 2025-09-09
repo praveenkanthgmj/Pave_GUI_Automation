@@ -1,0 +1,65 @@
+{
+    "name": "ResponseFooter",
+    "type": "record",
+    "fields": [
+        {
+            "name": "ApplicationID",
+            "type": "string",
+            "source": "element http://www.tibco.com/CommonLE2/namespace/Public/Common/ResponseFooter.xsd:ApplicationID"
+        },
+        {
+            "name": "ComponentName",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/CommonLE2/namespace/Public/Common/ResponseFooter.xsd:ComponentName",
+            "default": null
+        },
+        {
+            "name": "Hostname",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/CommonLE2/namespace/Public/Common/ResponseFooter.xsd:Hostname",
+            "default": null
+        },
+        {
+            "name": "Timestamp_value",
+            "type": {
+                "type": "long",
+                "logicalType": "timestamp-millis"
+            },
+            "source": "element http://www.tibco.com/CommonLE2/namespace/Public/Common/ResponseFooter.xsd:Timestamp"
+        },
+        {
+            "name": "TransactionDomain",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/CommonLE2/namespace/Public/Common/ResponseFooter.xsd:TransactionDomain",
+            "default": null
+        },
+        {
+            "name": "TransactionType",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/CommonLE2/namespace/Public/Common/ResponseFooter.xsd:TransactionType",
+            "default": null
+        },
+        {
+            "name": "TransactionID",
+            "type": [
+                "null",
+                "string"
+            ],
+            "source": "element http://www.tibco.com/CommonLE2/namespace/Public/Common/ResponseFooter.xsd:TransactionID",
+            "default": null
+        }
+    ],
+    "namespace": "<<PLEASE SPECIFY NAMESPACE>>"
+}

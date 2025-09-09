@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<xsl:stylesheet 
+    xmlns:pd="http://xmlns.tibco.com/bw/process/2003"
+    xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+    xmlns:ns="http://www.tibco.com/pe/EngineTypes"
+    xmlns:ns1="http://www.tibco.com/pe/DeployedVarsType"
+    xmlns:ns12="http://xmlns.example.com/unique/default/namespace/1073503881527"
+    xmlns:tib="http://www.tibco.com/bw/xslt/custom-functions"
+    xmlns:ns2="http://www.tibco.com/namespaces/tnt/plugins/jms"
+    xmlns:ns13="http://www.tibco.com/namespaces/tnt/plugins/file"
+    xmlns:ns3="http://schemas.tibco.com/bw/plugins/file/5.0/fileExceptions"
+    xmlns:ns4="com/tibco/pe/commands"
+    version="2.0">
+
+    <xsl:template match="/">
+        <ns4:input>
+            <MaxDelayInSeconds>
+                <xsl:value-of select="1"/>
+            </MaxDelayInSeconds>
+        </ns4:input>
+    </xsl:template>
+
+</xsl:stylesheet>

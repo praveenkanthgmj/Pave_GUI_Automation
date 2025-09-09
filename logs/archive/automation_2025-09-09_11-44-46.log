@@ -1,0 +1,231 @@
+2025-09-09 11:34:00.245 [main] INFO  RunCucumberTest - Cleared original log file for the new run.
+2025-09-09 11:38:34.401 [main] INFO  RunCucumberTest - 🟢 System keep-awake thread started.
+2025-09-09 11:38:34.806 [main] INFO  Hooks - ========================================================================
+2025-09-09 11:38:34.806 [main] INFO  Hooks - ███████╗████████╗ █████╗ ██████╗ ████████╗
+2025-09-09 11:38:34.806 [main] INFO  Hooks - ██╔════╝╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝
+2025-09-09 11:38:34.806 [main] INFO  Hooks - ███████╗   ██║   ███████║██████╔╝   ██║   
+2025-09-09 11:38:34.806 [main] INFO  Hooks - ╚════██║   ██║   ██╔══██║██╔══██╗   ██║   
+2025-09-09 11:38:34.806 [main] INFO  Hooks - ███████║   ██║   ██║  ██║██║  ██║   ██║   
+2025-09-09 11:38:34.807 [main] INFO  Hooks - ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   
+2025-09-09 11:38:34.807 [main] INFO  Hooks - ========================================================================
+2025-09-09 11:38:35.384 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+2025-09-09 11:38:35.430 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as /Users/praveenkanthj/.cache/selenium/chromedriver/mac64/139.0.7258.154/chromedriver
+2025-09-09 11:38:37.105 [main] INFO  ConfigReader - ✅ Loaded config.properties successfully
+2025-09-09 11:38:37.106 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 11:38:38.734 [main] INFO  ConfigReader - ✅ Using environment URL: https://transformation.stage.psyncopate.io/login
+2025-09-09 11:39:20.345 [main] INFO  HomePage - ✅ Sign-in successful: Navigated to expected URL.
+2025-09-09 11:39:20.346 [main] INFO  HomePage - Action: Verifying page title...
+2025-09-09 11:39:20.394 [main] INFO  HomePage - Result: ✅ Page title verified successfully.
+2025-09-09 11:39:22.118 [main] INFO  LoginPage - Attempt 1/2: Revealing all columns...
+2025-09-09 11:39:33.173 [main] INFO  LoginPage - ✅ Extracted Project ID: prj12700
+2025-09-09 11:39:33.184 [main] INFO  XsltPage - ██╗  ██╗███████╗██╗     ████████╗
+2025-09-09 11:39:33.185 [main] INFO  XsltPage - ╚██╗██╔╝██╔════╝██║     ╚══██╔══╝
+2025-09-09 11:39:33.185 [main] INFO  XsltPage -  ╚███╔╝ ███████╗██║        ██║   
+2025-09-09 11:39:33.185 [main] INFO  XsltPage -  ██╔██╗ ╚════██║██║        ██║   
+2025-09-09 11:39:33.185 [main] INFO  XsltPage - ██╔╝ ██╗███████║███████╗   ██║   
+2025-09-09 11:39:33.185 [main] INFO  XsltPage - ╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝   
+2025-09-09 11:39:33.185 [main] INFO  XsltPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 11:39:33.186 [main] INFO  XsltPage - ⏳ Waiting for Success Icon to be clickable...
+2025-09-09 11:39:33.208 [main] INFO  XsltPage - 👉 Clicking Success Icon for 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 11:39:33.381 [main] INFO  XsltPage - ✅ Success Icon Clicked.
+2025-09-09 11:39:38.237 [main] INFO  XsltPage - ⏳ Waiting for Schema Content table to load...
+2025-09-09 11:39:39.755 [main] INFO  XsltPage - 👉 Setting page records to 100...
+2025-09-09 11:39:39.835 [main] INFO  XsltPage - ⏳ Waiting for all checkboxes to be available after page reload...
+2025-09-09 11:39:39.866 [main] INFO  XsltPage - 👉 Selecting the 'select all' checkbox for schema files.
+2025-09-09 11:39:39.923 [main] INFO  XsltPage - 👉 Clicking the 'Initiate Download' button...
+2025-09-09 11:39:40.034 [main] INFO  XsltPage - ⏳ Waiting for 'Download request accepted' message to appear...
+2025-09-09 11:39:41.117 [main] INFO  XsltPage - ✅ Download request success message appeared: Download request accepted. Processing started.
+2025-09-09 11:39:41.118 [main] INFO  XsltPage - ⏳ Waiting for request success message to disappear...
+2025-09-09 11:39:45.797 [main] INFO  XsltPage - ✅ Download request success message disappeared.
+2025-09-09 11:39:45.814 [main] INFO  DownloadsPage - 👉 Navigating to the Downloads page...
+2025-09-09 11:39:46.369 [main] INFO  DownloadsPage - 👉 Downloads button Clicked...
+2025-09-09 11:39:46.369 [main] INFO  DownloadsPage - ✅ Successfully navigated to the Downloads page.
+2025-09-09 11:39:46.369 [main] INFO  DownloadsPage - ⏳ Checking every 15 seconds for status 'Success' (max wait: PT10M)...
+2025-09-09 11:39:48.265 [main] INFO  DownloadsPage - ✅ Status is now 'Success' for file: 'PSY_Testing_Data_Prod_XSL_Files.zip'
+2025-09-09 11:39:48.265 [main] INFO  DownloadsPage - Proceeding to download the file: 'PSY_Testing_Data_Prod_XSL_Files.zip'
+2025-09-09 11:39:48.337 [main] INFO  DownloadsPage - 👉 Selected row for Project ID 'prj12700' and File 'PSY_Testing_Data_Prod_XSL_Files.zip'
+2025-09-09 11:39:48.420 [main] INFO  DownloadsPage - 👉 Clicked the global download button for 'PSY_Testing_Data_Prod_XSL_Files.zip'.
+2025-09-09 11:39:49.587 [main] INFO  DownloadsPage - ✅ File downloaded successfully message confirmed.
+2025-09-09 11:39:49.707 [main] INFO  XsltPage - 🔍 Result: Project 'PSY_Testing_Data_Prod.zip' found.
+2025-09-09 11:39:49.707 [main] INFO  XsltPage - ⏳ Waiting for XSLT Success Icon to be clickable...
+2025-09-09 11:39:50.865 [main] INFO  XsltPage - 👉 Clicking Success Icon for XSLT 'PSY_Testing_Data_Prod.zip'...
+2025-09-09 11:39:50.960 [main] INFO  XsltPage - ✅ XSLT Success Icon Clicked.
+2025-09-09 11:39:52.849 [main] INFO  XsltPage - ⏳ Waiting for XSLT Content table to load...
+2025-09-09 11:39:52.858 [main] INFO  XsltPage - ✅ XSLT Content table is present.
+2025-09-09 11:39:52.902 [main] INFO  XsltPage - Expected files count: 53 from /Users/praveenkanthj/Documents/Automation_Suit/Psyncopate_TibcoMS_TestSuite_V1.0/commonFolder/TestingData/PSY_Testing_Data_Prod/PSY_Testing_Data_Prod_XSL_Files
+2025-09-09 11:39:52.902 [main] INFO  XsltPage - Actual files count: 52 from /var/folders/db/76zx91mx0_g5_35cmky0xnlw0000gn/T/extractedZip6091753351244215861
+2025-09-09 11:39:52.903 [main] INFO  XsltPage - 🔍 Checking UI for: CreateProductRecord_InsertProduct
+2025-09-09 11:39:59.403 [main] INFO  XsltPage - ✅ XML content check passed for: CreateProductRecord_InsertProduct
+2025-09-09 11:40:01.473 [main] INFO  XsltPage - ✅ Matched: CreateProductRecord_InsertProduct.converted.xsl
+2025-09-09 11:40:01.473 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:01.473 [main] INFO  XsltPage - 🔍 Checking UI for: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put
+2025-09-09 11:40:08.011 [main] INFO  XsltPage - ✅ XML content check passed for: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put
+2025-09-09 11:40:10.070 [main] INFO  XsltPage - ✅ Matched: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put.converted.xsl
+2025-09-09 11:40:10.070 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:10.071 [main] INFO  XsltPage - ✅ Matched: ReceivePlanStatusChangeEventDecodePin_CLESendExceptionRequestJms.xsl
+2025-09-09 11:40:10.072 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:10.072 [main] INFO  XsltPage - 🔍 Checking UI for: WSDLDownloader_replaceURL
+2025-09-09 11:40:16.509 [main] INFO  XsltPage - ✅ XML content check passed for: WSDLDownloader_replaceURL
+2025-09-09 11:40:18.564 [main] INFO  XsltPage - ✅ Matched: WSDLDownloader_replaceURL.converted.xsl
+2025-09-09 11:40:18.564 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:18.565 [main] INFO  XsltPage - ✅ Matched: InsertMemoImpl_Invoke Common.xsl
+2025-09-09 11:40:18.566 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:18.566 [main] INFO  XsltPage - 🔍 Checking UI for: RetrieveNAPData_return_bindings
+2025-09-09 11:40:25.031 [main] INFO  XsltPage - ✅ XML content check passed for: RetrieveNAPData_return_bindings
+2025-09-09 11:40:27.090 [main] INFO  XsltPage - ✅ Matched: RetrieveNAPData_return_bindings.converted.xsl
+2025-09-09 11:40:27.090 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:27.090 [main] INFO  XsltPage - 🔍 Checking UI for: WebSelfCareTopLevelErrors_CallErrorHandler
+2025-09-09 11:40:33.594 [main] INFO  XsltPage - ✅ XML content check passed for: WebSelfCareTopLevelErrors_CallErrorHandler
+2025-09-09 11:40:35.656 [main] INFO  XsltPage - ✅ Matched: WebSelfCareTopLevelErrors_CallErrorHandler.converted.xsl
+2025-09-09 11:40:35.656 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:35.657 [main] INFO  XsltPage - ✅ Matched: SFTPPut_Java Method.xsl
+2025-09-09 11:40:35.658 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:35.658 [main] INFO  XsltPage - 🔍 Checking UI for: PublishToMQ_return_bindings
+2025-09-09 11:40:42.109 [main] INFO  XsltPage - ✅ XML content check passed for: PublishToMQ_return_bindings
+2025-09-09 11:40:44.165 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_return_bindings.converted.xsl
+2025-09-09 11:40:44.165 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:44.166 [main] INFO  XsltPage - ✅ Matched: addMultipleSOCtoCustomerStub_SOAPSendReply.xsl
+2025-09-09 11:40:44.166 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:44.167 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_Sleep.xsl
+2025-09-09 11:40:44.168 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:44.169 [main] INFO  XsltPage - ✅ Matched: RetrieveNAPData_return_bindings.xsl
+2025-09-09 11:40:44.169 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:44.169 [main] INFO  XsltPage - ❌ Missing actual file: .DS_Store
+2025-09-09 11:40:44.170 [main] INFO  XsltPage - ✅ Matched: FraudFTPWorkingFiles_RapidPay Transfers SFTP_Put.xsl
+2025-09-09 11:40:44.170 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:44.171 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_return_bindings.xsl
+2025-09-09 11:40:44.171 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:44.172 [main] INFO  XsltPage - ✅ Matched: CreateBuyRecord_return_bindings.xsl
+2025-09-09 11:40:44.172 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:44.172 [main] INFO  XsltPage - 🔍 Checking UI for: ReceivePlanStatusChangeEventDecodePin_CLESendExceptionRequestJms
+2025-09-09 11:40:50.706 [main] INFO  XsltPage - ✅ XML content check passed for: ReceivePlanStatusChangeEventDecodePin_CLESendExceptionRequestJms
+2025-09-09 11:40:52.771 [main] INFO  XsltPage - ✅ Matched: ReceivePlanStatusChangeEventDecodePin_CLESendExceptionRequestJms.converted.xsl
+2025-09-09 11:40:52.771 [main] INFO  XsltPage - *********************************
+2025-09-09 11:40:52.771 [main] INFO  XsltPage - 🔍 Checking UI for: CreateBuyRecord_return_bindings
+2025-09-09 11:40:59.227 [main] INFO  XsltPage - ✅ XML content check passed for: CreateBuyRecord_return_bindings
+2025-09-09 11:41:01.283 [main] INFO  XsltPage - ✅ Matched: CreateBuyRecord_return_bindings.converted.xsl
+2025-09-09 11:41:01.283 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:01.284 [main] INFO  XsltPage - ✅ Matched: RenewPassStatusOrch_Expire Pass Details SQL.xsl
+2025-09-09 11:41:01.284 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:01.284 [main] INFO  XsltPage - 🔍 Checking UI for: SFTPPut_Java Method
+2025-09-09 11:41:07.697 [main] INFO  XsltPage - ✅ XML content check passed for: SFTPPut_Java Method
+2025-09-09 11:41:09.765 [main] INFO  XsltPage - ✅ Matched: SFTPPut_Java Method.converted.xsl
+2025-09-09 11:41:09.765 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:09.765 [main] INFO  XsltPage - 🔍 Checking UI for: GetVendorPaytypeXREF_Generate Error
+2025-09-09 11:41:16.226 [main] INFO  XsltPage - ✅ XML content check passed for: GetVendorPaytypeXREF_Generate Error
+2025-09-09 11:41:18.282 [main] INFO  XsltPage - ✅ Matched: GetVendorPaytypeXREF_Generate Error.converted.xsl
+2025-09-09 11:41:18.282 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:18.283 [main] INFO  XsltPage - ✅ Matched: Generic Secure HTTP and SOAP Adapter_Map SOAP Response.xsl
+2025-09-09 11:41:18.283 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:18.283 [main] INFO  XsltPage - 🔍 Checking UI for: addMultipleSOCtoCustomerStub_SOAPSendReply
+2025-09-09 11:41:24.769 [main] INFO  XsltPage - ✅ XML content check passed for: addMultipleSOCtoCustomerStub_SOAPSendReply
+2025-09-09 11:41:26.823 [main] INFO  XsltPage - ✅ Matched: addMultipleSOCtoCustomerStub_SOAPSendReply.converted.xsl
+2025-09-09 11:41:26.823 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:26.823 [main] INFO  XsltPage - 🔍 Checking UI for: PerformDecodePinTest_Generate Error
+2025-09-09 11:41:33.280 [main] INFO  XsltPage - ✅ XML content check passed for: PerformDecodePinTest_Generate Error
+2025-09-09 11:41:35.335 [main] INFO  XsltPage - ✅ Matched: PerformDecodePinTest_Generate Error.converted.xsl
+2025-09-09 11:41:35.335 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:35.336 [main] INFO  XsltPage - ✅ Matched: GetVendorPaytypeXREF_return_bindings.xsl
+2025-09-09 11:41:35.337 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:35.338 [main] INFO  XsltPage - ✅ Matched: FraudFTPWorkingFiles_LogFTPError.xsl
+2025-09-09 11:41:35.338 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:35.338 [main] INFO  XsltPage - 🔍 Checking UI for: PublishToMQ_Sleep
+2025-09-09 11:41:41.742 [main] INFO  XsltPage - ✅ XML content check passed for: PublishToMQ_Sleep
+2025-09-09 11:41:43.819 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_Sleep.converted.xsl
+2025-09-09 11:41:43.819 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:43.819 [main] INFO  XsltPage - 🔍 Checking UI for: InsertMemoImpl_Invoke Common
+2025-09-09 11:41:50.255 [main] INFO  XsltPage - ✅ XML content check passed for: InsertMemoImpl_Invoke Common
+2025-09-09 11:41:52.313 [main] INFO  XsltPage - ✅ Matched: InsertMemoImpl_Invoke Common.converted.xsl
+2025-09-09 11:41:52.313 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:52.315 [main] INFO  XsltPage - ✅ Matched: ActivateDeviceSoap_GetClaimInfo.xsl
+2025-09-09 11:41:52.315 [main] INFO  XsltPage - *********************************
+2025-09-09 11:41:52.315 [main] INFO  XsltPage - 🔍 Checking UI for: SFTPGet_Java Method
+2025-09-09 11:41:58.725 [main] INFO  XsltPage - ✅ XML content check passed for: SFTPGet_Java Method
+2025-09-09 11:42:00.781 [main] INFO  XsltPage - ✅ Matched: SFTPGet_Java Method.converted.xsl
+2025-09-09 11:42:00.782 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:00.783 [main] INFO  XsltPage - ✅ Matched: WebSelfCareTopLevelErrors_CallErrorHandler.xsl
+2025-09-09 11:42:00.783 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:00.783 [main] INFO  XsltPage - 🔍 Checking UI for: RenewPassStatusOrch_Expire Pass Details SQL
+2025-09-09 11:42:07.281 [main] INFO  XsltPage - ✅ XML content check passed for: RenewPassStatusOrch_Expire Pass Details SQL
+2025-09-09 11:42:09.330 [main] INFO  XsltPage - ✅ Matched: RenewPassStatusOrch_Expire Pass Details SQL.converted.xsl
+2025-09-09 11:42:09.331 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:09.331 [main] INFO  XsltPage - ✅ Matched: WSDLDownloader_replaceURL.xsl
+2025-09-09 11:42:09.332 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:09.332 [main] INFO  XsltPage - 🔍 Checking UI for: CreateBuyRecord_InsertBuyRecord
+2025-09-09 11:42:15.791 [main] INFO  XsltPage - ✅ XML content check passed for: CreateBuyRecord_InsertBuyRecord
+2025-09-09 11:42:17.848 [main] INFO  XsltPage - ✅ Matched: CreateBuyRecord_InsertBuyRecord.converted.xsl
+2025-09-09 11:42:17.848 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:17.849 [main] INFO  XsltPage - ✅ Matched: Generic Secure HTTP and SOAP Adapter_Parse SOAP Post Data.xsl
+2025-09-09 11:42:17.849 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:17.849 [main] INFO  XsltPage - 🔍 Checking UI for: PaymentTechReplaceCreditCardSrcASF_LogProcessFileError
+2025-09-09 11:42:24.395 [main] INFO  XsltPage - ✅ XML content check passed for: PaymentTechReplaceCreditCardSrcASF_LogProcessFileError
+2025-09-09 11:42:26.456 [main] INFO  XsltPage - ✅ Matched: PaymentTechReplaceCreditCardSrcASF_LogProcessFileError.converted.xsl
+2025-09-09 11:42:26.457 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:26.458 [main] INFO  XsltPage - ✅ Matched: PerformDecodePinTest_Generate Error.xsl
+2025-09-09 11:42:26.458 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:26.458 [main] INFO  XsltPage - 🔍 Checking UI for: PublishToMQ_DebugLog
+2025-09-09 11:42:32.878 [main] INFO  XsltPage - ✅ XML content check passed for: PublishToMQ_DebugLog
+2025-09-09 11:42:34.936 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_DebugLog.converted.xsl
+2025-09-09 11:42:34.936 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:34.937 [main] INFO  XsltPage - ✅ Matched: PaymentTechReplaceCreditCardSrcASF_LogProcessFileError.xsl
+2025-09-09 11:42:34.938 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:34.938 [main] INFO  XsltPage - ✅ Matched: RESTDispatcher_REST Dispatch and Reply.xsl
+2025-09-09 11:42:34.939 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:34.939 [main] INFO  XsltPage - 🔍 Checking UI for: Generic Secure HTTP and SOAP Adapter_Parse SOAP Post Data
+2025-09-09 11:42:41.490 [main] INFO  XsltPage - ✅ XML content check passed for: Generic Secure HTTP and SOAP Adapter_Parse SOAP Post Data
+2025-09-09 11:42:43.547 [main] INFO  XsltPage - ✅ Matched: Generic Secure HTTP and SOAP Adapter_Parse SOAP Post Data.converted.xsl
+2025-09-09 11:42:43.547 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:43.547 [main] INFO  XsltPage - 🔍 Checking UI for: GetVendorPaytypeXREF_return_bindings
+2025-09-09 11:42:50.036 [main] INFO  XsltPage - ✅ XML content check passed for: GetVendorPaytypeXREF_return_bindings
+2025-09-09 11:42:52.088 [main] INFO  XsltPage - ✅ Matched: GetVendorPaytypeXREF_return_bindings.converted.xsl
+2025-09-09 11:42:52.088 [main] INFO  XsltPage - *********************************
+2025-09-09 11:42:52.088 [main] INFO  XsltPage - 🔍 Checking UI for: RESTDispatcher_REST Dispatch and Reply
+2025-09-09 11:42:58.566 [main] INFO  XsltPage - ✅ XML content check passed for: RESTDispatcher_REST Dispatch and Reply
+2025-09-09 11:43:00.621 [main] INFO  XsltPage - ✅ Matched: RESTDispatcher_REST Dispatch and Reply.converted.xsl
+2025-09-09 11:43:00.621 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:00.621 [main] INFO  XsltPage - 🔍 Checking UI for: FraudFTPWorkingFiles_LogFTPError
+2025-09-09 11:43:07.066 [main] INFO  XsltPage - ✅ XML content check passed for: FraudFTPWorkingFiles_LogFTPError
+2025-09-09 11:43:09.131 [main] INFO  XsltPage - ✅ Matched: FraudFTPWorkingFiles_LogFTPError.converted.xsl
+2025-09-09 11:43:09.131 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:09.132 [main] INFO  XsltPage - 🔍 Checking UI for: Generic Secure HTTP and SOAP Adapter_Map SOAP Response
+2025-09-09 11:43:15.659 [main] INFO  XsltPage - ✅ XML content check passed for: Generic Secure HTTP and SOAP Adapter_Map SOAP Response
+2025-09-09 11:43:17.710 [main] INFO  XsltPage - ✅ Matched: Generic Secure HTTP and SOAP Adapter_Map SOAP Response.converted.xsl
+2025-09-09 11:43:17.710 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:17.711 [main] INFO  XsltPage - ✅ Matched: SFTPGet_Java Method.xsl
+2025-09-09 11:43:17.711 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:17.711 [main] INFO  XsltPage - 🔍 Checking UI for: ActivateDeviceSoap_GetClaimInfo
+2025-09-09 11:43:24.164 [main] INFO  XsltPage - ✅ XML content check passed for: ActivateDeviceSoap_GetClaimInfo
+2025-09-09 11:43:26.233 [main] INFO  XsltPage - ✅ Matched: ActivateDeviceSoap_GetClaimInfo.converted.xsl
+2025-09-09 11:43:26.233 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:26.234 [main] INFO  XsltPage - ✅ Matched: GetVendorPaytypeXREF_Generate Error.xsl
+2025-09-09 11:43:26.234 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:26.235 [main] INFO  XsltPage - ✅ Matched: CreateProductRecord_InsertProduct.xsl
+2025-09-09 11:43:26.236 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:26.237 [main] INFO  XsltPage - ✅ Matched: CreateBuyRecord_InsertBuyRecord.xsl
+2025-09-09 11:43:26.237 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:26.238 [main] INFO  XsltPage - ✅ Matched: PublishToMQ_DebugLog.xsl
+2025-09-09 11:43:26.238 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:26.239 [main] INFO  XsltPage - ✅ Matched: CreateProductRecord_return_bindings.xsl
+2025-09-09 11:43:26.239 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:26.239 [main] INFO  XsltPage - 🔍 Checking UI for: CreateProductRecord_return_bindings
+2025-09-09 11:43:32.683 [main] INFO  XsltPage - ✅ XML content check passed for: CreateProductRecord_return_bindings
+2025-09-09 11:43:34.741 [main] INFO  XsltPage - ✅ Matched: CreateProductRecord_return_bindings.converted.xsl
+2025-09-09 11:43:34.741 [main] INFO  XsltPage - *********************************
+2025-09-09 11:43:41.514 [main] INFO  XsltPage - ✅ File selected for upload.
+2025-09-09 11:43:43.238 [main] INFO  XsltPage - Action: Replacing existing file...
+2025-09-09 11:44:20.365 [main] INFO  XsltPage - ✅ File replaced successfully.
+2025-09-09 11:44:20.374 [main] INFO  XsltPage - ⏳ Checking every 5 seconds for status 'Success' or 'Failed' (max 2 minutes)...
+2025-09-09 11:44:40.441 [main] INFO  XsltPage - 🔄 Status not 'Success' or 'Failed' yet. Refreshing page and retrying...
+2025-09-09 11:44:46.420 [main] INFO  XsltPage - ✅ Status is now 'Success'
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - ======================================= N O   E R R O R S   F O U N D =============================================
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - ===================================================================================================================
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - All good to go! No errors were found in the log file. 👍
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - ========================================================================
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - ███████╗███╗   ██╗██████╗ 
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - ██╔════╝████╗  ██║██╔══██╗
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - █████╗  ██╔██╗ ██║██║  ██║
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - ██╔══╝  ██║╚██╗██║██║  ██║
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - ███████╗██║ ╚████║██████╔╝
+2025-09-09 11:44:46.938 [main] INFO  RunCucumberTest - ╚══════╝╚═╝  ╚═══╝╚═════╝ 
+2025-09-09 11:44:46.939 [main] INFO  RunCucumberTest - ========================================================================
